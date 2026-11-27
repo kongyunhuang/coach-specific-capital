@@ -1,0 +1,257 @@
+{
+  "note": "Analysis plan in plans/inference_addenda.md.",
+  "n_boot": 2000,
+  "seed": 20261114,
+  "diff_ci": {
+    "style_jump": {
+      "mean": 0.412300773180975,
+      "ci95": [
+        0.004506979455469547,
+        0.8014868102617946
+      ],
+      "share_le0": 0.0235
+    },
+    "points": {
+      "mean": -0.05993571428571424,
+      "ci95": [
+        -0.2905952380952382,
+        0.176190476190476
+      ],
+      "share_le0": 0.675
+    },
+    "npxgd": {
+      "mean": 0.10432332584175166,
+      "ci95": [
+        -0.19330697461565716,
+        0.3971496277729164
+      ],
+      "share_le0": 0.251
+    },
+    "points_itt": {
+      "mean": -0.12024673913043478,
+      "ci95": [
+        -0.29565217391304327,
+        0.05217391304347818
+      ],
+      "share_le0": 0.9155
+    }
+  },
+  "ceiling_ratio": {
+    "ceiling": 0.48688686106540235,
+    "jump1": {
+      "value": 0.48974196617663035,
+      "ratio": 1.0058640011459345,
+      "ratio_ci95": [
+        0.4508524737692891,
+        1.4528835968636231
+      ]
+    },
+    "jump1_5": {
+      "value": 0.3709178875671162,
+      "ratio": 0.7618153563550192,
+      "ratio_ci95": [
+        0.2990957481244689,
+        1.092337822476363
+      ]
+    },
+    "jump1_10": {
+      "value": 0.3982419204934172,
+      "ratio": 0.817935237812717,
+      "ratio_ci95": [
+        0.4116808498501841,
+        1.1996954645642075
+      ]
+    },
+    "slope_k1_10": {
+      "value": 0.00933857219426722,
+      "ci95": [
+        -0.020070070701412708,
+        0.043136199623374866
+      ]
+    }
+  },
+  "loo_unweighted": {
+    "loo_min": 0.4260054617694572,
+    "loo_max": 0.5633532715406648,
+    "loo_min_drop": "Celta Vigo / Claudio Giráldez",
+    "loo_max_drop": "Everton / David Moyes",
+    "unweighted_mean": 0.31304803623659405,
+    "unweighted_ci95": [
+      0.023535402622933334,
+      0.5888367937735518
+    ],
+    "median": 0.30563403895705754
+  },
+  "family_decomposition": {
+    "OUT": {
+      "contribution": 0.06913650537243708,
+      "share": 0.14116924859876576,
+      "n_dims": 12
+    },
+    "CONCEDED": {
+      "contribution": 0.009562232844388854,
+      "share": 0.019525042787409682,
+      "n_dims": 3
+    },
+    "POSS": {
+      "contribution": 0.2634477312429889,
+      "share": 0.5379317057504804,
+      "n_dims": 8
+    },
+    "PROG": {
+      "contribution": 0.14759549671681554,
+      "share": 0.301374002863344,
+      "n_dims": 10
+    },
+    "check_total": 0.48974196617663046,
+    "top_dims": [
+      [
+        "team_match_gk_pass_distance",
+        0.07125738321641796
+      ],
+      [
+        "pass_completion",
+        0.05422804590523477
+      ],
+      [
+        "team_match_box_cross_ratio",
+        0.03804411241343414
+      ],
+      [
+        "team_match_gk_long_pass_ratio",
+        0.03691857724806935
+      ],
+      [
+        "team_match_pace_towards_goal",
+        0.03301465743747405
+      ],
+      [
+        "team_match_directness",
+        0.028744347142826965
+      ]
+    ]
+  },
+  "offball_permutation": {
+    "stat": "mean ratio off minus on",
+    "T_obs": -0.11546836683819539,
+    "p_one_sided": 0.11159442027898606,
+    "families": {
+      "OUT": {
+        "ratio": 0.7689556752792237,
+        "p_one_sided": 0.0016999150042497876,
+        "n_dims": 12
+      },
+      "CONCEDED": {
+        "ratio": 0.606860773026976,
+        "p_one_sided": 4.999750012499375e-05,
+        "n_dims": 3
+      },
+      "POSS": {
+        "ratio": 0.8077567688464484,
+        "p_one_sided": 0.04954752262386881,
+        "n_dims": 8
+      },
+      "PROG": {
+        "ratio": 0.8874036959233866,
+        "p_one_sided": 0.10464476776161193,
+        "n_dims": 10
+      }
+    },
+    "bh_survivors": {
+      "n": 6,
+      "off_ball": 4,
+      "metrics": [
+        "team_match_deep_completions",
+        "team_match_aggressive_actions",
+        "team_match_op_passes_conceded",
+        "team_match_possessions",
+        "team_match_deep_progressions_conceded",
+        "team_match_counterpressures"
+      ]
+    },
+    "corr_possession_vs_op_passes_conceded_spells_ge10": {
+      "r": -0.9221539290014037,
+      "n_spells": 102
+    }
+  },
+  "coach_ranks": [
+    {
+      "coach": "David Moyes",
+      "clubs": "West Ham United to Everton",
+      "obs": 0.16168858455207788,
+      "n_alts": 4,
+      "rank": 1,
+      "closest": true
+    },
+    {
+      "coach": "Quique Sánchez Flores",
+      "clubs": "Getafe to Sevilla",
+      "obs": 0.37009704804723775,
+      "n_alts": 4,
+      "rank": 1,
+      "closest": true
+    },
+    {
+      "coach": "Graham Potter",
+      "clubs": "Chelsea to West Ham United",
+      "obs": 0.4411926927614863,
+      "n_alts": 4,
+      "rank": 2,
+      "closest": false
+    },
+    {
+      "coach": "Andoni Iraola",
+      "clubs": "Rayo Vallecano to AFC Bournemouth",
+      "obs": 0.25177824974942364,
+      "n_alts": 3,
+      "rank": 2,
+      "closest": false
+    },
+    {
+      "coach": "Julen Lopetegui",
+      "clubs": "Wolverhampton Wanderers to West Ham United",
+      "obs": 0.3295955776680385,
+      "n_alts": 4,
+      "rank": 4,
+      "closest": false
+    },
+    {
+      "coach": "Jagoba Arrasate",
+      "clubs": "Osasuna to Mallorca",
+      "obs": 0.22558870148938168,
+      "n_alts": 2,
+      "rank": 2,
+      "closest": false
+    },
+    {
+      "coach": "Diego Martínez Penas",
+      "clubs": "Espanyol to Las Palmas",
+      "obs": 0.31825972069311126,
+      "n_alts": 2,
+      "rank": 1,
+      "closest": true
+    },
+    {
+      "coach": "García Pimienta",
+      "clubs": "Las Palmas to Sevilla",
+      "obs": 0.35988375278094475,
+      "n_alts": 4,
+      "rank": 3,
+      "closest": false
+    },
+    {
+      "coach": "Gary O'Neil",
+      "clubs": "AFC Bournemouth to Wolverhampton Wanderers",
+      "obs": 0.3033408390130226,
+      "n_alts": 3,
+      "rank": 1,
+      "closest": true
+    }
+  ],
+  "two_by_two": {
+    "same_coach_diff_club": 0.30682501852830274,
+    "consecutive_coaches_same_club": 0.2955121247058422,
+    "diff_coach_diff_club_null": 0.391329136960106,
+    "source": "consecutive from portability_results.csv (main, mean of mean_dclub over 33 dims, portability.py); the other two from portability_rewire_vector.json"
+  }
+}

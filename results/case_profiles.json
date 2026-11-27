@@ -1,0 +1,2857 @@
+{
+  "note": "fit = (club difference minus own difference) on the off-ball families minus the same quantity on the on-ball families; positive means the coach's pattern agrees with the directional claim of the portability study. Sign-flipped dims: team_match_deep_progressions_conceded, team_match_gk_long_pass_ratio, team_match_np_shot_distance, team_match_op_passes_conceded, team_match_opp_passing_ratio, team_match_ppda",
+  "flipped": [
+    "team_match_deep_progressions_conceded",
+    "team_match_gk_long_pass_ratio",
+    "team_match_np_shot_distance",
+    "team_match_op_passes_conceded",
+    "team_match_opp_passing_ratio",
+    "team_match_ppda"
+  ],
+  "coaches": {
+    "David Moyes": {
+      "clubA": "West Ham United",
+      "nA": 76,
+      "clubB": "Everton",
+      "nB": 19,
+      "n_other_coaches_A": 2,
+      "n_other_coaches_B": 2,
+      "families": {
+        "OUT": {
+          "family_en": "Out of possession: pressing & defensive line",
+          "off_ball": true,
+          "n_dims": 12,
+          "coach_A": -0.2281681652331453,
+          "coach_B": -0.16194519240087887,
+          "clubA_others": -0.225706111033792,
+          "clubB_others": -0.09843492963399307
+        },
+        "CONCEDED": {
+          "family_en": "Conceded to the opponent",
+          "off_ball": true,
+          "n_dims": 3,
+          "coach_A": -0.6313209357913429,
+          "coach_B": -0.42173882049748035,
+          "clubA_others": -0.19197210494724706,
+          "clubB_others": -0.3162443678048358
+        },
+        "POSS": {
+          "family_en": "In possession: retention & build-up",
+          "off_ball": false,
+          "n_dims": 8,
+          "coach_A": -0.21309202470384325,
+          "coach_B": -0.3883936091014669,
+          "clubA_others": 0.039434353018260544,
+          "clubB_others": -0.09606543904336222
+        },
+        "PROG": {
+          "family_en": "In possession: progression & chance creation",
+          "off_ball": false,
+          "n_dims": 10,
+          "coach_A": -0.05691632745920624,
+          "coach_B": 0.10078123046606495,
+          "clubA_others": -0.16230542985369217,
+          "clubB_others": -0.13048377890102714
+        }
+      },
+      "gain_offball": 0.05291853855522207,
+      "gain_onball": 0.0943665820875582,
+      "fit": -0.04144804353233613,
+      "per_dim": {
+        "team_match_gk_pass_distance": {
+          "label": "GK pass distance",
+          "family": "POSS",
+          "A": 0.6485142120611694,
+          "B": 0.68192939479258,
+          "refA": 0.13709314222910748,
+          "refB": 0.9708133725485152
+        },
+        "pass_completion": {
+          "label": "Pass completion %",
+          "family": "POSS",
+          "A": -0.44801460935384274,
+          "B": -0.8688966758751447,
+          "refA": 0.015362420440023297,
+          "refB": -0.5130832239783374
+        },
+        "team_match_op_passes": {
+          "label": "Open-play passes",
+          "family": "POSS",
+          "A": -0.5135352254904995,
+          "B": -0.6851874034309535,
+          "refA": -0.03589201435611852,
+          "refB": -0.5553114380691494
+        },
+        "team_match_passes": {
+          "label": "Passes",
+          "family": "POSS",
+          "A": -0.5163017803277165,
+          "B": -0.6918421571564011,
+          "refA": -0.0416989355499805,
+          "refB": -0.549235708286155
+        },
+        "team_match_possession": {
+          "label": "Possession %",
+          "family": "POSS",
+          "A": -0.6374835057591085,
+          "B": -0.7477134778453831,
+          "refA": -0.15518534449618815,
+          "refB": -0.5313023292765555
+        },
+        "team_match_passes_inside_box": {
+          "label": "Passes inside box",
+          "family": "PROG",
+          "A": -0.3854608354265238,
+          "B": -0.48500083048564974,
+          "refA": -0.19345756547748938,
+          "refB": -0.45983476908375626
+        },
+        "team_match_deep_progressions": {
+          "label": "Deep progressions",
+          "family": "PROG",
+          "A": -0.3826652112144878,
+          "B": -0.369486648995133,
+          "refA": -0.3429733223716324,
+          "refB": -0.30712087718938436
+        },
+        "team_match_deep_completions": {
+          "label": "Deep completions",
+          "family": "PROG",
+          "A": -0.4765203576937493,
+          "B": -0.42522835805705267,
+          "refA": -0.3573674312992753,
+          "refB": -0.4986136500288221
+        },
+        "team_match_fhalf_pressures_ratio": {
+          "label": "Pressures in final half (share)",
+          "family": "OUT",
+          "A": -0.2061873376520511,
+          "B": -0.28388003517103705,
+          "refA": -0.2388907416827883,
+          "refB": -0.2708801438322731
+        },
+        "team_match_aggression": {
+          "label": "Aggression (% opponent receipts pressured)",
+          "family": "OUT",
+          "A": -0.6999042412365363,
+          "B": -0.5303654885511042,
+          "refA": -0.45457992102112527,
+          "refB": -0.24975225849651758
+        },
+        "team_match_aggressive_actions": {
+          "label": "Aggressive actions",
+          "family": "OUT",
+          "A": 0.041143841932809504,
+          "B": 0.15567689442780522,
+          "refA": -0.17160104285945119,
+          "refB": 0.20692558612605194
+        },
+        "team_match_pressures": {
+          "label": "Pressures",
+          "family": "OUT",
+          "A": 0.051691334958515925,
+          "B": 0.2526924853692936,
+          "refA": -0.15755636923887334,
+          "refB": 0.14202251467692398
+        },
+        "team_match_op_passes_conceded": {
+          "label": "Open-play passes conceded",
+          "family": "CONCEDED",
+          "A": -0.7503647635668719,
+          "B": -0.6537747332885328,
+          "refA": -0.23085410481002971,
+          "refB": -0.4078291244756286
+        },
+        "team_match_total_dribbles": {
+          "label": "Dribbles",
+          "family": "POSS",
+          "A": -0.20819428655191272,
+          "B": -0.48162815290235433,
+          "refA": 0.28105828933566274,
+          "refB": -0.026758828643022287
+        },
+        "team_match_possessions": {
+          "label": "Possession chains",
+          "family": "POSS",
+          "A": -0.0018329726075205456,
+          "B": 0.002730460952340325,
+          "refA": 0.19449885651189663,
+          "refB": 0.3068170010802644
+        },
+        "team_match_defensive_distance": {
+          "label": "Defensive distance (line height)",
+          "family": "OUT",
+          "A": -0.31021446288001475,
+          "B": -0.27932103917227996,
+          "refA": -0.31941084712228673,
+          "refB": -0.407327426370825
+        },
+        "team_match_gk_long_pass_ratio": {
+          "label": "GK long-pass ratio",
+          "family": "POSS",
+          "A": -0.027888029601314996,
+          "B": -0.3165408613464188,
+          "refA": -0.07976158996831864,
+          "refB": 0.12953764227754236
+        },
+        "team_match_np_shot_distance": {
+          "label": "Non-penalty shot distance",
+          "family": "PROG",
+          "A": 0.13554183482672238,
+          "B": 0.22155883726941583,
+          "refA": 0.10787800838800028,
+          "refB": 0.005324929262263051
+        },
+        "team_match_box_cross_ratio": {
+          "label": "Box cross ratio",
+          "family": "PROG",
+          "A": 0.4958764431874518,
+          "B": 0.46954252897235915,
+          "refA": -0.0021814287422169676,
+          "refB": 0.2541130257229652
+        },
+        "team_match_deep_progressions_conceded": {
+          "label": "Deep progressions conceded",
+          "family": "CONCEDED",
+          "A": -0.5863358909476155,
+          "B": -0.34448131923232794,
+          "refA": -0.30733889958465255,
+          "refB": -0.26249334824111875
+        },
+        "team_match_opp_passing_ratio": {
+          "label": "Opponent passing ratio",
+          "family": "CONCEDED",
+          "A": -0.557262152859541,
+          "B": -0.2669604089715804,
+          "refA": -0.03772331044705885,
+          "refB": -0.27841063069775995
+        },
+        "team_match_counterpressures": {
+          "label": "Counterpressures",
+          "family": "OUT",
+          "A": -0.5264748395509313,
+          "B": -0.2562190178622606,
+          "refA": -0.09462119040914724,
+          "refB": -0.15929926704484373
+        },
+        "team_match_ppda": {
+          "label": "PPDA (opponent passes per defensive action)",
+          "family": "OUT",
+          "A": -0.6105002096783425,
+          "B": -0.6009907266489118,
+          "refA": -0.20455763552858808,
+          "refB": -0.24409799823463604
+        },
+        "team_match_crosses_into_box": {
+          "label": "Crosses into box",
+          "family": "PROG",
+          "A": 0.13756959583759065,
+          "B": 0.3326972460865401,
+          "refA": -0.2751384059619614,
+          "refB": 0.14724627359118725
+        },
+        "team_match_defensive_action_regains": {
+          "label": "Defensive-action regains",
+          "family": "OUT",
+          "A": -0.006847380885790562,
+          "B": -0.13945607271986477,
+          "refA": -0.04084966221941753,
+          "refB": 0.05916820692072916
+        },
+        "team_match_high_press_shots": {
+          "label": "High-press shots",
+          "family": "OUT",
+          "A": -0.3310600667978655,
+          "B": -0.16682885332117325,
+          "refA": -0.12994364513567358,
+          "refB": -0.2341005126772489
+        },
+        "team_match_pace_towards_goal": {
+          "label": "Pace towards goal",
+          "family": "PROG",
+          "A": 0.10910630325280142,
+          "B": 0.7103970540974849,
+          "refA": -0.21818877619716376,
+          "refB": 0.19904758743709663
+        },
+        "team_match_np_xg_per_shot": {
+          "label": "Non-penalty xG per shot",
+          "family": "PROG",
+          "A": -0.09166658960439508,
+          "B": 0.10055920039771313,
+          "refA": -0.05670122494840618,
+          "refB": -0.10179143943757331
+        },
+        "team_match_fhalf_counterpressures_ratio": {
+          "label": "Counterpressures in final half (share)",
+          "family": "OUT",
+          "A": 0.22606686477828042,
+          "B": 0.13376427173878816,
+          "refA": -0.10315766114219,
+          "refB": 0.19595175455776
+        },
+        "team_match_pressure_regains": {
+          "label": "Pressure regains",
+          "family": "OUT",
+          "A": -0.16587521797139598,
+          "B": -0.04687242088644955,
+          "refA": -0.31087274728825814,
+          "refB": -0.0010686230900823768
+        },
+        "team_match_counter_attacking_shots": {
+          "label": "Counter-attacking shots",
+          "family": "PROG",
+          "A": 0.021181697507737463,
+          "B": 0.13843469122436466,
+          "refA": -0.2591611166245109,
+          "refB": -0.22157516111207026
+        },
+        "team_match_directness": {
+          "label": "Directness",
+          "family": "PROG",
+          "A": -0.13212615526521035,
+          "B": 0.3143385841506072,
+          "refA": -0.025763035302265716,
+          "refB": -0.32163370817217707
+        },
+        "team_match_counterpressure_regains": {
+          "label": "Counterpressure regains",
+          "family": "OUT",
+          "A": -0.1998562678144212,
+          "B": -0.18154230601335236,
+          "refA": -0.48243186875770505,
+          "refB": -0.21876098814295508
+        }
+      },
+      "fit_rank": 8
+    },
+    "Quique Sánchez Flores": {
+      "clubA": "Getafe",
+      "nA": 31,
+      "clubB": "Sevilla",
+      "nB": 22,
+      "n_other_coaches_A": 1,
+      "n_other_coaches_B": 3,
+      "families": {
+        "OUT": {
+          "family_en": "Out of possession: pressing & defensive line",
+          "off_ball": true,
+          "n_dims": 12,
+          "coach_A": -0.16329443625412196,
+          "coach_B": -0.22405756267510077,
+          "clubA_others": 0.2727572244311255,
+          "clubB_others": 0.018506367476424725
+        },
+        "CONCEDED": {
+          "family_en": "Conceded to the opponent",
+          "off_ball": true,
+          "n_dims": 3,
+          "coach_A": -0.36983580858138504,
+          "coach_B": -0.46642352836816453,
+          "clubA_others": 0.1858020505306964,
+          "clubB_others": 0.1674722253116622
+        },
+        "POSS": {
+          "family_en": "In possession: retention & build-up",
+          "off_ball": false,
+          "n_dims": 8,
+          "coach_A": -0.3562675860193563,
+          "coach_B": -0.018288798683069984,
+          "clubA_others": -0.31508097687417125,
+          "clubB_others": 0.11789411432080565
+        },
+        "PROG": {
+          "family_en": "In possession: progression & chance creation",
+          "off_ball": false,
+          "n_dims": 10,
+          "coach_A": -0.24930329179250924,
+          "coach_B": 0.12195736151830741,
+          "clubA_others": -0.12588169914057618,
+          "clubB_others": -0.014567781042517986
+        }
+      },
+      "gain_offball": 0.16504463396058305,
+      "gain_onball": -0.17120577274403048,
+      "fit": 0.33625040670461354,
+      "per_dim": {
+        "team_match_gk_pass_distance": {
+          "label": "GK pass distance",
+          "family": "POSS",
+          "A": 1.2504714919706594,
+          "B": 0.5634647708008329,
+          "refA": 1.3229258689680705,
+          "refB": 0.08727366319224046
+        },
+        "pass_completion": {
+          "label": "Pass completion %",
+          "family": "POSS",
+          "A": -1.1803185160782717,
+          "B": 0.11548770635391511,
+          "refA": -1.5192891451954138,
+          "refB": 0.04361800052134218
+        },
+        "team_match_op_passes": {
+          "label": "Open-play passes",
+          "family": "POSS",
+          "A": -0.7231937044447692,
+          "B": -0.06906910187520504,
+          "refA": -0.9698724484760467,
+          "refB": 0.1288400806018746
+        },
+        "team_match_passes": {
+          "label": "Passes",
+          "family": "POSS",
+          "A": -0.7158611790135312,
+          "B": -0.10458166877536502,
+          "refA": -0.9440365807672471,
+          "refB": 0.1311007429832444
+        },
+        "team_match_possession": {
+          "label": "Possession %",
+          "family": "POSS",
+          "A": -0.7695633833908483,
+          "B": -0.31505988076441205,
+          "refA": -0.6485369294467525,
+          "refB": 0.1660201397663459
+        },
+        "team_match_passes_inside_box": {
+          "label": "Passes inside box",
+          "family": "PROG",
+          "A": -0.4316746182757582,
+          "B": -0.6029757783602414,
+          "refA": -0.19666009607146245,
+          "refB": -0.06621804753060319
+        },
+        "team_match_deep_progressions": {
+          "label": "Deep progressions",
+          "family": "PROG",
+          "A": -0.6664505348236843,
+          "B": -0.21277390309642027,
+          "refA": -0.4034442536805898,
+          "refB": 0.037193213037417794
+        },
+        "team_match_deep_completions": {
+          "label": "Deep completions",
+          "family": "PROG",
+          "A": -0.5262483361150402,
+          "B": -0.5901741950536304,
+          "refA": -0.19565717848803466,
+          "refB": -0.06208358462006174
+        },
+        "team_match_fhalf_pressures_ratio": {
+          "label": "Pressures in final half (share)",
+          "family": "OUT",
+          "A": 0.04328787907703294,
+          "B": -0.44228470701322703,
+          "refA": 0.39773377616358324,
+          "refB": 0.10793998969191064
+        },
+        "team_match_aggression": {
+          "label": "Aggression (% opponent receipts pressured)",
+          "family": "OUT",
+          "A": -0.3994528134247102,
+          "B": -0.3566639440649556,
+          "refA": 0.4491948573616864,
+          "refB": 0.09237084844536415
+        },
+        "team_match_aggressive_actions": {
+          "label": "Aggressive actions",
+          "family": "OUT",
+          "A": 0.18457576787861882,
+          "B": 0.15643391096086467,
+          "refA": 0.5227545075803921,
+          "refB": -0.05634179360945161
+        },
+        "team_match_pressures": {
+          "label": "Pressures",
+          "family": "OUT",
+          "A": 0.15464243696869012,
+          "B": -0.01992725260545205,
+          "refA": 0.5425541483088951,
+          "refB": -0.1612928351931937
+        },
+        "team_match_op_passes_conceded": {
+          "label": "Open-play passes conceded",
+          "family": "CONCEDED",
+          "A": -0.6796775884942816,
+          "B": -0.47445656509303286,
+          "refA": -0.0766813891165666,
+          "refB": 0.14724652061363455
+        },
+        "team_match_total_dribbles": {
+          "label": "Dribbles",
+          "family": "POSS",
+          "A": -0.7619469379176118,
+          "B": -0.4686701855678956,
+          "refA": -0.28216226430702324,
+          "refB": -0.04974059172879638
+        },
+        "team_match_possessions": {
+          "label": "Possession chains",
+          "family": "POSS",
+          "A": -0.028296789677838215,
+          "B": -0.0066215932912014885,
+          "refA": 0.3417618740980639,
+          "refB": 0.036456607262663254
+        },
+        "team_match_defensive_distance": {
+          "label": "Defensive distance (line height)",
+          "family": "OUT",
+          "A": -0.1279873615942704,
+          "B": -0.5998406050994161,
+          "refA": 0.395294032292976,
+          "refB": -0.010654822604453218
+        },
+        "team_match_gk_long_pass_ratio": {
+          "label": "GK long-pass ratio",
+          "family": "POSS",
+          "A": 0.07856833039736036,
+          "B": 0.13873956365477128,
+          "refA": 0.17856181013297934,
+          "refB": 0.3995842719675308
+        },
+        "team_match_np_shot_distance": {
+          "label": "Non-penalty shot distance",
+          "family": "PROG",
+          "A": -0.07560142418584942,
+          "B": 0.4255711885725047,
+          "refA": -0.27210673627605614,
+          "refB": -0.2307376072434778
+        },
+        "team_match_box_cross_ratio": {
+          "label": "Box cross ratio",
+          "family": "PROG",
+          "A": 0.033121457706103336,
+          "B": 0.6172696088094086,
+          "refA": 0.033401661150846786,
+          "refB": 0.3459335316431955
+        },
+        "team_match_deep_progressions_conceded": {
+          "label": "Deep progressions conceded",
+          "family": "CONCEDED",
+          "A": -0.2530330189496354,
+          "B": -0.4668459898475968,
+          "refA": 0.25188453678580514,
+          "refB": 0.17978485340773678
+        },
+        "team_match_opp_passing_ratio": {
+          "label": "Opponent passing ratio",
+          "family": "CONCEDED",
+          "A": -0.176796818300238,
+          "B": -0.45796803016386395,
+          "refA": 0.38220300392285067,
+          "refB": 0.17538530191361526
+        },
+        "team_match_counterpressures": {
+          "label": "Counterpressures",
+          "family": "OUT",
+          "A": -0.2322194417048745,
+          "B": -0.26485552032154386,
+          "refA": 0.25388034101519397,
+          "refB": -0.16915620105894624
+        },
+        "team_match_ppda": {
+          "label": "PPDA (opponent passes per defensive action)",
+          "family": "OUT",
+          "A": -0.33674019041769027,
+          "B": -0.5184252758969268,
+          "refA": 0.3360747780150073,
+          "refB": 0.07283402907950458
+        },
+        "team_match_crosses_into_box": {
+          "label": "Crosses into box",
+          "family": "PROG",
+          "A": -0.029207657636941175,
+          "B": 0.20431208807158,
+          "refA": 0.15064586437578678,
+          "refB": 0.41488221787802515
+        },
+        "team_match_defensive_action_regains": {
+          "label": "Defensive-action regains",
+          "family": "OUT",
+          "A": -0.3341112027450257,
+          "B": 0.2541152185636367,
+          "refA": -0.11533398955126901,
+          "refB": 0.09859995305049647
+        },
+        "team_match_high_press_shots": {
+          "label": "High-press shots",
+          "family": "OUT",
+          "A": -0.43007959256857115,
+          "B": -0.45305704834382915,
+          "refA": -0.11775896271037883,
+          "refB": 0.2631557531972942
+        },
+        "team_match_pace_towards_goal": {
+          "label": "Pace towards goal",
+          "family": "PROG",
+          "A": 0.2521192970997721,
+          "B": 0.545808108942474,
+          "refA": 0.16590714660509676,
+          "refB": -0.28340251140090206
+        },
+        "team_match_np_xg_per_shot": {
+          "label": "Non-penalty xG per shot",
+          "family": "PROG",
+          "A": -0.4973708227105688,
+          "B": 0.3304645724357996,
+          "refA": -0.21147496721342499,
+          "refB": -0.23295325606751363
+        },
+        "team_match_fhalf_counterpressures_ratio": {
+          "label": "Counterpressures in final half (share)",
+          "family": "OUT",
+          "A": 0.33769519088693334,
+          "B": -0.20197768544209618,
+          "refA": 0.6029908588473626,
+          "refB": -0.01442601181479991
+        },
+        "team_match_pressure_regains": {
+          "label": "Pressure regains",
+          "family": "OUT",
+          "A": -0.4307258506986365,
+          "B": 0.19972663371295074,
+          "refA": 0.014360152106402702,
+          "refB": 0.137409367809313
+        },
+        "team_match_counter_attacking_shots": {
+          "label": "Counter-attacking shots",
+          "family": "PROG",
+          "A": -0.393511328439332,
+          "B": 0.3819195540196312,
+          "refA": -0.20708017587002606,
+          "refB": 0.07411422062349109
+        },
+        "team_match_directness": {
+          "label": "Directness",
+          "family": "PROG",
+          "A": -0.15820895054379366,
+          "B": 0.12015237084196832,
+          "refA": -0.12234825593789814,
+          "refB": -0.14240598674475094
+        },
+        "team_match_counterpressure_regains": {
+          "label": "Counterpressure regains",
+          "family": "OUT",
+          "A": -0.38841805670695995,
+          "B": -0.44193447655121426,
+          "refA": -0.008657806256345756,
+          "refB": -0.1383618672759416
+        }
+      },
+      "fit_rank": 1
+    },
+    "Graham Potter": {
+      "clubA": "Chelsea",
+      "nA": 22,
+      "clubB": "West Ham United",
+      "nB": 18,
+      "n_other_coaches_A": 2,
+      "n_other_coaches_B": 2,
+      "families": {
+        "OUT": {
+          "family_en": "Out of possession: pressing & defensive line",
+          "off_ball": true,
+          "n_dims": 12,
+          "coach_A": 0.146887731834421,
+          "coach_B": -0.24892539661919513,
+          "clubA_others": 0.02035463757291059,
+          "clubB_others": -0.21532749534076714
+        },
+        "CONCEDED": {
+          "family_en": "Conceded to the opponent",
+          "off_ball": true,
+          "n_dims": 3,
+          "coach_A": 0.34506964004776264,
+          "coach_B": -0.10312120520633637,
+          "clubA_others": 0.3774923446233232,
+          "clubB_others": -0.45607197023975027
+        },
+        "POSS": {
+          "family_en": "In possession: retention & build-up",
+          "off_ball": false,
+          "n_dims": 8,
+          "coach_A": 0.25542828632933073,
+          "coach_B": 0.1680364296127553,
+          "clubA_others": 0.3442105061787085,
+          "clubB_others": -0.15112987414003876
+        },
+        "PROG": {
+          "family_en": "In possession: progression & chance creation",
+          "off_ball": false,
+          "n_dims": 10,
+          "coach_A": 0.14610089961776057,
+          "coach_B": -0.1389555314707645,
+          "clubA_others": 0.13730156952862085,
+          "clubB_others": -0.12128582784791304
+        }
+      },
+      "gain_offball": -0.14910687005194997,
+      "gain_onball": -0.1890265061776691,
+      "fit": 0.03991963612571914,
+      "per_dim": {
+        "team_match_gk_pass_distance": {
+          "label": "GK pass distance",
+          "family": "POSS",
+          "A": -0.8005653635331079,
+          "B": 0.108085623514442,
+          "refA": -0.4346163429105252,
+          "refB": 0.4073074365024712
+        },
+        "pass_completion": {
+          "label": "Pass completion %",
+          "family": "POSS",
+          "A": 0.835452430296915,
+          "B": 0.19531457683308537,
+          "refA": 0.775396967975135,
+          "refB": -0.30630217265344073
+        },
+        "team_match_op_passes": {
+          "label": "Open-play passes",
+          "family": "POSS",
+          "A": 0.7729360819025288,
+          "B": 0.22148287945185657,
+          "refA": 0.6600434755402445,
+          "refB": -0.40340106682729654
+        },
+        "team_match_passes": {
+          "label": "Passes",
+          "family": "POSS",
+          "A": 0.7801741012924406,
+          "B": 0.209597933557563,
+          "refA": 0.6526814269241088,
+          "refB": -0.4046487924926202
+        },
+        "team_match_possession": {
+          "label": "Possession %",
+          "family": "POSS",
+          "A": 0.7047643786377296,
+          "B": 0.01827175558678582,
+          "refA": 0.6330509849289582,
+          "refB": -0.4830629751691353
+        },
+        "team_match_passes_inside_box": {
+          "label": "Passes inside box",
+          "family": "PROG",
+          "A": -0.06622277707007941,
+          "B": -0.33657074875657117,
+          "refA": 0.3136754403173071,
+          "refB": -0.2179026088124657
+        },
+        "team_match_deep_progressions": {
+          "label": "Deep progressions",
+          "family": "PROG",
+          "A": 0.5050133053058102,
+          "B": -0.3705833739847297,
+          "refA": 0.37225765328534954,
+          "refB": -0.34901424098651146
+        },
+        "team_match_deep_completions": {
+          "label": "Deep completions",
+          "family": "PROG",
+          "A": -0.020659327246639922,
+          "B": -0.3549841455166546,
+          "refA": 0.2771550519232445,
+          "refB": -0.4181355373878226
+        },
+        "team_match_fhalf_pressures_ratio": {
+          "label": "Pressures in final half (share)",
+          "family": "OUT",
+          "A": -0.3219242714257968,
+          "B": -0.4090716976231548,
+          "refA": 0.2161457863718934,
+          "refB": -0.13744856169723646
+        },
+        "team_match_aggression": {
+          "label": "Aggression (% opponent receipts pressured)",
+          "family": "OUT",
+          "A": 0.3351718076700721,
+          "B": -0.432840264063751,
+          "refA": 0.1611870161370582,
+          "refB": -0.5881119096075179
+        },
+        "team_match_aggressive_actions": {
+          "label": "Aggressive actions",
+          "family": "OUT",
+          "A": -0.20986873514426224,
+          "B": -0.23508941297640526,
+          "refA": -0.3527052632196775,
+          "refB": -0.0334844154048438
+        },
+        "team_match_pressures": {
+          "label": "Pressures",
+          "family": "OUT",
+          "A": -0.07779970013238653,
+          "B": -0.12676701430727222,
+          "refA": -0.35648947026328587,
+          "refB": -0.06832719460597925
+        },
+        "team_match_op_passes_conceded": {
+          "label": "Open-play passes conceded",
+          "family": "CONCEDED",
+          "A": 0.5373487546282193,
+          "B": -0.15768931368909603,
+          "refA": 0.521766278552052,
+          "refB": -0.5271918297489177
+        },
+        "team_match_total_dribbles": {
+          "label": "Dribbles",
+          "family": "POSS",
+          "A": 0.19569511508518617,
+          "B": 0.419633831436286,
+          "refA": 0.21918768342059317,
+          "refB": -0.032855769658436645
+        },
+        "team_match_possessions": {
+          "label": "Possession chains",
+          "family": "POSS",
+          "A": 0.10527711520578481,
+          "B": -0.010970776801340657,
+          "refA": -0.0011785915748808093,
+          "refB": 0.1990677586088067
+        },
+        "team_match_defensive_distance": {
+          "label": "Defensive distance (line height)",
+          "family": "OUT",
+          "A": 0.03170610199752224,
+          "B": -0.3403204853983874,
+          "refA": 0.19872846168453254,
+          "refB": -0.3043578358631004
+        },
+        "team_match_gk_long_pass_ratio": {
+          "label": "GK long-pass ratio",
+          "family": "POSS",
+          "A": -0.5503075682528312,
+          "B": 0.18287561332336433,
+          "refA": 0.24911844512603462,
+          "refB": -0.1851434114306583
+        },
+        "team_match_np_shot_distance": {
+          "label": "Non-penalty shot distance",
+          "family": "PROG",
+          "A": 0.13041369687361984,
+          "B": 0.20327200612945495,
+          "refA": -0.09382025787432519,
+          "refB": 0.074012922736634
+        },
+        "team_match_box_cross_ratio": {
+          "label": "Box cross ratio",
+          "family": "PROG",
+          "A": 0.2843268526064348,
+          "B": 0.3211928329778869,
+          "refA": -0.08478900793755757,
+          "refB": 0.08516037636256546
+        },
+        "team_match_deep_progressions_conceded": {
+          "label": "Deep progressions conceded",
+          "family": "CONCEDED",
+          "A": 0.30261472356327074,
+          "B": -0.22676617034894728,
+          "refA": 0.35140031229260926,
+          "refB": -0.48712375988398665
+        },
+        "team_match_opp_passing_ratio": {
+          "label": "Opponent passing ratio",
+          "family": "CONCEDED",
+          "A": 0.1952454419517979,
+          "B": 0.07509186841903419,
+          "refA": 0.2593104430253085,
+          "refB": -0.3539003210863464
+        },
+        "team_match_counterpressures": {
+          "label": "Counterpressures",
+          "family": "OUT",
+          "A": 0.32253726846571507,
+          "B": 0.3260145091849662,
+          "refA": -0.027635373415102013,
+          "refB": -0.5208658647770961
+        },
+        "team_match_ppda": {
+          "label": "PPDA (opponent passes per defensive action)",
+          "family": "OUT",
+          "A": 0.5967327037845946,
+          "B": -0.37080422977497407,
+          "refA": 0.30743235152546944,
+          "refB": -0.3244056254802723
+        },
+        "team_match_crosses_into_box": {
+          "label": "Crosses into box",
+          "family": "PROG",
+          "A": 0.2089766961079696,
+          "B": -0.20857035607875293,
+          "refA": -0.18594350293983525,
+          "refB": -0.10206843000378957
+        },
+        "team_match_defensive_action_regains": {
+          "label": "Defensive-action regains",
+          "family": "OUT",
+          "A": 0.3274757720493192,
+          "B": 0.0010102866401106873,
+          "refA": -0.10795701680805855,
+          "refB": -0.044778495982368154
+        },
+        "team_match_high_press_shots": {
+          "label": "High-press shots",
+          "family": "OUT",
+          "A": 0.25355256766522144,
+          "B": -0.7141577489769745,
+          "refA": 0.2441342014034255,
+          "refB": 0.06160519595388092
+        },
+        "team_match_pace_towards_goal": {
+          "label": "Pace towards goal",
+          "family": "PROG",
+          "A": -0.000834683530577408,
+          "B": -0.3671556425478841,
+          "refA": -0.06943606104407311,
+          "refB": 0.019942196703179003
+        },
+        "team_match_np_xg_per_shot": {
+          "label": "Non-penalty xG per shot",
+          "family": "PROG",
+          "A": -0.16051989750375226,
+          "B": 0.27609174325239877,
+          "refA": 0.2883304362590631,
+          "refB": -0.2405803913768031
+        },
+        "team_match_fhalf_counterpressures_ratio": {
+          "label": "Counterpressures in final half (share)",
+          "family": "OUT",
+          "A": -0.2987098015257067,
+          "B": -0.2566310479504885,
+          "refA": 0.009168462484548473,
+          "refB": 0.13819129522219448
+        },
+        "team_match_pressure_regains": {
+          "label": "Pressure regains",
+          "family": "OUT",
+          "A": 0.4245279687377062,
+          "B": -0.15760502403214563,
+          "refA": -0.04524011580124351,
+          "refB": -0.3150078442578833
+        },
+        "team_match_counter_attacking_shots": {
+          "label": "Counter-attacking shots",
+          "family": "PROG",
+          "A": 0.21830311463230928,
+          "B": -0.29845537071620737,
+          "refA": 0.3660553470314346,
+          "refB": -0.09934258251253851
+        },
+        "team_match_directness": {
+          "label": "Directness",
+          "family": "PROG",
+          "A": 0.36221201600251113,
+          "B": -0.25379225946658607,
+          "refA": 0.1895305962656006,
+          "refB": 0.03507001679842214
+        },
+        "team_match_counterpressure_regains": {
+          "label": "Counterpressure regains",
+          "family": "OUT",
+          "A": 0.3792510998710535,
+          "B": -0.2708426301518648,
+          "refA": -0.002513389224633105,
+          "refB": -0.44693868758898325
+        }
+      },
+      "fit_rank": 5
+    },
+    "Andoni Iraola": {
+      "clubA": "Rayo Vallecano",
+      "nA": 38,
+      "clubB": "AFC Bournemouth",
+      "nB": 76,
+      "n_other_coaches_A": 2,
+      "n_other_coaches_B": 1,
+      "families": {
+        "OUT": {
+          "family_en": "Out of possession: pressing & defensive line",
+          "off_ball": true,
+          "n_dims": 12,
+          "coach_A": 0.3412063417055367,
+          "coach_B": 0.39949299219985024,
+          "clubA_others": 0.3202728179263958,
+          "clubB_others": -0.1008569620982366
+        },
+        "CONCEDED": {
+          "family_en": "Conceded to the opponent",
+          "off_ball": true,
+          "n_dims": 3,
+          "coach_A": 0.3031208965544576,
+          "coach_B": 0.18827711276143752,
+          "clubA_others": 0.21586515249751756,
+          "clubB_others": -0.6343955204767443
+        },
+        "POSS": {
+          "family_en": "In possession: retention & build-up",
+          "off_ball": false,
+          "n_dims": 8,
+          "coach_A": 0.09747219086985663,
+          "coach_B": -0.06356131382614086,
+          "clubA_others": 0.09699487728097417,
+          "clubB_others": -0.19394580819431873
+        },
+        "PROG": {
+          "family_en": "In possession: progression & chance creation",
+          "off_ball": false,
+          "n_dims": 10,
+          "coach_A": -0.13049466753836497,
+          "coach_B": 0.08261725442139786,
+          "clubA_others": -0.22406578394077975,
+          "clubB_others": 0.002773101300266623
+        }
+      },
+      "gain_offball": 0.1956963022990557,
+      "gain_onball": -0.11200871140263383,
+      "fit": 0.30770501370168957,
+      "per_dim": {
+        "team_match_gk_pass_distance": {
+          "label": "GK pass distance",
+          "family": "POSS",
+          "A": 0.0835617418513725,
+          "B": 0.36200675673132054,
+          "refA": 0.41231211651247046,
+          "refB": 0.376911099490149
+        },
+        "pass_completion": {
+          "label": "Pass completion %",
+          "family": "POSS",
+          "A": -0.20591815586642592,
+          "B": -0.661949647534535,
+          "refA": -0.2820508324307524,
+          "refB": -0.3673965291763348
+        },
+        "team_match_op_passes": {
+          "label": "Open-play passes",
+          "family": "POSS",
+          "A": -0.11822797225657065,
+          "B": -0.4942219983749395,
+          "refA": -0.20741390122583114,
+          "refB": -0.6346251089232889
+        },
+        "team_match_passes": {
+          "label": "Passes",
+          "family": "POSS",
+          "A": -0.08102301085385986,
+          "B": -0.47894097192397855,
+          "refA": -0.18054462776990896,
+          "refB": -0.6345816815540494
+        },
+        "team_match_possession": {
+          "label": "Possession %",
+          "family": "POSS",
+          "A": 0.09024114216574758,
+          "B": -0.2660221842788124,
+          "refA": -0.00021177685358292342,
+          "refB": -0.7143725921183909
+        },
+        "team_match_passes_inside_box": {
+          "label": "Passes inside box",
+          "family": "PROG",
+          "A": -0.17664562678464077,
+          "B": -0.034846284093330335,
+          "refA": -0.26948426780423107,
+          "refB": -0.1441897226692566
+        },
+        "team_match_deep_progressions": {
+          "label": "Deep progressions",
+          "family": "PROG",
+          "A": 0.24083158545331526,
+          "B": 0.08475037406226897,
+          "refA": -0.13705392490784035,
+          "refB": -0.5256092573446496
+        },
+        "team_match_deep_completions": {
+          "label": "Deep completions",
+          "family": "PROG",
+          "A": -0.225924662938679,
+          "B": -0.10649754972856736,
+          "refA": -0.15395314046003578,
+          "refB": -0.30451603080813744
+        },
+        "team_match_fhalf_pressures_ratio": {
+          "label": "Pressures in final half (share)",
+          "family": "OUT",
+          "A": 0.46486418884095587,
+          "B": 0.23315662981574495,
+          "refA": 0.23074221982995213,
+          "refB": -0.4071312672456576
+        },
+        "team_match_aggression": {
+          "label": "Aggression (% opponent receipts pressured)",
+          "family": "OUT",
+          "A": 0.5117229208653754,
+          "B": 0.5452611342682285,
+          "refA": 0.49607815276698397,
+          "refB": -0.410587892999863
+        },
+        "team_match_aggressive_actions": {
+          "label": "Aggressive actions",
+          "family": "OUT",
+          "A": 0.32716167128850066,
+          "B": 0.5235916774399532,
+          "refA": 0.19282172586901508,
+          "refB": 0.30170564834498503
+        },
+        "team_match_pressures": {
+          "label": "Pressures",
+          "family": "OUT",
+          "A": 0.34449415241497894,
+          "B": 0.6565586754918654,
+          "refA": 0.30302014316256504,
+          "refB": 0.3769548458610035
+        },
+        "team_match_op_passes_conceded": {
+          "label": "Open-play passes conceded",
+          "family": "CONCEDED",
+          "A": 0.23290985983154674,
+          "B": 0.05693165310566323,
+          "refA": 0.22832512595374727,
+          "refB": -0.7043576549561489
+        },
+        "team_match_total_dribbles": {
+          "label": "Dribbles",
+          "family": "POSS",
+          "A": -0.06518224842289873,
+          "B": 0.29103470256105995,
+          "refA": -0.10488968781771726,
+          "refB": 0.19464054387110186
+        },
+        "team_match_possessions": {
+          "label": "Possession chains",
+          "family": "POSS",
+          "A": 0.5462796219100348,
+          "B": 0.8212650649383124,
+          "refA": 0.7498483659027948,
+          "refB": 0.10905161133465642
+        },
+        "team_match_defensive_distance": {
+          "label": "Defensive distance (line height)",
+          "family": "OUT",
+          "A": 0.46313127653353664,
+          "B": 0.2978054205694073,
+          "refA": 0.10204129779315985,
+          "refB": -0.3336356107069948
+        },
+        "team_match_gk_long_pass_ratio": {
+          "label": "GK long-pass ratio",
+          "family": "POSS",
+          "A": 0.5300464084314533,
+          "B": -0.08166223272755448,
+          "refA": 0.3889093619303208,
+          "refB": 0.11880619152160692
+        },
+        "team_match_np_shot_distance": {
+          "label": "Non-penalty shot distance",
+          "family": "PROG",
+          "A": -0.835464394083537,
+          "B": 0.026203205492849112,
+          "refA": -0.904196955530316,
+          "refB": 0.5972212115486843
+        },
+        "team_match_box_cross_ratio": {
+          "label": "Box cross ratio",
+          "family": "PROG",
+          "A": 0.2831746675244718,
+          "B": 0.1044368644304658,
+          "refA": -0.08321154157360292,
+          "refB": 0.12409719788957937
+        },
+        "team_match_deep_progressions_conceded": {
+          "label": "Deep progressions conceded",
+          "family": "CONCEDED",
+          "A": 0.28264594952804617,
+          "B": 0.15417488202551946,
+          "refA": 0.02480003874025537,
+          "refB": -0.7399655169856109
+        },
+        "team_match_opp_passing_ratio": {
+          "label": "Opponent passing ratio",
+          "family": "CONCEDED",
+          "A": 0.39380688030378,
+          "B": 0.3537248031531298,
+          "refA": 0.39447029279854995,
+          "refB": -0.45886338948847305
+        },
+        "team_match_counterpressures": {
+          "label": "Counterpressures",
+          "family": "OUT",
+          "A": 0.4935614231582876,
+          "B": 0.28223650050597804,
+          "refA": 0.5963778451055006,
+          "refB": -0.08827991911381922
+        },
+        "team_match_ppda": {
+          "label": "PPDA (opponent passes per defensive action)",
+          "family": "OUT",
+          "A": 0.5469288423862573,
+          "B": 0.47842228118795876,
+          "refA": 0.4647074367398162,
+          "refB": -0.5458296318287978
+        },
+        "team_match_crosses_into_box": {
+          "label": "Crosses into box",
+          "family": "PROG",
+          "A": 0.2660539565531785,
+          "B": 0.2647233651430889,
+          "refA": -0.006329252923116341,
+          "refB": -0.29142534711791523
+        },
+        "team_match_defensive_action_regains": {
+          "label": "Defensive-action regains",
+          "family": "OUT",
+          "A": 0.24989361129366935,
+          "B": 0.4670902820899663,
+          "refA": 0.4673183154082272,
+          "refB": 0.2561079060783511
+        },
+        "team_match_high_press_shots": {
+          "label": "High-press shots",
+          "family": "OUT",
+          "A": 0.29825925330335573,
+          "B": 0.5148923473047353,
+          "refA": 0.07606040154604231,
+          "refB": -0.16013466806167603
+        },
+        "team_match_pace_towards_goal": {
+          "label": "Pace towards goal",
+          "family": "PROG",
+          "A": -0.03981172846346033,
+          "B": 0.2263481924566452,
+          "refA": 0.013920337632559392,
+          "refB": 0.26348343935027974
+        },
+        "team_match_np_xg_per_shot": {
+          "label": "Non-penalty xG per shot",
+          "family": "PROG",
+          "A": -0.4328312018261437,
+          "B": -0.04287211949084211,
+          "refA": -0.375023241802289,
+          "refB": 0.15432795849658304
+        },
+        "team_match_fhalf_counterpressures_ratio": {
+          "label": "Counterpressures in final half (share)",
+          "family": "OUT",
+          "A": 0.15744652505489326,
+          "B": 0.3362657844556098,
+          "refA": 0.15934250882389733,
+          "refB": -0.04460067451686223
+        },
+        "team_match_pressure_regains": {
+          "label": "Pressure regains",
+          "family": "OUT",
+          "A": 0.22181996454339073,
+          "B": 0.44038260850322086,
+          "refA": 0.4777127861997542,
+          "refB": 0.03931885078414202
+        },
+        "team_match_counter_attacking_shots": {
+          "label": "Counter-attacking shots",
+          "family": "PROG",
+          "A": -0.12341626864959016,
+          "B": 0.292531464438987,
+          "refA": 0.05399658579512401,
+          "refB": -0.1331712984325073
+        },
+        "team_match_directness": {
+          "label": "Directness",
+          "family": "PROG",
+          "A": -0.2609130021685641,
+          "B": 0.011395031502413609,
+          "refA": -0.37932243783404973,
+          "refB": 0.28751286209000587
+        },
+        "team_match_counterpressure_regains": {
+          "label": "Counterpressure regains",
+          "family": "OUT",
+          "A": 0.015192270783238978,
+          "B": 0.018252564765533906,
+          "refA": 0.27705098187183574,
+          "refB": -0.19417113177364995
+        }
+      },
+      "fit_rank": 2
+    },
+    "Julen Lopetegui": {
+      "clubA": "Wolverhampton Wanderers",
+      "nA": 23,
+      "clubB": "West Ham United",
+      "nB": 20,
+      "n_other_coaches_A": 2,
+      "n_other_coaches_B": 2,
+      "families": {
+        "OUT": {
+          "family_en": "Out of possession: pressing & defensive line",
+          "off_ball": true,
+          "n_dims": 12,
+          "coach_A": -0.012440469329870994,
+          "coach_B": -0.202486825448389,
+          "clubA_others": -0.05508392613828749,
+          "clubB_others": -0.23854678092617018
+        },
+        "CONCEDED": {
+          "family_en": "Conceded to the opponent",
+          "off_ball": true,
+          "n_dims": 3,
+          "coach_A": -0.04917859598485085,
+          "coach_B": -0.2808230046881577,
+          "clubA_others": -0.19030520399256354,
+          "clubB_others": -0.3672210704988396
+        },
+        "POSS": {
+          "family_en": "In possession: retention & build-up",
+          "off_ball": false,
+          "n_dims": 8,
+          "coach_A": 0.08040690365146708,
+          "coach_B": -0.08916772357623423,
+          "clubA_others": 0.14526454991371415,
+          "clubB_others": -0.022527797545543966
+        },
+        "PROG": {
+          "family_en": "In possession: progression & chance creation",
+          "off_ball": false,
+          "n_dims": 10,
+          "coach_A": -0.15947476729213847,
+          "coach_B": -0.1856553282366198,
+          "clubA_others": -0.1357932353848977,
+          "clubB_others": -0.09793592946498539
+        }
+      },
+      "gain_offball": -0.2203148992118735,
+      "gain_onball": -0.0761475123028292,
+      "fit": -0.1441673869090443,
+      "per_dim": {
+        "team_match_gk_pass_distance": {
+          "label": "GK pass distance",
+          "family": "POSS",
+          "A": -0.022868536443817526,
+          "B": 0.16610066094377296,
+          "refA": 0.1861857699541131,
+          "refB": 0.3782999177878057
+        },
+        "pass_completion": {
+          "label": "Pass completion %",
+          "family": "POSS",
+          "A": 0.11480186030931475,
+          "B": -0.16458973595303877,
+          "refA": 0.09429449905264115,
+          "refB": -0.12635001626037867
+        },
+        "team_match_op_passes": {
+          "label": "Open-play passes",
+          "family": "POSS",
+          "A": -0.08610050958455204,
+          "B": -0.2932669081640936,
+          "refA": -0.06984802138807522,
+          "refB": -0.14602617301932144
+        },
+        "team_match_passes": {
+          "label": "Passes",
+          "family": "POSS",
+          "A": -0.1000556769695276,
+          "B": -0.292995804657524,
+          "refA": -0.06454534054723822,
+          "refB": -0.15335192338507672
+        },
+        "team_match_possession": {
+          "label": "Possession %",
+          "family": "POSS",
+          "A": 0.010144033293091088,
+          "B": -0.32864244457916214,
+          "refA": -0.1126675375313879,
+          "refB": -0.30960587508616133
+        },
+        "team_match_passes_inside_box": {
+          "label": "Passes inside box",
+          "family": "PROG",
+          "A": -0.6725315597791736,
+          "B": -0.050344382198407575,
+          "refA": -0.3853336433222753,
+          "refB": -0.3610157920915475
+        },
+        "team_match_deep_progressions": {
+          "label": "Deep progressions",
+          "family": "PROG",
+          "A": -0.364243836680166,
+          "B": -0.31536327075853515,
+          "refA": -0.2667361855202257,
+          "refB": -0.3766242925996087
+        },
+        "team_match_deep_completions": {
+          "label": "Deep completions",
+          "family": "PROG",
+          "A": -0.5918357493125008,
+          "B": -0.35975071708189593,
+          "refA": -0.3984670853952692,
+          "refB": -0.4157522516052019
+        },
+        "team_match_fhalf_pressures_ratio": {
+          "label": "Pressures in final half (share)",
+          "family": "OUT",
+          "A": -0.33113006571066306,
+          "B": -0.06870978574242179,
+          "refA": -0.42058926989807605,
+          "refB": -0.30762951763760293
+        },
+        "team_match_aggression": {
+          "label": "Aggression (% opponent receipts pressured)",
+          "family": "OUT",
+          "A": 0.22915687862903597,
+          "B": -0.47631957797849955,
+          "refA": -0.12887774299530275,
+          "refB": -0.5663722526501436
+        },
+        "team_match_aggressive_actions": {
+          "label": "Aggressive actions",
+          "family": "OUT",
+          "A": 0.13836855853414834,
+          "B": -0.10811267274249711,
+          "refA": 0.09871153226786075,
+          "refB": -0.09697278552179787
+        },
+        "team_match_pressures": {
+          "label": "Pressures",
+          "family": "OUT",
+          "A": 0.11902732084200758,
+          "B": -0.18834572417047443,
+          "refA": 0.0878750604555647,
+          "refB": -0.03753783967437815
+        },
+        "team_match_op_passes_conceded": {
+          "label": "Open-play passes conceded",
+          "family": "CONCEDED",
+          "A": 0.14280279037588473,
+          "B": -0.30401889593096343,
+          "refA": -0.1525091239063413,
+          "refB": -0.45402703862798394
+        },
+        "team_match_total_dribbles": {
+          "label": "Dribbles",
+          "family": "POSS",
+          "A": -0.041652184467315674,
+          "B": 0.14248274723503943,
+          "refA": 0.30735073800984214,
+          "refB": 0.10571977244218665
+        },
+        "team_match_possessions": {
+          "label": "Possession chains",
+          "family": "POSS",
+          "A": 0.26901955429472735,
+          "B": 0.39996848982513394,
+          "refA": 0.2852169689700679,
+          "refB": -0.006401874704430601
+        },
+        "team_match_defensive_distance": {
+          "label": "Defensive distance (line height)",
+          "family": "OUT",
+          "A": -0.18573227027472666,
+          "B": -0.2985012088461861,
+          "refA": -0.3640598498308628,
+          "refB": -0.3252674741392011
+        },
+        "team_match_gk_long_pass_ratio": {
+          "label": "GK long-pass ratio",
+          "family": "POSS",
+          "A": 0.49996668877981615,
+          "B": -0.3423987932600016,
+          "refA": 0.5361293227897502,
+          "refB": 0.07749379186102466
+        },
+        "team_match_np_shot_distance": {
+          "label": "Non-penalty shot distance",
+          "family": "PROG",
+          "A": -0.21020251575172064,
+          "B": 0.012484010646545604,
+          "refA": -0.38721785929892955,
+          "refB": 0.16940692047808867
+        },
+        "team_match_box_cross_ratio": {
+          "label": "Box cross ratio",
+          "family": "PROG",
+          "A": 0.4437365161595223,
+          "B": -0.32555569046232086,
+          "refA": 0.22188038485999842,
+          "refB": 0.4085346380826693
+        },
+        "team_match_deep_progressions_conceded": {
+          "label": "Deep progressions conceded",
+          "family": "CONCEDED",
+          "A": -0.22696567868539902,
+          "B": -0.3879116288203578,
+          "refA": -0.2511371790425674,
+          "refB": -0.4065510306482814
+        },
+        "team_match_opp_passing_ratio": {
+          "label": "Opponent passing ratio",
+          "family": "CONCEDED",
+          "A": -0.06337289964503826,
+          "B": -0.1505384893131519,
+          "refA": -0.16726930902878195,
+          "refB": -0.24108514222025337
+        },
+        "team_match_counterpressures": {
+          "label": "Counterpressures",
+          "family": "OUT",
+          "A": -0.08414975545751631,
+          "B": -0.5152568900032607,
+          "refA": 0.12099754699438993,
+          "refB": -0.10023016518298256
+        },
+        "team_match_ppda": {
+          "label": "PPDA (opponent passes per defensive action)",
+          "family": "OUT",
+          "A": 0.08589197618819112,
+          "B": -0.03831104128220211,
+          "refA": 0.06453677799376212,
+          "refB": -0.4906522197266583
+        },
+        "team_match_crosses_into_box": {
+          "label": "Crosses into box",
+          "family": "PROG",
+          "A": -0.08316429360357913,
+          "B": -0.3417064558451698,
+          "refA": -0.1698544103897579,
+          "refB": -0.03550038012058114
+        },
+        "team_match_defensive_action_regains": {
+          "label": "Defensive-action regains",
+          "family": "OUT",
+          "A": 0.4306464355157852,
+          "B": -0.08270961107894574,
+          "refA": 0.24980487264668116,
+          "refB": -0.002918547122839937
+        },
+        "team_match_high_press_shots": {
+          "label": "High-press shots",
+          "family": "OUT",
+          "A": -0.22005151361476943,
+          "B": 0.4542704587056273,
+          "refA": -0.2783887410459631,
+          "refB": -0.52260890788742
+        },
+        "team_match_pace_towards_goal": {
+          "label": "Pace towards goal",
+          "family": "PROG",
+          "A": 0.05954450348058997,
+          "B": -0.06922190984644341,
+          "refA": 0.11740662772325022,
+          "refB": -0.12902466964754133
+        },
+        "team_match_np_xg_per_shot": {
+          "label": "Non-penalty xG per shot",
+          "family": "PROG",
+          "A": -0.2948788256311499,
+          "B": -0.38949419314921113,
+          "refA": -0.0024463523333283672,
+          "refB": 0.09221257682400184
+        },
+        "team_match_fhalf_counterpressures_ratio": {
+          "label": "Counterpressures in final half (share)",
+          "family": "OUT",
+          "A": -0.5213212302779834,
+          "B": 0.05031572566610852,
+          "refA": -0.482590075341936,
+          "refB": -0.015282091586104052
+        },
+        "team_match_pressure_regains": {
+          "label": "Pressure regains",
+          "family": "OUT",
+          "A": 0.26513062846769464,
+          "B": -0.4641404705443707,
+          "refA": 0.25439445232350777,
+          "refB": -0.16174012100177082
+        },
+        "team_match_counter_attacking_shots": {
+          "label": "Counter-attacking shots",
+          "family": "PROG",
+          "A": -0.22297625567182017,
+          "B": -0.21986686253281448,
+          "refA": 0.046811823666519856,
+          "refB": -0.13863683660423495
+        },
+        "team_match_directness": {
+          "label": "Directness",
+          "family": "PROG",
+          "A": 0.34180434386861336,
+          "B": 0.20226618886205464,
+          "refA": -0.13397565383895965,
+          "refB": -0.19295920736589822
+        },
+        "team_match_counterpressure_regains": {
+          "label": "Counterpressure regains",
+          "family": "OUT",
+          "A": -0.07512259479965597,
+          "B": -0.6940211073635453,
+          "refA": 0.13717832277092432,
+          "refB": -0.23534944898314303
+        }
+      },
+      "fit_rank": 9
+    },
+    "Jagoba Arrasate": {
+      "clubA": "Osasuna",
+      "nA": 76,
+      "clubB": "Mallorca",
+      "nB": 38,
+      "n_other_coaches_A": 1,
+      "n_other_coaches_B": 1,
+      "families": {
+        "OUT": {
+          "family_en": "Out of possession: pressing & defensive line",
+          "off_ball": true,
+          "n_dims": 12,
+          "coach_A": -0.02745780508962604,
+          "coach_B": -0.22190047573263924,
+          "clubA_others": -0.07640640564492023,
+          "clubB_others": -0.28434239643111353
+        },
+        "CONCEDED": {
+          "family_en": "Conceded to the opponent",
+          "off_ball": true,
+          "n_dims": 3,
+          "coach_A": 0.04090650614264422,
+          "coach_B": -0.11884298484946497,
+          "clubA_others": -0.1299855388061979,
+          "clubB_others": -0.3645073275054472
+        },
+        "POSS": {
+          "family_en": "In possession: retention & build-up",
+          "off_ball": false,
+          "n_dims": 8,
+          "coach_A": -0.13994567727172846,
+          "coach_B": -0.19232111622107173,
+          "clubA_others": -0.2314284826618882,
+          "clubB_others": -0.3289007066743799
+        },
+        "PROG": {
+          "family_en": "In possession: progression & chance creation",
+          "off_ball": false,
+          "n_dims": 10,
+          "coach_A": 0.05010309399407824,
+          "coach_B": -0.003984601715754027,
+          "clubA_others": 0.10763393130627788,
+          "clubB_others": -0.062128874036170886
+        }
+      },
+      "gain_offball": -0.06506825595927553,
+      "gain_onball": -0.050866111108572004,
+      "fit": -0.014202144850703521,
+      "per_dim": {
+        "team_match_gk_pass_distance": {
+          "label": "GK pass distance",
+          "family": "POSS",
+          "A": 0.5208215341151684,
+          "B": 0.20749261118502257,
+          "refA": 0.40989886815171095,
+          "refB": 0.8453266571906726
+        },
+        "pass_completion": {
+          "label": "Pass completion %",
+          "family": "POSS",
+          "A": -0.5237655623010485,
+          "B": -0.2592366106228214,
+          "refA": -0.5366237925373264,
+          "refB": -0.6998140957055806
+        },
+        "team_match_op_passes": {
+          "label": "Open-play passes",
+          "family": "POSS",
+          "A": -0.24957212714962598,
+          "B": -0.38771711072994974,
+          "refA": -0.4600363115384641,
+          "refB": -0.67678025178701
+        },
+        "team_match_passes": {
+          "label": "Passes",
+          "family": "POSS",
+          "A": -0.24157488907452349,
+          "B": -0.3938606417749036,
+          "refA": -0.44895192795557987,
+          "refB": -0.706190674527068
+        },
+        "team_match_possession": {
+          "label": "Possession %",
+          "family": "POSS",
+          "A": -0.16904118223694015,
+          "B": -0.2733638851861062,
+          "refA": -0.32644759974794857,
+          "refB": -0.6220607050563606
+        },
+        "team_match_passes_inside_box": {
+          "label": "Passes inside box",
+          "family": "PROG",
+          "A": -0.11923744016915092,
+          "B": -0.3033502383156953,
+          "refA": -0.08963969860209393,
+          "refB": -0.3225911948893723
+        },
+        "team_match_deep_progressions": {
+          "label": "Deep progressions",
+          "family": "PROG",
+          "A": -0.07507778793568538,
+          "B": -0.32403252533590976,
+          "refA": -0.2889277298449728,
+          "refB": -0.5707201133685313
+        },
+        "team_match_deep_completions": {
+          "label": "Deep completions",
+          "family": "PROG",
+          "A": -0.028437706434386145,
+          "B": -0.30556455942515637,
+          "refA": -0.030281172555646125,
+          "refB": -0.429269669326451
+        },
+        "team_match_fhalf_pressures_ratio": {
+          "label": "Pressures in final half (share)",
+          "family": "OUT",
+          "A": 0.2835960183274667,
+          "B": -0.38516665242166914,
+          "refA": -0.17463518921080673,
+          "refB": -0.8376209241279728
+        },
+        "team_match_aggression": {
+          "label": "Aggression (% opponent receipts pressured)",
+          "family": "OUT",
+          "A": -0.3150237424627218,
+          "B": -0.3149060636099897,
+          "refA": -0.4488425010242116,
+          "refB": -0.41956717153111034
+        },
+        "team_match_aggressive_actions": {
+          "label": "Aggressive actions",
+          "family": "OUT",
+          "A": -0.19660715806396628,
+          "B": -0.12008410624336764,
+          "refA": -0.20315535575837979,
+          "refB": -0.03149882778302776
+        },
+        "team_match_pressures": {
+          "label": "Pressures",
+          "family": "OUT",
+          "A": -0.018783705780814845,
+          "B": -0.02908985150960661,
+          "refA": -0.025114017590298195,
+          "refB": -0.04926671704153607
+        },
+        "team_match_op_passes_conceded": {
+          "label": "Open-play passes conceded",
+          "family": "CONCEDED",
+          "A": -0.038934247794817994,
+          "B": -0.11914798563437634,
+          "refA": -0.12734696479580676,
+          "refB": -0.379566507179876
+        },
+        "team_match_total_dribbles": {
+          "label": "Dribbles",
+          "family": "POSS",
+          "A": -0.4184463142265507,
+          "B": -0.25608583867130025,
+          "refA": -0.20939744511226646,
+          "refB": -0.5941917038562078
+        },
+        "team_match_possessions": {
+          "label": "Possession chains",
+          "family": "POSS",
+          "A": 0.027801520792235277,
+          "B": -0.17371424219832202,
+          "refA": 0.05535948377748843,
+          "refB": -0.2576237234218085
+        },
+        "team_match_defensive_distance": {
+          "label": "Defensive distance (line height)",
+          "family": "OUT",
+          "A": 0.2157577470069388,
+          "B": -0.41208928319002397,
+          "refA": 0.07543101661908604,
+          "refB": -0.23282617497021157
+        },
+        "team_match_gk_long_pass_ratio": {
+          "label": "GK long-pass ratio",
+          "family": "POSS",
+          "A": -0.0657883980925424,
+          "B": -0.002083211770193074,
+          "refA": -0.3352291363327195,
+          "refB": 0.08012884376832369
+        },
+        "team_match_np_shot_distance": {
+          "label": "Non-penalty shot distance",
+          "family": "PROG",
+          "A": -0.06312045601511633,
+          "B": 0.5719381029879461,
+          "refA": 0.14055407581121457,
+          "refB": 0.2890097839040082
+        },
+        "team_match_box_cross_ratio": {
+          "label": "Box cross ratio",
+          "family": "PROG",
+          "A": 0.634219803335859,
+          "B": 0.27170225774140216,
+          "refA": 0.6917972697635727,
+          "refB": 0.04044758252980137
+        },
+        "team_match_deep_progressions_conceded": {
+          "label": "Deep progressions conceded",
+          "family": "CONCEDED",
+          "A": 0.05678152764688737,
+          "B": -0.17811867973010187,
+          "refA": -0.11554056602886638,
+          "refB": -0.4562076826142531
+        },
+        "team_match_opp_passing_ratio": {
+          "label": "Opponent passing ratio",
+          "family": "CONCEDED",
+          "A": 0.10487223857586328,
+          "B": -0.05926228918391667,
+          "refA": -0.14706908559392057,
+          "refB": -0.2577477927222126
+        },
+        "team_match_counterpressures": {
+          "label": "Counterpressures",
+          "family": "OUT",
+          "A": 0.048510419543940385,
+          "B": -0.10266892328411303,
+          "refA": -0.1672212403190345,
+          "refB": -0.3589374278828765
+        },
+        "team_match_ppda": {
+          "label": "PPDA (opponent passes per defensive action)",
+          "family": "OUT",
+          "A": 0.010897741611819474,
+          "B": -0.14938532549074363,
+          "refA": -0.07035936790450488,
+          "refB": -0.19003010551927374
+        },
+        "team_match_crosses_into_box": {
+          "label": "Crosses into box",
+          "family": "PROG",
+          "A": 0.5641913099946132,
+          "B": 0.17020888960178635,
+          "refA": 0.6349239500277164,
+          "refB": -0.05190580638310291
+        },
+        "team_match_defensive_action_regains": {
+          "label": "Defensive-action regains",
+          "family": "OUT",
+          "A": -0.3008123355126666,
+          "B": -0.1967728967555974,
+          "refA": -0.009039037660151131,
+          "refB": -0.21352127977736038
+        },
+        "team_match_high_press_shots": {
+          "label": "High-press shots",
+          "family": "OUT",
+          "A": -0.05336204654604093,
+          "B": -0.2891881702093549,
+          "refA": -0.11869174332855605,
+          "refB": -0.4480076926382102
+        },
+        "team_match_pace_towards_goal": {
+          "label": "Pace towards goal",
+          "family": "PROG",
+          "A": -0.017172325849058395,
+          "B": -0.08232457438010697,
+          "refA": 0.24668281987112475,
+          "refB": 0.4283382828590928
+        },
+        "team_match_np_xg_per_shot": {
+          "label": "Non-penalty xG per shot",
+          "family": "PROG",
+          "A": -0.2756660247548075,
+          "B": -0.03034574970345967,
+          "refA": -0.24059969699160497,
+          "refB": -0.04603905631785311
+        },
+        "team_match_fhalf_counterpressures_ratio": {
+          "label": "Counterpressures in final half (share)",
+          "family": "OUT",
+          "A": 0.20003653970928326,
+          "B": -0.11081059119437214,
+          "refA": 0.21656402631489616,
+          "refB": -0.19486905008330613
+        },
+        "team_match_pressure_regains": {
+          "label": "Pressure regains",
+          "family": "OUT",
+          "A": -0.19668662787818333,
+          "B": -0.32339850134929465,
+          "refA": -0.04012974104334338,
+          "refB": -0.23673544159961774
+        },
+        "team_match_counter_attacking_shots": {
+          "label": "Counter-attacking shots",
+          "family": "PROG",
+          "A": -0.03841587614085027,
+          "B": -0.21216452707909528,
+          "refA": -0.09229756262762902,
+          "refB": -0.0847642543742658
+        },
+        "team_match_directness": {
+          "label": "Directness",
+          "family": "PROG",
+          "A": -0.0802525560906349,
+          "B": 0.20408690675074848,
+          "refA": 0.10412705821109718,
+          "refB": 0.12620570500496514
+        },
+        "team_match_counterpressure_regains": {
+          "label": "Counterpressure regains",
+          "family": "OUT",
+          "A": -0.007016511030567318,
+          "B": -0.22924534353353807,
+          "refA": 0.04831628316626146,
+          "refB": -0.19922794421885856
+        }
+      },
+      "fit_rank": 7
+    },
+    "Diego Martínez Penas": {
+      "clubA": "Espanyol",
+      "nA": 27,
+      "clubB": "Las Palmas",
+      "nB": 29,
+      "n_other_coaches_A": 1,
+      "n_other_coaches_B": 1,
+      "families": {
+        "OUT": {
+          "family_en": "Out of possession: pressing & defensive line",
+          "off_ball": true,
+          "n_dims": 12,
+          "coach_A": -0.09077802587339419,
+          "coach_B": -0.1266715362477103,
+          "clubA_others": -0.12435680339410671,
+          "clubB_others": 0.08421659678956032
+        },
+        "CONCEDED": {
+          "family_en": "Conceded to the opponent",
+          "off_ball": true,
+          "n_dims": 3,
+          "coach_A": -0.3173505815479694,
+          "coach_B": -0.022973553280103438,
+          "clubA_others": -0.6433910966432976,
+          "clubB_others": 0.4494726615866244
+        },
+        "POSS": {
+          "family_en": "In possession: retention & build-up",
+          "off_ball": false,
+          "n_dims": 8,
+          "coach_A": -0.49179702259814895,
+          "coach_B": -0.0806677494100542,
+          "clubA_others": -0.525964322392249,
+          "clubB_others": 0.35334637522467277
+        },
+        "PROG": {
+          "family_en": "In possession: progression & chance creation",
+          "off_ball": false,
+          "n_dims": 10,
+          "coach_A": -0.12420572524516557,
+          "coach_B": -0.1684198028941751,
+          "clubA_others": -0.11022134412385057,
+          "clubB_others": -0.3024562216978993
+        }
+      },
+      "gain_offball": 0.12594510438501078,
+      "gain_onball": -0.04448923002335076,
+      "fit": 0.17043433440836153,
+      "per_dim": {
+        "team_match_gk_pass_distance": {
+          "label": "GK pass distance",
+          "family": "POSS",
+          "A": 0.46098427017429877,
+          "B": -0.03616541762402068,
+          "refA": 0.02344995966595658,
+          "refB": -0.8873709761489175
+        },
+        "pass_completion": {
+          "label": "Pass completion %",
+          "family": "POSS",
+          "A": -0.8513152212533369,
+          "B": -0.24879618530327505,
+          "refA": -0.6189145916510723,
+          "refB": 0.7160665019799891
+        },
+        "team_match_op_passes": {
+          "label": "Open-play passes",
+          "family": "POSS",
+          "A": -0.7877964642913656,
+          "B": -0.23506096291261855,
+          "refA": -0.8430757995417002,
+          "refB": 0.928039785853685
+        },
+        "team_match_passes": {
+          "label": "Passes",
+          "family": "POSS",
+          "A": -0.7793259765981563,
+          "B": -0.2207269577235495,
+          "refA": -0.8743323552208779,
+          "refB": 0.9386006224319919
+        },
+        "team_match_possession": {
+          "label": "Possession %",
+          "family": "POSS",
+          "A": -0.6771003080374796,
+          "B": -0.12717899308642563,
+          "refA": -0.8743544949817877,
+          "refB": 0.8459785302793355
+        },
+        "team_match_passes_inside_box": {
+          "label": "Passes inside box",
+          "family": "PROG",
+          "A": -0.2017924285225918,
+          "B": -0.12157345740987345,
+          "refA": -0.42207831593436274,
+          "refB": -0.39155672190477214
+        },
+        "team_match_deep_progressions": {
+          "label": "Deep progressions",
+          "family": "PROG",
+          "A": -0.6179765791519466,
+          "B": -0.4065577417224003,
+          "refA": -0.7361322984903874,
+          "refB": 0.06389515629657888
+        },
+        "team_match_deep_completions": {
+          "label": "Deep completions",
+          "family": "PROG",
+          "A": -0.37109320673726703,
+          "B": -0.13469900895442583,
+          "refA": -0.4432062528599115,
+          "refB": -0.27930829821771974
+        },
+        "team_match_fhalf_pressures_ratio": {
+          "label": "Pressures in final half (share)",
+          "family": "OUT",
+          "A": 0.05216392525419313,
+          "B": -0.3974020215032929,
+          "refA": -0.6988023404022045,
+          "refB": 0.0009065477633708923
+        },
+        "team_match_aggression": {
+          "label": "Aggression (% opponent receipts pressured)",
+          "family": "OUT",
+          "A": -0.2702845051318002,
+          "B": -0.25188230796979705,
+          "refA": -0.048005543499650416,
+          "refB": 0.19823974032719613
+        },
+        "team_match_aggressive_actions": {
+          "label": "Aggressive actions",
+          "family": "OUT",
+          "A": 0.1343959771646669,
+          "B": -0.13762137002987018,
+          "refA": 0.6229420699742411,
+          "refB": -0.41245589568850827
+        },
+        "team_match_pressures": {
+          "label": "Pressures",
+          "family": "OUT",
+          "A": -0.002955753587531348,
+          "B": -0.06665462716100339,
+          "refA": 0.5566830126018336,
+          "refB": -0.08851064856998725
+        },
+        "team_match_op_passes_conceded": {
+          "label": "Open-play passes conceded",
+          "family": "CONCEDED",
+          "A": -0.36782075733054953,
+          "B": -0.05005473153394025,
+          "refA": -0.7241906017009591,
+          "refB": 0.5737880968730948
+        },
+        "team_match_total_dribbles": {
+          "label": "Dribbles",
+          "family": "POSS",
+          "A": -0.7630764377854012,
+          "B": -0.28522583603055923,
+          "refA": -0.4568459309751455,
+          "refB": 0.05589040157143764
+        },
+        "team_match_possessions": {
+          "label": "Possession chains",
+          "family": "POSS",
+          "A": -0.312513690078499,
+          "B": 0.2634943415332877,
+          "refA": -0.39733383184137505,
+          "refB": 0.16160266870147758
+        },
+        "team_match_defensive_distance": {
+          "label": "Defensive distance (line height)",
+          "family": "OUT",
+          "A": -0.16853495283592348,
+          "B": -0.22562125187435153,
+          "refA": -0.5033593775898924,
+          "refB": -0.12383002010525185
+        },
+        "team_match_gk_long_pass_ratio": {
+          "label": "GK long-pass ratio",
+          "family": "POSS",
+          "A": -0.2242323529152515,
+          "B": 0.24431801586672736,
+          "refA": -0.1663075345919892,
+          "refB": 0.06796346712838303
+        },
+        "team_match_np_shot_distance": {
+          "label": "Non-penalty shot distance",
+          "family": "PROG",
+          "A": 0.189779364925201,
+          "B": -0.41009134493136545,
+          "refA": -0.10902070075208732,
+          "refB": -0.6551954250490486
+        },
+        "team_match_box_cross_ratio": {
+          "label": "Box cross ratio",
+          "family": "PROG",
+          "A": -0.09244977352466908,
+          "B": -0.3775615735250463,
+          "refA": 0.18174845799227554,
+          "refB": -0.204607236126227
+        },
+        "team_match_deep_progressions_conceded": {
+          "label": "Deep progressions conceded",
+          "family": "CONCEDED",
+          "A": -0.22658609246206557,
+          "B": -0.13743501119262916,
+          "refA": -0.6879013620767519,
+          "refB": 0.29022257739530366
+        },
+        "team_match_opp_passing_ratio": {
+          "label": "Opponent passing ratio",
+          "family": "CONCEDED",
+          "A": -0.357644894851293,
+          "B": 0.11856908288625909,
+          "refA": -0.5180813261521819,
+          "refB": 0.4844073104914747
+        },
+        "team_match_counterpressures": {
+          "label": "Counterpressures",
+          "family": "OUT",
+          "A": -0.19821954407649103,
+          "B": 0.059506848577019725,
+          "refA": -0.36702603114141047,
+          "refB": 0.4816046298091744
+        },
+        "team_match_ppda": {
+          "label": "PPDA (opponent passes per defensive action)",
+          "family": "OUT",
+          "A": -0.21218908246988774,
+          "B": -0.10948459953557062,
+          "refA": -0.5083672286403876,
+          "refB": 0.2828246114642822
+        },
+        "team_match_crosses_into_box": {
+          "label": "Crosses into box",
+          "family": "PROG",
+          "A": -0.033811456048457526,
+          "B": -0.29740219321981837,
+          "refA": -0.1601307316648386,
+          "refB": -0.41437579718702167
+        },
+        "team_match_defensive_action_regains": {
+          "label": "Defensive-action regains",
+          "family": "OUT",
+          "A": -0.1320798199057355,
+          "B": -0.03797035183322543,
+          "refA": 0.15088239786559937,
+          "refB": 0.2313444709138771
+        },
+        "team_match_high_press_shots": {
+          "label": "High-press shots",
+          "family": "OUT",
+          "A": -0.41615889583448495,
+          "B": 0.002057715496837286,
+          "refA": -0.17115218236880184,
+          "refB": 0.0798806373487399
+        },
+        "team_match_pace_towards_goal": {
+          "label": "Pace towards goal",
+          "family": "PROG",
+          "A": 0.27941480894574394,
+          "B": 0.23873490323957458,
+          "refA": 0.5254941786011834,
+          "refB": -0.3558637020325212
+        },
+        "team_match_np_xg_per_shot": {
+          "label": "Non-penalty xG per shot",
+          "family": "PROG",
+          "A": 0.21365670928413738,
+          "B": -0.19618241732362385,
+          "refA": -0.18022322247350325,
+          "refB": -0.5453106811354604
+        },
+        "team_match_fhalf_counterpressures_ratio": {
+          "label": "Counterpressures in final half (share)",
+          "family": "OUT",
+          "A": 0.5336479994791394,
+          "B": -0.1293757735894854,
+          "refA": -0.17824240759290524,
+          "refB": -0.3856769407912531
+        },
+        "team_match_pressure_regains": {
+          "label": "Pressure regains",
+          "family": "OUT",
+          "A": -0.34192198459619905,
+          "B": -0.16049183115035484,
+          "refA": -0.005508003672615972,
+          "refB": 0.27495972699566673
+        },
+        "team_match_counter_attacking_shots": {
+          "label": "Counter-attacking shots",
+          "family": "PROG",
+          "A": -0.3188029539481424,
+          "B": -0.011284028032844921,
+          "refA": 0.07551618760442377,
+          "refB": -0.3014309539230293
+        },
+        "team_match_directness": {
+          "label": "Directness",
+          "family": "PROG",
+          "A": -0.2889817376736637,
+          "B": 0.03241883293807279,
+          "refA": 0.16581925673870251,
+          "refB": 0.05919144230022784
+        },
+        "team_match_counterpressure_regains": {
+          "label": "Counterpressure regains",
+          "family": "OUT",
+          "A": -0.06719967394067652,
+          "B": -0.06511886439942928,
+          "refA": -0.34232600626308607,
+          "refB": 0.4713123020074169
+        }
+      },
+      "fit_rank": 3
+    },
+    "García Pimienta": {
+      "clubA": "Las Palmas",
+      "nA": 38,
+      "clubB": "Sevilla",
+      "nB": 31,
+      "n_other_coaches_A": 1,
+      "n_other_coaches_B": 3,
+      "families": {
+        "OUT": {
+          "family_en": "Out of possession: pressing & defensive line",
+          "off_ball": true,
+          "n_dims": 12,
+          "coach_A": 0.08421659678956032,
+          "coach_B": -0.1654949695769609,
+          "clubA_others": -0.1266715362477103,
+          "clubB_others": -0.0010144968896218798
+        },
+        "CONCEDED": {
+          "family_en": "Conceded to the opponent",
+          "off_ball": true,
+          "n_dims": 3,
+          "coach_A": 0.4494726615866244,
+          "coach_B": 0.17930980577727385,
+          "clubA_others": -0.022973553280103438,
+          "clubB_others": -0.04777221940348392
+        },
+        "POSS": {
+          "family_en": "In possession: retention & build-up",
+          "off_ball": false,
+          "n_dims": 8,
+          "coach_A": 0.35334637522467277,
+          "coach_B": 0.20191624333505856,
+          "clubA_others": -0.0806677494100542,
+          "clubB_others": 0.04449243364809615
+        },
+        "PROG": {
+          "family_en": "In possession: progression & chance creation",
+          "off_ball": false,
+          "n_dims": 10,
+          "coach_A": -0.3024562216978993,
+          "coach_B": -0.1339854441988827,
+          "clubA_others": -0.1684198028941751,
+          "clubB_others": 0.07074648752987873
+        }
+      },
+      "gain_offball": -0.024563298516166284,
+      "gain_onball": -0.024914704004168075,
+      "fit": 0.00035140548800179083,
+      "per_dim": {
+        "team_match_gk_pass_distance": {
+          "label": "GK pass distance",
+          "family": "POSS",
+          "A": -0.8873709761489175,
+          "B": -0.0724500286049716,
+          "refA": -0.03616541762402068,
+          "refB": 0.2992452629941753
+        },
+        "pass_completion": {
+          "label": "Pass completion %",
+          "family": "POSS",
+          "A": 0.7160665019799891,
+          "B": 0.19519857865562967,
+          "refA": -0.24879618530327505,
+          "refB": 0.017047709754103996
+        },
+        "team_match_op_passes": {
+          "label": "Open-play passes",
+          "family": "POSS",
+          "A": 0.928039785853685,
+          "B": 0.05341373831283376,
+          "refA": -0.23506096291261855,
+          "refB": 0.08801246720586169
+        },
+        "team_match_passes": {
+          "label": "Passes",
+          "family": "POSS",
+          "A": 0.9386006224319919,
+          "B": 0.04943361050925279,
+          "refA": -0.2207269577235495,
+          "refB": 0.07976231655503846
+        },
+        "team_match_possession": {
+          "label": "Possession %",
+          "family": "POSS",
+          "A": 0.8459785302793355,
+          "B": 0.1250754563611001,
+          "refA": -0.12717899308642563,
+          "refB": 0.019308360724508516
+        },
+        "team_match_passes_inside_box": {
+          "label": "Passes inside box",
+          "family": "PROG",
+          "A": -0.39155672190477214,
+          "B": -0.23900728012235295,
+          "refA": -0.12157345740987345,
+          "refB": -0.187540880276566
+        },
+        "team_match_deep_progressions": {
+          "label": "Deep progressions",
+          "family": "PROG",
+          "A": 0.06389515629657888,
+          "B": -0.30030109275998884,
+          "refA": -0.4065577417224003,
+          "refB": 0.06636894292527398
+        },
+        "team_match_deep_completions": {
+          "label": "Deep completions",
+          "family": "PROG",
+          "A": -0.27930829821771974,
+          "B": -0.18124302987118399,
+          "refA": -0.13469900895442583,
+          "refB": -0.19839397301421058
+        },
+        "team_match_fhalf_pressures_ratio": {
+          "label": "Pressures in final half (share)",
+          "family": "OUT",
+          "A": 0.0009065477633708923,
+          "B": -0.03161274920604915,
+          "refA": -0.3974020215032929,
+          "refB": -0.028950662910481983
+        },
+        "team_match_aggression": {
+          "label": "Aggression (% opponent receipts pressured)",
+          "family": "OUT",
+          "A": 0.19823974032719613,
+          "B": -0.24683471290268283,
+          "refA": -0.25188230796979705,
+          "refB": 0.05576110472460657
+        },
+        "team_match_aggressive_actions": {
+          "label": "Aggressive actions",
+          "family": "OUT",
+          "A": -0.41245589568850827,
+          "B": -0.24623926186885386,
+          "refA": -0.13762137002987018,
+          "refB": 0.0778825973337879
+        },
+        "team_match_pressures": {
+          "label": "Pressures",
+          "family": "OUT",
+          "A": -0.08851064856998725,
+          "B": -0.3055171861574371,
+          "refA": -0.06665462716100339,
+          "refB": -0.06609619067586535
+        },
+        "team_match_op_passes_conceded": {
+          "label": "Open-play passes conceded",
+          "family": "CONCEDED",
+          "A": 0.5737880968730948,
+          "B": 0.1280081727926967,
+          "refA": -0.05005473153394025,
+          "refB": -0.05357505868160863
+        },
+        "team_match_total_dribbles": {
+          "label": "Dribbles",
+          "family": "POSS",
+          "A": 0.05589040157143764,
+          "B": 0.4546319974741204,
+          "refA": -0.28522583603055923,
+          "refB": -0.35750798607613504
+        },
+        "team_match_possessions": {
+          "label": "Possession chains",
+          "family": "POSS",
+          "A": 0.16160266870147758,
+          "B": 0.1530647647492499,
+          "refA": 0.2634943415332877,
+          "refB": -0.016772178750820543
+        },
+        "team_match_defensive_distance": {
+          "label": "Defensive distance (line height)",
+          "family": "OUT",
+          "A": -0.12383002010525185,
+          "B": -0.2187125703873473,
+          "refA": -0.22562125187435153,
+          "refB": -0.13769750084180946
+        },
+        "team_match_gk_long_pass_ratio": {
+          "label": "GK long-pass ratio",
+          "family": "POSS",
+          "A": 0.06796346712838303,
+          "B": 0.6569618292232533,
+          "refA": 0.24431801586672736,
+          "refB": 0.22684351677803682
+        },
+        "team_match_np_shot_distance": {
+          "label": "Non-penalty shot distance",
+          "family": "PROG",
+          "A": -0.6551954250490486,
+          "B": -0.3622866316492661,
+          "refA": -0.41009134493136545,
+          "refB": 0.03188166616377913
+        },
+        "team_match_box_cross_ratio": {
+          "label": "Box cross ratio",
+          "family": "PROG",
+          "A": -0.204607236126227,
+          "B": -0.025754299243903024,
+          "refA": -0.3775615735250463,
+          "refB": 0.5602748343276328
+        },
+        "team_match_deep_progressions_conceded": {
+          "label": "Deep progressions conceded",
+          "family": "CONCEDED",
+          "A": 0.29022257739530366,
+          "B": 0.21985055162087092,
+          "refA": -0.13743501119262916,
+          "refB": -0.04911399374841909
+        },
+        "team_match_opp_passing_ratio": {
+          "label": "Opponent passing ratio",
+          "family": "CONCEDED",
+          "A": 0.4844073104914747,
+          "B": 0.19007069291825393,
+          "refA": 0.11856908288625909,
+          "refB": -0.040627605780424014
+        },
+        "team_match_counterpressures": {
+          "label": "Counterpressures",
+          "family": "OUT",
+          "A": 0.4816046298091744,
+          "B": -0.2710404045825718,
+          "refA": 0.059506848577019725,
+          "refB": -0.16709457297193694
+        },
+        "team_match_ppda": {
+          "label": "PPDA (opponent passes per defensive action)",
+          "family": "OUT",
+          "A": 0.2828246114642822,
+          "B": 0.008680690039115105,
+          "refA": -0.10948459953557062,
+          "refB": -0.10286795956584271
+        },
+        "team_match_crosses_into_box": {
+          "label": "Crosses into box",
+          "family": "PROG",
+          "A": -0.41437579718702167,
+          "B": -0.294325558674736,
+          "refA": -0.29740219321981837,
+          "refB": 0.5810947667934638
+        },
+        "team_match_defensive_action_regains": {
+          "label": "Defensive-action regains",
+          "family": "OUT",
+          "A": 0.2313444709138771,
+          "B": -0.20402506096597503,
+          "refA": -0.03797035183322543,
+          "refB": 0.2513133795603671
+        },
+        "team_match_high_press_shots": {
+          "label": "High-press shots",
+          "family": "OUT",
+          "A": 0.0798806373487399,
+          "B": 0.3174914232076812,
+          "refA": 0.002057715496837286,
+          "refB": 0.006306262680124057
+        },
+        "team_match_pace_towards_goal": {
+          "label": "Pace towards goal",
+          "family": "PROG",
+          "A": -0.3558637020325212,
+          "B": -0.024938699329605036,
+          "refA": 0.23873490323957458,
+          "refB": -0.09315357531020907
+        },
+        "team_match_np_xg_per_shot": {
+          "label": "Non-penalty xG per shot",
+          "family": "PROG",
+          "A": -0.5453106811354604,
+          "B": -0.28690189144756095,
+          "refA": -0.19618241732362385,
+          "refB": -0.02716443477306013
+        },
+        "team_match_fhalf_counterpressures_ratio": {
+          "label": "Counterpressures in final half (share)",
+          "family": "OUT",
+          "A": -0.3856769407912531,
+          "B": -0.3701785441013594,
+          "refA": -0.1293757735894854,
+          "refB": 0.04164094107162117
+        },
+        "team_match_pressure_regains": {
+          "label": "Pressure regains",
+          "family": "OUT",
+          "A": 0.27495972699566673,
+          "B": -0.12470424904866861,
+          "refA": -0.16049183115035484,
+          "refB": 0.24555299539651945
+        },
+        "team_match_counter_attacking_shots": {
+          "label": "Counter-attacking shots",
+          "family": "PROG",
+          "A": -0.3014309539230293,
+          "B": 0.31602345176188196,
+          "refA": -0.011284028032844921,
+          "refB": 0.09607958804274082
+        },
+        "team_match_directness": {
+          "label": "Directness",
+          "family": "PROG",
+          "A": 0.05919144230022784,
+          "B": 0.05888058934788777,
+          "refA": 0.03241883293807279,
+          "refB": -0.12198205958005742
+        },
+        "team_match_counterpressure_regains": {
+          "label": "Counterpressure regains",
+          "family": "OUT",
+          "A": 0.4713123020074169,
+          "B": -0.29324700894938194,
+          "refA": -0.06511886439942928,
+          "refB": -0.18792435647655237
+        }
+      },
+      "fit_rank": 6
+    },
+    "Gary O'Neil": {
+      "clubA": "AFC Bournemouth",
+      "nA": 34,
+      "clubB": "Wolverhampton Wanderers",
+      "nB": 54,
+      "n_other_coaches_A": 1,
+      "n_other_coaches_B": 2,
+      "families": {
+        "OUT": {
+          "family_en": "Out of possession: pressing & defensive line",
+          "off_ball": true,
+          "n_dims": 12,
+          "coach_A": -0.1008569620982366,
+          "coach_B": -0.14822054491714834,
+          "clubA_others": 0.39949299219985024,
+          "clubB_others": 0.01280611165535119
+        },
+        "CONCEDED": {
+          "family_en": "Conceded to the opponent",
+          "off_ball": true,
+          "n_dims": 3,
+          "coach_A": -0.6343955204767443,
+          "coach_B": -0.1945729631752466,
+          "clubA_others": 0.18827711276143752,
+          "clubB_others": -0.11760802039736566
+        },
+        "POSS": {
+          "family_en": "In possession: retention & build-up",
+          "off_ball": false,
+          "n_dims": 8,
+          "coach_A": -0.19394580819431873,
+          "coach_B": 0.12073550985892499,
+          "clubA_others": -0.06356131382614086,
+          "clubB_others": 0.1251002468099852
+        },
+        "PROG": {
+          "family_en": "In possession: progression & chance creation",
+          "off_ball": false,
+          "n_dims": 10,
+          "coach_A": 0.002773101300266623,
+          "coach_B": -0.05123032946186558,
+          "clubA_others": 0.08261725442139786,
+          "clubB_others": -0.1899154543000342
+        }
+      },
+      "gain_offball": 0.059182750414630635,
+      "gain_onball": -0.07912119138724157,
+      "fit": 0.1383039418018722,
+      "per_dim": {
+        "team_match_gk_pass_distance": {
+          "label": "GK pass distance",
+          "family": "POSS",
+          "A": 0.376911099490149,
+          "B": 0.23944756065904238,
+          "refA": 0.36200675673132054,
+          "refB": 0.05502772140268314
+        },
+        "pass_completion": {
+          "label": "Pass completion %",
+          "family": "POSS",
+          "A": -0.3673965291763348,
+          "B": 0.03417888829773662,
+          "refA": -0.661949647534535,
+          "refB": 0.13460598505843022
+        },
+        "team_match_op_passes": {
+          "label": "Open-play passes",
+          "family": "POSS",
+          "A": -0.6346251089232889,
+          "B": -0.17137170964846124,
+          "refA": -0.4942219983749395,
+          "refB": -0.027212421356120627
+        },
+        "team_match_passes": {
+          "label": "Passes",
+          "family": "POSS",
+          "A": -0.6345816815540494,
+          "B": -0.17356431557055851,
+          "refA": -0.47894097192397855,
+          "refB": -0.02779102124672276
+        },
+        "team_match_possession": {
+          "label": "Possession %",
+          "family": "POSS",
+          "A": -0.7143725921183909,
+          "B": -0.1549087169616841,
+          "refA": -0.2660221842788124,
+          "refB": -0.03014116240400031
+        },
+        "team_match_passes_inside_box": {
+          "label": "Passes inside box",
+          "family": "PROG",
+          "A": -0.1441897226692566,
+          "B": -0.4207035929287071,
+          "refA": -0.034846284093330335,
+          "refB": -0.5112476267475086
+        },
+        "team_match_deep_progressions": {
+          "label": "Deep progressions",
+          "family": "PROG",
+          "A": -0.5256092573446496,
+          "B": -0.34001008287559104,
+          "refA": 0.08475037406226897,
+          "refB": -0.2788530624225132
+        },
+        "team_match_deep_completions": {
+          "label": "Deep completions",
+          "family": "PROG",
+          "A": -0.30451603080813744,
+          "B": -0.39428430962147093,
+          "refA": -0.10649754972856736,
+          "refB": -0.4972428052407842
+        },
+        "team_match_fhalf_pressures_ratio": {
+          "label": "Pressures in final half (share)",
+          "family": "OUT",
+          "A": -0.4071312672456576,
+          "B": -0.6217984556304853,
+          "refA": 0.23315662981574495,
+          "refB": -0.2752550749381649
+        },
+        "team_match_aggression": {
+          "label": "Aggression (% opponent receipts pressured)",
+          "family": "OUT",
+          "A": -0.410587892999863,
+          "B": -0.18912656193426808,
+          "refA": 0.5452611342682285,
+          "refB": 0.08026397728634928
+        },
+        "team_match_aggressive_actions": {
+          "label": "Aggressive actions",
+          "family": "OUT",
+          "A": 0.30170564834498503,
+          "B": -0.02185667792428853,
+          "refA": 0.5235916774399532,
+          "refB": 0.17882415049707917
+        },
+        "team_match_pressures": {
+          "label": "Pressures",
+          "family": "OUT",
+          "A": 0.3769548458610035,
+          "B": -0.05150638793192419,
+          "refA": 0.6565586754918654,
+          "refB": 0.17314191484253058
+        },
+        "team_match_op_passes_conceded": {
+          "label": "Open-play passes conceded",
+          "family": "CONCEDED",
+          "A": -0.7043576549561489,
+          "B": -0.12525519149531625,
+          "refA": 0.05693165310566323,
+          "refB": -0.018480132970740804
+        },
+        "team_match_total_dribbles": {
+          "label": "Dribbles",
+          "family": "POSS",
+          "A": 0.19464054387110186,
+          "B": 0.39303270472714585,
+          "refA": 0.29103470256105995,
+          "refB": 0.09000829341261139
+        },
+        "team_match_possessions": {
+          "label": "Possession chains",
+          "family": "POSS",
+          "A": 0.10905161133465642,
+          "B": 0.21154247065314796,
+          "refA": 0.8212650649383124,
+          "refB": 0.3139555107908576
+        },
+        "team_match_defensive_distance": {
+          "label": "Defensive distance (line height)",
+          "family": "OUT",
+          "A": -0.3336356107069948,
+          "B": -0.5123682040972216,
+          "refA": 0.2978054205694073,
+          "refB": -0.2007418829196153
+        },
+        "team_match_gk_long_pass_ratio": {
+          "label": "GK long-pass ratio",
+          "family": "POSS",
+          "A": 0.11880619152160692,
+          "B": 0.5875271967150311,
+          "refA": -0.08166223272755448,
+          "refB": 0.49234906882214274
+        },
+        "team_match_np_shot_distance": {
+          "label": "Non-penalty shot distance",
+          "family": "PROG",
+          "A": 0.5972212115486843,
+          "B": -0.12470034749302795,
+          "refA": 0.026203205492849112,
+          "refB": -0.4299689434282759
+        },
+        "team_match_box_cross_ratio": {
+          "label": "Box cross ratio",
+          "family": "PROG",
+          "A": 0.12409719788957937,
+          "B": 0.502801223904083,
+          "refA": 0.1044368644304658,
+          "refB": 0.19234803098771808
+        },
+        "team_match_deep_progressions_conceded": {
+          "label": "Deep progressions conceded",
+          "family": "CONCEDED",
+          "A": -0.7399655169856109,
+          "B": -0.2979245818417325,
+          "refA": 0.15417488202551946,
+          "refB": -0.21565772746440065
+        },
+        "team_match_opp_passing_ratio": {
+          "label": "Opponent passing ratio",
+          "family": "CONCEDED",
+          "A": -0.45886338948847305,
+          "B": -0.16053911618869107,
+          "refA": 0.3537248031531298,
+          "refB": -0.11868620075695555
+        },
+        "team_match_counterpressures": {
+          "label": "Counterpressures",
+          "family": "OUT",
+          "A": -0.08827991911381922,
+          "B": -0.08174155315276052,
+          "refA": 0.28223650050597804,
+          "refB": 0.11979344584201204
+        },
+        "team_match_ppda": {
+          "label": "PPDA (opponent passes per defensive action)",
+          "family": "OUT",
+          "A": -0.5458296318287978,
+          "B": 0.06341831231974167,
+          "refA": 0.47842228118795876,
+          "refB": 0.07577360992798685
+        },
+        "team_match_crosses_into_box": {
+          "label": "Crosses into box",
+          "family": "PROG",
+          "A": -0.29142534711791523,
+          "B": -0.10026274583100017,
+          "refA": 0.2647233651430889,
+          "refB": -0.1613051842760474
+        },
+        "team_match_defensive_action_regains": {
+          "label": "Defensive-action regains",
+          "family": "OUT",
+          "A": 0.2561079060783511,
+          "B": 0.2648060727577449,
+          "refA": 0.4670902820899663,
+          "refB": 0.3327250540257013
+        },
+        "team_match_high_press_shots": {
+          "label": "High-press shots",
+          "family": "OUT",
+          "A": -0.16013466806167603,
+          "B": -0.27312744155568075,
+          "refA": 0.5148923473047353,
+          "refB": -0.2518507770755074
+        },
+        "team_match_pace_towards_goal": {
+          "label": "Pace towards goal",
+          "family": "PROG",
+          "A": 0.26348343935027974,
+          "B": 0.2088495120931876,
+          "refA": 0.2263481924566452,
+          "refB": 0.042754123416951395
+        },
+        "team_match_np_xg_per_shot": {
+          "label": "Non-penalty xG per shot",
+          "family": "PROG",
+          "A": 0.15432795849658304,
+          "B": 0.05367783351032952,
+          "refA": -0.04287211949084211,
+          "refB": -0.1767246819040681
+        },
+        "team_match_fhalf_counterpressures_ratio": {
+          "label": "Counterpressures in final half (share)",
+          "family": "OUT",
+          "A": -0.04460067451686223,
+          "B": -0.692096788093909,
+          "refA": 0.3362657844556098,
+          "refB": -0.3972022964339732
+        },
+        "team_match_pressure_regains": {
+          "label": "Pressure regains",
+          "family": "OUT",
+          "A": 0.03931885078414202,
+          "B": 0.18170355407919778,
+          "refA": 0.44038260850322086,
+          "refB": 0.2961079895177562
+        },
+        "team_match_counter_attacking_shots": {
+          "label": "Counter-attacking shots",
+          "family": "PROG",
+          "A": -0.1331712984325073,
+          "B": 0.16881621071006284,
+          "refA": 0.292531464438987,
+          "refB": -0.14908440952442165
+        },
+        "team_match_directness": {
+          "label": "Directness",
+          "family": "PROG",
+          "A": 0.28751286209000587,
+          "B": -0.0664869960865214,
+          "refA": 0.011395031502413609,
+          "refB": 0.07017001613860772
+        },
+        "team_match_counterpressure_regains": {
+          "label": "Counterpressure regains",
+          "family": "OUT",
+          "A": -0.19417113177364995,
+          "B": 0.1550475921580733,
+          "refA": 0.018252564765533906,
+          "refB": 0.022093229292059688
+        }
+      },
+      "fit_rank": 4
+    }
+  }
+}

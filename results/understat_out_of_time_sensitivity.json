@@ -1,0 +1,364 @@
+{
+ "note": "Analysis plan in plans/understat_later_appointments_sensitivity.md, written after the results of an independent recomputation had been seen",
+ "generated_by": "code/understat_out_of_time_sensitivity.py",
+ "seed": 20261126,
+ "reproduction": {
+  "n": 196,
+  "midpoint": 0.29083444419455057,
+  "shrink_half": 0.3122758327362364,
+  "passed": true
+ },
+ "max_abs_dev_recomputed_within_z": 0.03963767567512155,
+ "size_and_periods": {
+  "midpoint_vs_shrink_half": {
+   "later_196": {
+    "n": 196,
+    "mean_diff": 0.021441388541685757,
+    "share_better": 0.576530612244898,
+    "n_better": 113,
+    "p_one_sided": 0.004299570042995701,
+    "ci95": [
+     0.006018528645749363,
+     0.03697132900269804
+    ],
+    "holds": true
+   },
+   "earlier_121": {
+    "n": 121,
+    "mean_diff": 0.00130496552730635,
+    "share_better": 0.512396694214876,
+    "n_better": 62,
+    "p_one_sided": 0.44885511448855114,
+    "ci95": [
+     -0.015580937830083946,
+     0.018832720245767428
+    ],
+    "holds": false
+   },
+   "later_minus_earlier": {
+    "diff": 0.020136423014379408,
+    "ci95": [
+     -0.001306779254732551,
+     0.04126402116724999
+    ],
+    "share_le_0": 0.0328
+   },
+   "pooled_317": {
+    "n": 317,
+    "mean_diff": 0.01375524600307406,
+    "share_better": 0.5520504731861199,
+    "n_better": 175,
+    "p_one_sided": 0.012998700129987,
+    "ci95": [
+     0.0019048217404515001,
+     0.025786381042468994
+    ],
+    "holds": true
+   }
+  },
+  "two_term_vs_regression_only": {
+   "later_196": {
+    "n": 196,
+    "mean_diff": 0.015119515436262353,
+    "share_better": 0.6224489795918368,
+    "n_better": 122,
+    "p_one_sided": 9.999000099990002e-05,
+    "ci95": [
+     0.008431802208283252,
+     0.021995007393589477
+    ],
+    "holds": true
+   },
+   "earlier_121": {
+    "n": 121,
+    "mean_diff": 0.005702851126183295,
+    "share_better": 0.5867768595041323,
+    "n_better": 71,
+    "p_one_sided": 0.0871912808719128,
+    "ci95": [
+     -0.0023037574374327567,
+     0.013910316461711272
+    ],
+    "holds": false
+   },
+   "later_minus_earlier": {
+    "diff": 0.009416664310079058,
+    "ci95": [
+     -0.0006269929947801334,
+     0.01958810648973701
+    ],
+    "share_le_0": 0.0317
+   },
+   "pooled_317": {
+    "n": 317,
+    "mean_diff": 0.011525141992982966,
+    "share_better": 0.6088328075709779,
+    "n_better": 193,
+    "p_one_sided": 9.999000099990002e-05,
+    "ci95": [
+     0.006092430762532347,
+     0.017211754499878096
+    ],
+    "holds": true
+   }
+  },
+  "midpoint_vs_keep": {
+   "later_196": {
+    "n": 196,
+    "mean_diff": 0.023460283517547382,
+    "share_better": 0.6122448979591837,
+    "n_better": 120,
+    "p_one_sided": 0.0034996500349965005,
+    "ci95": [
+     0.006147120521641704,
+     0.03974538321221267
+    ],
+    "holds": true
+   },
+   "earlier_121": {
+    "n": 121,
+    "mean_diff": 0.012189626153049055,
+    "share_better": 0.5950413223140496,
+    "n_better": 72,
+    "p_one_sided": 0.135986401359864,
+    "ci95": [
+     -0.01196059357298626,
+     0.034673570508756434
+    ],
+    "holds": false
+   },
+   "later_minus_earlier": {
+    "diff": 0.011270657364498327,
+    "ci95": [
+     -0.015257029608398944,
+     0.03841226773147982
+    ],
+    "share_le_0": 0.211
+   },
+   "pooled_317": {
+    "n": 317,
+    "mean_diff": 0.019158234491981778,
+    "share_better": 0.6056782334384858,
+    "n_better": 192,
+    "p_one_sided": 0.0021997800219978004,
+    "ci95": [
+     0.00478524228065378,
+     0.03328579978356792
+    ],
+    "holds": true
+   }
+  }
+ },
+ "standardization": {
+  "within": {
+   "mae": {
+    "two_term": 0.28667801051617875,
+    "regression_only": 0.3017975259524411,
+    "midpoint": 0.29083444419455057,
+    "shrink_half": 0.3122758327362364,
+    "keep": 0.31429472771209793,
+    "copy": 0.3682361073969048
+   },
+   "midpoint_vs_shrink_half": {
+    "n": 196,
+    "mean_diff": 0.021441388541685757,
+    "share_better": 0.576530612244898,
+    "n_better": 113,
+    "p_one_sided": 0.0045995400459954,
+    "ci95": [
+     0.0060872340943933225,
+     0.03669042887611993
+    ],
+    "holds": true
+   },
+   "two_term_vs_regression_only": {
+    "n": 196,
+    "mean_diff": 0.015119515436262353,
+    "share_better": 0.6224489795918368,
+    "n_better": 122,
+    "p_one_sided": 0.00019998000199980003,
+    "ci95": [
+     0.008281543582429766,
+     0.022180794238187997
+    ],
+    "holds": true
+   }
+  },
+  "y_prev": {
+   "mae": {
+    "two_term": 0.29428956633883246,
+    "regression_only": 0.30717996463430375,
+    "midpoint": 0.2990183054369246,
+    "shrink_half": 0.3167965360058285,
+    "keep": 0.32467433320451566,
+    "copy": 0.3715336668415847
+   },
+   "midpoint_vs_shrink_half": {
+    "n": 196,
+    "mean_diff": 0.017778230568903913,
+    "share_better": 0.5714285714285714,
+    "n_better": 112,
+    "p_one_sided": 0.014298570142985701,
+    "ci95": [
+     0.002692342703908055,
+     0.033131875997926434
+    ],
+    "holds": true
+   },
+   "two_term_vs_regression_only": {
+    "n": 196,
+    "mean_diff": 0.012890398295471252,
+    "share_better": 0.5918367346938775,
+    "n_better": 116,
+    "p_one_sided": 9.999000099990002e-05,
+    "ci95": [
+     0.0060658571644603455,
+     0.019818115131415504
+    ],
+    "holds": true
+   }
+  },
+  "all_prev": {
+   "mae": {
+    "two_term": 0.2962815999734425,
+    "regression_only": 0.30844209133474254,
+    "midpoint": 0.3046400610375382,
+    "shrink_half": 0.31747539541032527,
+    "keep": 0.3276611961563221,
+    "copy": 0.385844813879216
+   },
+   "midpoint_vs_shrink_half": {
+    "n": 196,
+    "mean_diff": 0.01283533437278701,
+    "share_better": 0.5459183673469388,
+    "n_better": 107,
+    "p_one_sided": 0.0585941405859414,
+    "ci95": [
+     -0.002235275742409483,
+     0.028396311587174615
+    ],
+    "holds": false
+   },
+   "two_term_vs_regression_only": {
+    "n": 196,
+    "mean_diff": 0.012160491361300086,
+    "share_better": 0.5816326530612245,
+    "n_better": 114,
+    "p_one_sided": 0.0006999300069993001,
+    "ci95": [
+     0.005292778233605887,
+     0.01915131242614112
+    ],
+    "holds": true
+   }
+  }
+ },
+ "exclusion_rules": {
+  "executed": {
+   "n": 196,
+   "n_coaches": 142,
+   "mae": {
+    "two_term": 0.28667801051617875,
+    "regression_only": 0.3017975259524411,
+    "midpoint": 0.29083444419455057,
+    "shrink_half": 0.3122758327362364,
+    "keep": 0.31429472771209793,
+    "copy": 0.3682361073969048
+   },
+   "midpoint_vs_shrink_half": {
+    "n": 196,
+    "mean_diff": 0.021441388541685757,
+    "share_better": 0.576530612244898,
+    "n_better": 113,
+    "p_one_sided": 0.0035996400359964,
+    "ci95": [
+     0.006101991089976847,
+     0.03698682576827969
+    ],
+    "holds": true
+   }
+  },
+  "none": {
+   "n": 217,
+   "n_coaches": 153,
+   "mae": {
+    "two_term": 0.2895220105101568,
+    "regression_only": 0.3049436656892366,
+    "midpoint": 0.29339826855346557,
+    "shrink_half": 0.31519691218555024,
+    "keep": 0.31653777803971933,
+    "copy": 0.3688016164267836
+   },
+   "midpoint_vs_shrink_half": {
+    "n": 217,
+    "mean_diff": 0.02179864363208459,
+    "share_better": 0.5806451612903226,
+    "n_better": 126,
+    "p_one_sided": 0.0016998300169983002,
+    "ci95": [
+     0.006835202646671435,
+     0.03677502359338409
+    ],
+    "holds": true
+   }
+  },
+  "literal": {
+   "n": 192,
+   "n_coaches": 139,
+   "mae": {
+    "two_term": 0.2877464084930295,
+    "regression_only": 0.30446553483309563,
+    "midpoint": 0.29060624102883154,
+    "shrink_half": 0.3160273901485418,
+    "keep": 0.3138151285906033,
+    "copy": 0.3690363497971337
+   },
+   "midpoint_vs_shrink_half": {
+    "n": 192,
+    "mean_diff": 0.025421149119710284,
+    "share_better": 0.5885416666666666,
+    "n_better": 113,
+    "p_one_sided": 0.0017998200179982,
+    "ci95": [
+     0.009608478693345983,
+     0.04144872962602687
+    ],
+    "holds": true
+   }
+  },
+  "strict": {
+   "n": 187,
+   "n_coaches": 136,
+   "mae": {
+    "two_term": 0.2856338250902764,
+    "regression_only": 0.301725531009514,
+    "midpoint": 0.28972039540056826,
+    "shrink_half": 0.3135020224297037,
+    "keep": 0.3108679192280647,
+    "copy": 0.3704285669730197
+   },
+   "midpoint_vs_shrink_half": {
+    "n": 187,
+    "mean_diff": 0.02378162702913545,
+    "share_better": 0.5828877005347594,
+    "n_better": 109,
+    "p_one_sided": 0.0031996800319968005,
+    "ci95": [
+     0.00775359278549053,
+     0.03976724546504656
+    ],
+    "holds": true
+   }
+  },
+  "overlap_counts": {
+   "executed_not_literal": 9,
+   "literal_not_executed": 5,
+   "executed_not_strict": 9,
+   "strict_not_executed": 0
+  }
+ },
+ "deviations_addendum": [
+  "When understat_out_of_time.py merges the archives of the later seasons with Transfermarkt match by match, it requires the same club, season and side, the same score on both sides and dates at most 3 days apart. The original plan says that the merge follows public_replication.py word for word, and that script merges by league, season, home club and away club without requiring the same score. This condition is a departure not written in the original plan, and because of it 8 team-matches (4 matches, 3 with the score changed by a ruling and 1 replayed after an interruption) were not merged.",
+  "The exclusion rule actually applied is that an appointment is not used if, over the time from the first match of the predecessor's spell to the tenth match of the new spell, and over the coach's last spell, a single match of the Transfermarkt league schedule was not merged with the archive. The interval between the predecessor's last match and the new coach's first match is within the range checked, matches after the tenth of the new spell are not checked, and matches awarded by forfeit do not trigger the exclusion because they were merged (they have no usable style data and no row in the panel)."
+ ]
+}

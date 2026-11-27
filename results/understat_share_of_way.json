@@ -1,0 +1,2789 @@
+{
+  "note": "Analysis plan in plans/understat_share_of_way.md; the data are the panel written by code/public_replication.py",
+  "generated_by": "code/understat_share_of_way.py",
+  "seed": 20261122,
+  "n_draws": 10000,
+  "ks": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "reproduction": {
+    "n_appointments": 121,
+    "ref_n_appointments": 121,
+    "n_coaches": 90,
+    "ref_n_coaches": 90,
+    "mae_equal_blend": 0.29939244981536267,
+    "ref_mae_equal_blend": 0.29939244981536267,
+    "abs_diff": 0.0,
+    "tolerance": 1e-09,
+    "passed": true
+  },
+  "season_timing": {
+    "midseason": 59,
+    "season_start": 62,
+    "text_midseason": 59,
+    "text_season_start": 62,
+    "matches_text": true,
+    "definition": "an appointment counts as season start when the first match of the new spell is the club's first match of that league-season, and as midseason otherwise"
+  },
+  "full": {
+    "n_appointments": 121,
+    "n_coaches": 90,
+    "denominator": 128.43333043784085,
+    "lambda": {
+      "1": {
+        "real": 0.2842692960794688,
+        "coach_bootstrap_ci95": [
+          0.03635002344009337,
+          0.4887831590842302
+        ],
+        "appointment_bootstrap_ci95": [
+          0.051622244483770105,
+          0.49029478704968116
+        ],
+        "shuffle": {
+          "mean": 0.14340904809019653,
+          "p2_5": 0.04122441001735501,
+          "p97_5": 0.2538309940368014,
+          "max": 0.36919292150531746,
+          "share_ge_real": 0.0069
+        },
+        "real_above_shuffle_p97_5": true,
+        "coach_ci_excludes_shuffle_mean": false,
+        "numerator": 36.50965243670684
+      },
+      "3": {
+        "real": 0.27363990439070063,
+        "coach_bootstrap_ci95": [
+          0.15983043390737453,
+          0.3908932661585982
+        ],
+        "appointment_bootstrap_ci95": [
+          0.17046904972225888,
+          0.3864789604273499
+        ],
+        "shuffle": {
+          "mean": 0.14933503810232202,
+          "p2_5": 0.09570089134522522,
+          "p97_5": 0.2074143040291537,
+          "max": 0.27269622653576076,
+          "share_ge_real": 0.0
+        },
+        "real_above_shuffle_p97_5": true,
+        "coach_ci_excludes_shuffle_mean": true,
+        "numerator": 35.14448426159003
+      },
+      "5": {
+        "real": 0.31194962794619174,
+        "coach_bootstrap_ci95": [
+          0.20751682261937196,
+          0.4148503887420696
+        ],
+        "appointment_bootstrap_ci95": [
+          0.2167916736940892,
+          0.4060965143916746
+        ],
+        "shuffle": {
+          "mean": 0.1728783901187509,
+          "p2_5": 0.12688798693762995,
+          "p97_5": 0.22347002776853644,
+          "max": 0.2838804009244043,
+          "share_ge_real": 0.0
+        },
+        "real_above_shuffle_p97_5": true,
+        "coach_ci_excludes_shuffle_mean": true,
+        "numerator": 40.06472964597476
+      },
+      "10": {
+        "real": 0.3155235753694479,
+        "coach_bootstrap_ci95": [
+          0.22566042659409283,
+          0.4073554999941649
+        ],
+        "appointment_bootstrap_ci95": [
+          0.23818783854933964,
+          0.39454575475542414
+        ],
+        "shuffle": {
+          "mean": 0.18059247103907372,
+          "p2_5": 0.14108744749390834,
+          "p97_5": 0.22368874624431617,
+          "max": 0.287943782473778,
+          "share_ge_real": 0.0
+        },
+        "real_above_shuffle_p97_5": true,
+        "coach_ci_excludes_shuffle_mean": true,
+        "numerator": 40.523743616353286
+      }
+    },
+    "corrected_k10": {
+      "real": 0.24416653378289677,
+      "coach_bootstrap_ci95": [
+        0.13729173272638168,
+        0.34955396382138515
+      ],
+      "appointment_bootstrap_ci95": [
+        0.14780061524403557,
+        0.3353660757239672
+      ],
+      "shuffle": {
+        "mean": 0.11398168537260495,
+        "p2_5": 0.06734700698521268,
+        "p97_5": 0.16098596335262433,
+        "max": 0.22926949931229754,
+        "share_ge_real": 0.0
+      },
+      "real_above_shuffle_p97_5": true,
+      "coach_ci_excludes_shuffle_mean": true,
+      "sum_VP": 15.606994354256397,
+      "sum_VA": 10.778160700745623,
+      "numerator_corrected": 24.91674926209689,
+      "denominator_corrected": 102.04817538283882,
+      "noise_share_of_denominator": 0.20543853347921942,
+      "n_shuffle_nonpositive_denominator": 0,
+      "n_coach_boot_nonpositive_denominator": 0,
+      "n_appointment_boot_nonpositive_denominator": 0
+    },
+    "checks": {
+      "n_shuffles": 10000,
+      "shuffles_giving_any_appointment_its_own_coach": 0,
+      "shuffles_redrawn_after_100_rounds": 0,
+      "every_shuffle_is_a_permutation_within_sample": true,
+      "coach_bootstrap_same_coach_in_and_out_together": true,
+      "coaches_with_more_than_one_appointment": 27,
+      "max_appointments_per_coach": 3
+    }
+  },
+  "midseason": {
+    "n_appointments": 59,
+    "n_coaches": 52,
+    "denominator": 61.42209315757858,
+    "lambda": {
+      "1": {
+        "real": 0.44146221142916847,
+        "coach_bootstrap_ci95": [
+          0.253877773814034,
+          0.6248352271204375
+        ],
+        "appointment_bootstrap_ci95": [
+          0.2558367800195483,
+          0.6304376878399716
+        ],
+        "shuffle": {
+          "mean": 0.40207171158136007,
+          "p2_5": 0.25010133834444354,
+          "p97_5": 0.5589801730297652,
+          "max": 0.7213629897979401,
+          "share_ge_real": 0.306
+        },
+        "real_above_shuffle_p97_5": false,
+        "coach_ci_excludes_shuffle_mean": false,
+        "numerator": 27.11553307595304
+      },
+      "3": {
+        "real": 0.3676705500069913,
+        "coach_bootstrap_ci95": [
+          0.21891040555283392,
+          0.4993409935225775
+        ],
+        "appointment_bootstrap_ci95": [
+          0.22388160152338446,
+          0.5088863127976528
+        ],
+        "shuffle": {
+          "mean": 0.29152685388065047,
+          "p2_5": 0.20132817432429553,
+          "p97_5": 0.3853300164468108,
+          "max": 0.4998106681183281,
+          "share_ge_real": 0.0552
+        },
+        "real_above_shuffle_p97_5": false,
+        "coach_ci_excludes_shuffle_mean": false,
+        "numerator": 22.583094773827572
+      },
+      "5": {
+        "real": 0.3618139256777486,
+        "coach_bootstrap_ci95": [
+          0.22936686815622936,
+          0.4894512368807252
+        ],
+        "appointment_bootstrap_ci95": [
+          0.23882583959099668,
+          0.48920864815642356
+        ],
+        "shuffle": {
+          "mean": 0.2599534365820821,
+          "p2_5": 0.18201851306985406,
+          "p97_5": 0.3414845293382637,
+          "max": 0.41962402754609085,
+          "share_ge_real": 0.0074
+        },
+        "real_above_shuffle_p97_5": true,
+        "coach_ci_excludes_shuffle_mean": false,
+        "numerator": 22.223368648687888
+      },
+      "10": {
+        "real": 0.3738231531962852,
+        "coach_bootstrap_ci95": [
+          0.2624509822608424,
+          0.499698533771827
+        ],
+        "appointment_bootstrap_ci95": [
+          0.26640558218309346,
+          0.49642159018655785
+        ],
+        "shuffle": {
+          "mean": 0.25886518218219845,
+          "p2_5": 0.18945219699360405,
+          "p97_5": 0.33128322193463494,
+          "max": 0.43444571416283434,
+          "share_ge_real": 0.0017
+        },
+        "real_above_shuffle_p97_5": true,
+        "coach_ci_excludes_shuffle_mean": true,
+        "numerator": 22.961000540081997
+      }
+    },
+    "corrected_k10": {
+      "real": 0.29545210909312,
+      "coach_bootstrap_ci95": [
+        0.15825701663790873,
+        0.44927339300379276
+      ],
+      "appointment_bootstrap_ci95": [
+        0.162769954045344,
+        0.442986200060962
+      ],
+      "shuffle": {
+        "mean": 0.14572251594599453,
+        "p2_5": 0.047511103208989186,
+        "p97_5": 0.23850512783370156,
+        "max": 0.3657774007542879,
+        "share_ge_real": 0.0015
+      },
+      "real_above_shuffle_p97_5": true,
+      "coach_ci_excludes_shuffle_mean": true,
+      "sum_VP": 9.272810335069636,
+      "sum_VA": 5.819641626080234,
+      "numerator_corrected": 13.688190205012361,
+      "denominator_corrected": 46.32964119642871,
+      "noise_share_of_denominator": 0.24571699180667997,
+      "n_shuffle_nonpositive_denominator": 0,
+      "n_coach_boot_nonpositive_denominator": 0,
+      "n_appointment_boot_nonpositive_denominator": 0
+    },
+    "checks": {
+      "n_shuffles": 10000,
+      "shuffles_giving_any_appointment_its_own_coach": 0,
+      "shuffles_redrawn_after_100_rounds": 0,
+      "every_shuffle_is_a_permutation_within_sample": true,
+      "coach_bootstrap_same_coach_in_and_out_together": true,
+      "coaches_with_more_than_one_appointment": 7,
+      "max_appointments_per_coach": 2
+    }
+  },
+  "season_start": {
+    "n_appointments": 62,
+    "n_coaches": 52,
+    "denominator": 67.01123728026226,
+    "lambda": {
+      "1": {
+        "real": 0.14018722444214254,
+        "coach_bootstrap_ci95": [
+          -0.3145407066368423,
+          0.49558544842191526
+        ],
+        "appointment_bootstrap_ci95": [
+          -0.2872698662125899,
+          0.49006441354866515
+        ],
+        "shuffle": {
+          "mean": 0.006654104775178403,
+          "p2_5": -0.13448391247806776,
+          "p97_5": 0.16212574943107452,
+          "max": 0.32643942402612786,
+          "share_ge_real": 0.0438
+        },
+        "real_above_shuffle_p97_5": false,
+        "coach_ci_excludes_shuffle_mean": false,
+        "numerator": 9.394119360753796
+      },
+      "3": {
+        "real": 0.18745198563080898,
+        "coach_bootstrap_ci95": [
+          0.03346352361057747,
+          0.3614831071108182
+        ],
+        "appointment_bootstrap_ci95": [
+          0.04411164485318442,
+          0.3450320105725421
+        ],
+        "shuffle": {
+          "mean": 0.09142021748876676,
+          "p2_5": 0.024394092818834395,
+          "p97_5": 0.16314169888053845,
+          "max": 0.26171528596597504,
+          "share_ge_real": 0.0055
+        },
+        "real_above_shuffle_p97_5": true,
+        "coach_ci_excludes_shuffle_mean": false,
+        "numerator": 12.561389487762453
+      },
+      "5": {
+        "real": 0.26624431545217764,
+        "coach_bootstrap_ci95": [
+          0.11204765455737331,
+          0.4180665612219206
+        ],
+        "appointment_bootstrap_ci95": [
+          0.10781479444972825,
+          0.4071070782239809
+        ],
+        "shuffle": {
+          "mean": 0.14623503497140625,
+          "p2_5": 0.08708041507745316,
+          "p97_5": 0.2143906844241979,
+          "max": 0.3052071890354932,
+          "share_ge_real": 0.0006
+        },
+        "real_above_shuffle_p97_5": true,
+        "coach_ci_excludes_shuffle_mean": false,
+        "numerator": 17.841360997286873
+      },
+      "10": {
+        "real": 0.26208653636431656,
+        "coach_bootstrap_ci95": [
+          0.131432351298319,
+          0.3858138857008232
+        ],
+        "appointment_bootstrap_ci95": [
+          0.13890332789310028,
+          0.3720123604214324
+        ],
+        "shuffle": {
+          "mean": 0.15356943291152386,
+          "p2_5": 0.10364430944016968,
+          "p97_5": 0.20892979998020594,
+          "max": 0.26806540858300326,
+          "share_ge_real": 0.0003
+        },
+        "real_above_shuffle_p97_5": true,
+        "coach_ci_excludes_shuffle_mean": false,
+        "numerator": 17.5627430762713
+      }
+    },
+    "corrected_k10": {
+      "real": 0.20152287243448713,
+      "coach_bootstrap_ci95": [
+        0.03951565837471304,
+        0.3418779154701334
+      ],
+      "appointment_bootstrap_ci95": [
+        0.043461931241903125,
+        0.326304893774326
+      ],
+      "shuffle": {
+        "mean": 0.11035834140375105,
+        "p2_5": 0.0551627788950541,
+        "p97_5": 0.168039372079355,
+        "max": 0.22896829813735592,
+        "share_ge_real": 0.0017
+      },
+      "real_above_shuffle_p97_5": true,
+      "coach_ci_excludes_shuffle_mean": false,
+      "sum_VP": 6.334184019186764,
+      "sum_VA": 4.958519074665388,
+      "numerator_corrected": 11.228559057084535,
+      "denominator_corrected": 55.71853418641011,
+      "noise_share_of_denominator": 0.16851954317187853,
+      "n_shuffle_nonpositive_denominator": 0,
+      "n_coach_boot_nonpositive_denominator": 0,
+      "n_appointment_boot_nonpositive_denominator": 0
+    },
+    "checks": {
+      "n_shuffles": 10000,
+      "shuffles_giving_any_appointment_its_own_coach": 0,
+      "shuffles_redrawn_after_100_rounds": 0,
+      "every_shuffle_is_a_permutation_within_sample": true,
+      "coach_bootstrap_same_coach_in_and_out_together": true,
+      "coaches_with_more_than_one_appointment": 10,
+      "max_appointments_per_coach": 2
+    }
+  },
+  "reading": {
+    "full": {
+      "ten_matches": "the real lambda_10 is above the 97.5th percentile of the reassignments and can be written as a replication",
+      "ten_coach_ci_excludes_shuffle_mean": true,
+      "ks_real_above_shuffle_p97_5": [
+        1,
+        3,
+        5,
+        10
+      ],
+      "first_k_real_above_shuffle_p97_5": 1,
+      "ks_coach_ci_excludes_shuffle_mean": [
+        3,
+        5,
+        10
+      ],
+      "first_k_coach_ci_excludes_shuffle_mean": 3,
+      "abs_lambda3_minus_lambda10": 0.04188367097874729,
+      "lambda_rises_with_k": false,
+      "how_fast": "about the same after three matches as after ten, which also holds in the public data",
+      "corrected_k10_real_above_shuffle_p97_5": true,
+      "corrected_k10_coach_ci_excludes_shuffle_mean": true,
+      "corrected_agrees_with_uncorrected": true,
+      "conclusion_follows": "the results with and without the noise removed agree in direction"
+    },
+    "midseason": {
+      "ten_matches": "the real lambda_10 is above the 97.5th percentile of the reassignments and can be written as a replication",
+      "ten_coach_ci_excludes_shuffle_mean": true,
+      "ks_real_above_shuffle_p97_5": [
+        5,
+        10
+      ],
+      "first_k_real_above_shuffle_p97_5": 5,
+      "ks_coach_ci_excludes_shuffle_mean": [
+        10
+      ],
+      "first_k_coach_ci_excludes_shuffle_mean": 10,
+      "abs_lambda3_minus_lambda10": 0.006152603189293893,
+      "lambda_rises_with_k": false,
+      "how_fast": "none of the three cases written in the plan, numbers reported as they are",
+      "corrected_k10_real_above_shuffle_p97_5": true,
+      "corrected_k10_coach_ci_excludes_shuffle_mean": true,
+      "corrected_agrees_with_uncorrected": true,
+      "conclusion_follows": "the results with and without the noise removed agree in direction"
+    },
+    "season_start": {
+      "ten_matches": "the real lambda_10 is above the 97.5th percentile of the reassignments and can be written as a replication",
+      "ten_coach_ci_excludes_shuffle_mean": false,
+      "ks_real_above_shuffle_p97_5": [
+        3,
+        5,
+        10
+      ],
+      "first_k_real_above_shuffle_p97_5": 3,
+      "ks_coach_ci_excludes_shuffle_mean": [],
+      "first_k_coach_ci_excludes_shuffle_mean": null,
+      "abs_lambda3_minus_lambda10": 0.07463455073350758,
+      "lambda_rises_with_k": false,
+      "how_fast": "about the same after three matches as after ten, which also holds in the public data",
+      "corrected_k10_real_above_shuffle_p97_5": true,
+      "corrected_k10_coach_ci_excludes_shuffle_mean": false,
+      "corrected_agrees_with_uncorrected": true,
+      "conclusion_follows": "the results with and without the noise removed agree in direction"
+    }
+  },
+  "deviations": [
+    "The plan does not say whether the 10,000 reassignments of step 5 are drawn anew. Here the same reassignments as in step 2 are reused (each sample its own set), with no new random numbers, so that the results with and without the noise removed are compared on the same reassignments.",
+    "For step 5 the plan only says that it is reported as in step 2. Here intervals of lambda_c from resampling coaches and from resampling appointments are also given, on the same resamples as in step 3 and with no new random numbers; they are additions beyond the letter of the plan.",
+    "For the order in which random numbers are used, the plan only says by the order of the steps. Here it is the reassignments, the resamples of coaches and the resamples of appointments of the full sample, then the same three for the midseason subsample, then the same three for the season-start subsample.",
+    "The lambda of a subsample is summed over the appointments of that subsample only, and resampling coaches draws only the coaches with an appointment in that subsample, so that an appointment of the same coach in the other subsample does not enter.",
+    "The reassignment algorithm is that of analysis three, with at most 100 rounds of swaps. Here one more check is added after the 100 rounds, and if an appointment still has its own coach's record, the whole draw is redone and counted. The counts for the three samples are in their checks, and when they are 0 the algorithm is step by step the same as that of analysis three.",
+    "The three cases of the reading are written in the script as mechanical rules (rising with k is taken as lambda_1 < lambda_3 < lambda_5 < lambda_10, and only the larger k separating is taken as the k above the 97.5th percentile of the reassignments forming one run starting from some k greater than 1). Cases outside these rules are marked as none of the three cases written in the plan."
+  ],
+  "appointments": [
+    {
+      "coach": "Siniša Mihajlović",
+      "club": "AC Milan",
+      "predecessor": "Filippo Inzaghi",
+      "league_season": "IT1_2015",
+      "midseason": false,
+      "first_match": "2015-08-23",
+      "prior_club": "UC Sampdoria",
+      "new_spell": "5_2",
+      "prior_spell": "1038_1",
+      "pred_spell": "5_1",
+      "a_minus_p_sq": 0.2699663120976769,
+      "numerator": {
+        "1": 0.13908814833512056,
+        "3": 0.16341889071525895,
+        "5": 0.2619050600766116,
+        "10": 0.38776924357329695
+      }
+    },
+    {
+      "coach": "Unai Emery",
+      "club": "Arsenal FC",
+      "predecessor": "Arsène Wenger",
+      "league_season": "GB1_2018",
+      "midseason": false,
+      "first_match": "2018-08-12",
+      "prior_club": "Paris Saint-Germain",
+      "new_spell": "11_2",
+      "prior_spell": "583_2",
+      "pred_spell": "11_1",
+      "a_minus_p_sq": 1.2037669800051167,
+      "numerator": {
+        "1": -1.413484088901487,
+        "3": -1.2740195904940235,
+        "5": -0.7694839269194026,
+        "10": -0.5954238941183028
+      }
+    },
+    {
+      "coach": "Eusebio Di Francesco",
+      "club": "Associazione Sportiva Roma",
+      "predecessor": "Luciano Spalletti",
+      "league_season": "IT1_2017",
+      "midseason": false,
+      "first_match": "2017-08-20",
+      "prior_club": "US Sassuolo",
+      "new_spell": "12_3",
+      "prior_spell": "6574_1",
+      "pred_spell": "12_2",
+      "a_minus_p_sq": 2.9198591341911406,
+      "numerator": {
+        "1": 3.449486089397536,
+        "3": 0.6263276294563257,
+        "5": 0.4683005312425504,
+        "10": 1.112034178641192
+      }
+    },
+    {
+      "coach": "Claudio Ranieri",
+      "club": "Associazione Sportiva Roma",
+      "predecessor": "Eusebio Di Francesco",
+      "league_season": "IT1_2018",
+      "midseason": true,
+      "first_match": "2019-03-11",
+      "prior_club": "Fulham FC",
+      "new_spell": "12_4",
+      "prior_spell": "931_2",
+      "pred_spell": "12_3",
+      "a_minus_p_sq": 1.8769741501298043,
+      "numerator": {
+        "1": -0.28832825945994167,
+        "3": -0.1908979390049637,
+        "5": 0.5364817288721668,
+        "10": 0.8450317798360326
+      }
+    },
+    {
+      "coach": "Tayfun Korkut",
+      "club": "Bayer 04 Leverkusen",
+      "predecessor": "Roger Schmidt",
+      "league_season": "L1_2016",
+      "midseason": true,
+      "first_match": "2017-03-10",
+      "prior_club": "Hannover 96",
+      "new_spell": "15_6",
+      "prior_spell": "42_1",
+      "pred_spell": "15_5",
+      "a_minus_p_sq": 1.0512608686425255,
+      "numerator": {
+        "1": 1.4609013429531217,
+        "3": 1.766307010407824,
+        "5": 1.2433645134783538,
+        "10": 0.871135355311604
+      }
+    },
+    {
+      "coach": "Peter Bosz",
+      "club": "Bayer 04 Leverkusen",
+      "predecessor": "Heiko Herrlich",
+      "league_season": "L1_2018",
+      "midseason": true,
+      "first_match": "2019-01-19",
+      "prior_club": "Borussia Dortmund",
+      "new_spell": "15_8",
+      "prior_spell": "16_3",
+      "pred_spell": "15_7",
+      "a_minus_p_sq": 1.922290880459501,
+      "numerator": {
+        "1": 0.8937579366162125,
+        "3": 0.29616224059640567,
+        "5": 1.0739182206942526,
+        "10": 1.3434372791663998
+      }
+    },
+    {
+      "coach": "Peter Stöger",
+      "club": "Borussia Dortmund",
+      "predecessor": "Peter Bosz",
+      "league_season": "L1_2017",
+      "midseason": true,
+      "first_match": "2017-12-12",
+      "prior_club": "1.FC Köln",
+      "new_spell": "16_4",
+      "prior_spell": "3_1",
+      "pred_spell": "16_3",
+      "a_minus_p_sq": 5.484409732664766,
+      "numerator": {
+        "1": 1.8693672397891044,
+        "3": 3.7142716388986545,
+        "5": 2.519633543139125,
+        "10": 2.309797106941339
+      }
+    },
+    {
+      "coach": "Lucien Favre",
+      "club": "Borussia Dortmund",
+      "predecessor": "Peter Stöger",
+      "league_season": "L1_2018",
+      "midseason": false,
+      "first_match": "2018-08-26",
+      "prior_club": "OGC Nice",
+      "new_spell": "16_5",
+      "prior_spell": "417_2",
+      "pred_spell": "16_4",
+      "a_minus_p_sq": 0.5015731625500182,
+      "numerator": {
+        "1": 0.8087434768603685,
+        "3": 1.1150125779762055,
+        "5": 0.8869240525696488,
+        "10": 0.5082505136892602
+      }
+    },
+    {
+      "coach": "Dieter Hecking",
+      "club": "Borussia Mönchengladbach",
+      "predecessor": "André Schubert",
+      "league_season": "L1_2016",
+      "midseason": true,
+      "first_match": "2017-01-21",
+      "prior_club": "VfL Wolfsburg",
+      "new_spell": "18_3",
+      "prior_spell": "82_1",
+      "pred_spell": "18_2",
+      "a_minus_p_sq": 0.20466762772797803,
+      "numerator": {
+        "1": 0.31357437695417517,
+        "3": 0.23908710544577202,
+        "5": 0.21746060019430957,
+        "10": 0.33824455749398286
+      }
+    },
+    {
+      "coach": "Carlo Ancelotti",
+      "club": "Bayern Munich",
+      "predecessor": "Pep Guardiola",
+      "league_season": "L1_2016",
+      "midseason": false,
+      "first_match": "2016-08-26",
+      "prior_club": "Real Madrid",
+      "new_spell": "27_2",
+      "prior_spell": "418_1",
+      "pred_spell": "27_1",
+      "a_minus_p_sq": 2.064898605842879,
+      "numerator": {
+        "1": -5.117064988080182,
+        "3": -0.7336559403940286,
+        "5": -0.8534203339783362,
+        "10": -0.15882075555349306
+      }
+    },
+    {
+      "coach": "Niko Kovac",
+      "club": "Bayern Munich",
+      "predecessor": "Jupp Heynckes",
+      "league_season": "L1_2018",
+      "midseason": false,
+      "first_match": "2018-08-24",
+      "prior_club": "Eintracht Frankfurt",
+      "new_spell": "27_7",
+      "prior_spell": "24_3",
+      "pred_spell": "27_6",
+      "a_minus_p_sq": 11.648147159235947,
+      "numerator": {
+        "1": 8.9909082571548,
+        "3": 3.215420402384267,
+        "5": 6.200449975717798,
+        "10": 5.46802223404697
+      }
+    },
+    {
+      "coach": "Ronald Koeman",
+      "club": "Everton FC",
+      "predecessor": "Roberto Martínez",
+      "league_season": "GB1_2016",
+      "midseason": false,
+      "first_match": "2016-08-13",
+      "prior_club": "Southampton FC",
+      "new_spell": "29_3",
+      "prior_spell": "180_1",
+      "pred_spell": "29_1",
+      "a_minus_p_sq": 0.6661503732546316,
+      "numerator": {
+        "1": -0.27570912216447085,
+        "3": 0.19910369722319868,
+        "5": 0.3265956371954247,
+        "10": 0.005608304245474486
+      }
+    },
+    {
+      "coach": "Marco Silva",
+      "club": "Everton FC",
+      "predecessor": "Sam Allardyce",
+      "league_season": "GB1_2018",
+      "midseason": false,
+      "first_match": "2018-08-11",
+      "prior_club": "Watford FC",
+      "new_spell": "29_6",
+      "prior_spell": "1010_3",
+      "pred_spell": "29_5",
+      "a_minus_p_sq": 0.1646122096496059,
+      "numerator": {
+        "1": 0.35418993461631265,
+        "3": -0.016163754586546134,
+        "5": 0.0022068743923624456,
+        "10": 0.07124777826624362
+      }
+    },
+    {
+      "coach": "Jürgen Klopp",
+      "club": "Liverpool FC",
+      "predecessor": "Brendan Rodgers",
+      "league_season": "GB1_2015",
+      "midseason": true,
+      "first_match": "2015-10-17",
+      "prior_club": "Borussia Dortmund",
+      "new_spell": "31_2",
+      "prior_spell": "16_1",
+      "pred_spell": "31_1",
+      "a_minus_p_sq": 0.2603250311050017,
+      "numerator": {
+        "1": -0.4499095543805575,
+        "3": -0.015949910298641644,
+        "5": 0.19423889260385943,
+        "10": 0.34095949946542037
+      }
+    },
+    {
+      "coach": "André Breitenreiter",
+      "club": "FC Schalke 04",
+      "predecessor": "Roberto Di Matteo",
+      "league_season": "L1_2015",
+      "midseason": false,
+      "first_match": "2015-08-15",
+      "prior_club": "SC Paderborn 07",
+      "new_spell": "33_3",
+      "prior_spell": "127_1",
+      "pred_spell": "33_2",
+      "a_minus_p_sq": 0.3400526568568408,
+      "numerator": {
+        "1": -0.028383806102442934,
+        "3": -0.44616069474373893,
+        "5": -0.24076667272657049,
+        "10": -0.2822444550451517
+      }
+    },
+    {
+      "coach": "Markus Weinzierl",
+      "club": "FC Schalke 04",
+      "predecessor": "André Breitenreiter",
+      "league_season": "L1_2016",
+      "midseason": false,
+      "first_match": "2016-08-27",
+      "prior_club": "FC Augsburg",
+      "new_spell": "33_4",
+      "prior_spell": "167_1",
+      "pred_spell": "33_3",
+      "a_minus_p_sq": 0.6521826347885309,
+      "numerator": {
+        "1": 0.6197072507662092,
+        "3": 1.0417606695191723,
+        "5": 0.3361555818903557,
+        "10": 0.307769352682532
+      }
+    },
+    {
+      "coach": "Gustavo Poyet",
+      "club": "FC Girondins Bordeaux",
+      "predecessor": "Jocelyn Gourvennec",
+      "league_season": "FR1_2017",
+      "midseason": true,
+      "first_match": "2018-01-28",
+      "prior_club": "Sunderland AFC",
+      "new_spell": "40_5",
+      "prior_spell": "289_1",
+      "pred_spell": "40_3",
+      "a_minus_p_sq": 0.3489486306835457,
+      "numerator": {
+        "1": -0.32257368460936714,
+        "3": -0.11626313964396501,
+        "5": -0.07874957646841028,
+        "10": -0.08686685532814538
+      }
+    },
+    {
+      "coach": "Paulo Sousa",
+      "club": "FC Girondins Bordeaux",
+      "predecessor": "Eric Bedouet",
+      "league_season": "FR1_2018",
+      "midseason": true,
+      "first_match": "2019-03-17",
+      "prior_club": "ACF Fiorentina",
+      "new_spell": "40_7",
+      "prior_spell": "430_2",
+      "pred_spell": "40_6",
+      "a_minus_p_sq": 0.8964185182581429,
+      "numerator": {
+        "1": 0.2489535058616878,
+        "3": -0.35789146251527015,
+        "5": 0.015670038669639168,
+        "10": 0.359217741218152
+      }
+    },
+    {
+      "coach": "Markus Gisdol",
+      "club": "Hamburger SV",
+      "predecessor": "Bruno Labbadia",
+      "league_season": "L1_2016",
+      "midseason": true,
+      "first_match": "2016-10-01",
+      "prior_club": "TSG 1899 Hoffenheim",
+      "new_spell": "41_5",
+      "prior_spell": "533_1",
+      "pred_spell": "41_4",
+      "a_minus_p_sq": 0.40220551690014605,
+      "numerator": {
+        "1": 0.8258481544802481,
+        "3": 0.17615291530316146,
+        "5": -0.07316953386057845,
+        "10": 0.07808229372776271
+      }
+    },
+    {
+      "coach": "Thomas Schaaf",
+      "club": "Hannover 96",
+      "predecessor": "Michael Frontzeck",
+      "league_season": "L1_2015",
+      "midseason": true,
+      "first_match": "2016-01-23",
+      "prior_club": "Eintracht Frankfurt",
+      "new_spell": "42_3",
+      "prior_spell": "24_1",
+      "pred_spell": "42_2",
+      "a_minus_p_sq": 0.7591315910380341,
+      "numerator": {
+        "1": 1.8691028010261812,
+        "3": 0.647970145482698,
+        "5": -0.24320588542614835,
+        "10": -0.15446750174894616
+      }
+    },
+    {
+      "coach": "Stefano Pioli",
+      "club": "Inter Milan",
+      "predecessor": "Frank de Boer",
+      "league_season": "IT1_2016",
+      "midseason": true,
+      "first_match": "2016-11-20",
+      "prior_club": "Società Sportiva Lazio S.p.A.",
+      "new_spell": "46_5",
+      "prior_spell": "398_1",
+      "pred_spell": "46_3",
+      "a_minus_p_sq": 0.21821103049633755,
+      "numerator": {
+        "1": -0.41322246353035885,
+        "3": -0.06186706305918613,
+        "5": 0.12057057106693553,
+        "10": -0.009419158928568275
+      }
+    },
+    {
+      "coach": "Luciano Spalletti",
+      "club": "Inter Milan",
+      "predecessor": "Stefano Pioli",
+      "league_season": "IT1_2017",
+      "midseason": false,
+      "first_match": "2017-08-20",
+      "prior_club": "Associazione Sportiva Roma",
+      "new_spell": "46_7",
+      "prior_spell": "12_2",
+      "pred_spell": "46_5",
+      "a_minus_p_sq": 1.1383725574660026,
+      "numerator": {
+        "1": 1.1676277823636538,
+        "3": 1.2654496310741914,
+        "5": 0.7576960902464089,
+        "10": 0.4899122732902265
+      }
+    },
+    {
+      "coach": "Tayfun Korkut",
+      "club": "VfB Stuttgart",
+      "predecessor": "Hannes Wolf",
+      "league_season": "L1_2017",
+      "midseason": true,
+      "first_match": "2018-02-03",
+      "prior_club": "Hannover 96",
+      "new_spell": "79_6",
+      "prior_spell": "42_1",
+      "pred_spell": "79_5",
+      "a_minus_p_sq": 0.3591754711136683,
+      "numerator": {
+        "1": -0.34139257532824313,
+        "3": 0.0004686731619060053,
+        "5": 0.5010337849225556,
+        "10": 0.3684757679211328
+      }
+    },
+    {
+      "coach": "Markus Weinzierl",
+      "club": "VfB Stuttgart",
+      "predecessor": "Tayfun Korkut",
+      "league_season": "L1_2018",
+      "midseason": true,
+      "first_match": "2018-10-20",
+      "prior_club": "FC Schalke 04",
+      "new_spell": "79_7",
+      "prior_spell": "33_4",
+      "pred_spell": "79_6",
+      "a_minus_p_sq": 0.9907353128954748,
+      "numerator": {
+        "1": 0.6516903128847317,
+        "3": -0.508900320337411,
+        "5": -0.2013699869991568,
+        "10": -0.01740413464704879
+      }
+    },
+    {
+      "coach": "Martin Schmidt",
+      "club": "VfL Wolfsburg",
+      "predecessor": "Andries Jonker",
+      "league_season": "L1_2017",
+      "midseason": true,
+      "first_match": "2017-09-19",
+      "prior_club": "1.FSV Mainz 05",
+      "new_spell": "82_4",
+      "prior_spell": "39_2",
+      "pred_spell": "82_3",
+      "a_minus_p_sq": 0.3216256015570074,
+      "numerator": {
+        "1": 0.4153002650104327,
+        "3": -0.17313215911129448,
+        "5": -0.041649362032949964,
+        "10": -0.1364723343925989
+      }
+    },
+    {
+      "coach": "Bruno Labbadia",
+      "club": "VfL Wolfsburg",
+      "predecessor": "Martin Schmidt",
+      "league_season": "L1_2017",
+      "midseason": true,
+      "first_match": "2018-02-23",
+      "prior_club": "Hamburger SV",
+      "new_spell": "82_5",
+      "prior_spell": "41_4",
+      "pred_spell": "82_4",
+      "a_minus_p_sq": 0.824413389582173,
+      "numerator": {
+        "1": 1.1982609905742838,
+        "3": 0.43444283904396086,
+        "5": 0.3757565648179039,
+        "10": 0.4530677137847283
+      }
+    },
+    {
+      "coach": "Ernesto Valverde",
+      "club": "FC Barcelona",
+      "predecessor": "Luis Enrique",
+      "league_season": "ES1_2017",
+      "midseason": false,
+      "first_match": "2017-08-20",
+      "prior_club": "Athletic Bilbao",
+      "new_spell": "131_2",
+      "prior_spell": "621_1",
+      "pred_spell": "131_1",
+      "a_minus_p_sq": 6.075669420431844,
+      "numerator": {
+        "1": 2.2687374122496564,
+        "3": 0.12776327005204174,
+        "5": 1.356836253628582,
+        "10": 1.2082845890733298
+      }
+    },
+    {
+      "coach": "Gustavo Poyet",
+      "club": "Real Betis Balompié",
+      "predecessor": "Juan Merino",
+      "league_season": "ES1_2016",
+      "midseason": false,
+      "first_match": "2016-08-20",
+      "prior_club": "Sunderland AFC",
+      "new_spell": "150_3",
+      "prior_spell": "289_1",
+      "pred_spell": "150_2",
+      "a_minus_p_sq": 0.7837737885917805,
+      "numerator": {
+        "1": -4.983749012832959,
+        "3": -0.5258007673143777,
+        "5": 0.30202353806036697,
+        "10": 0.8090595674049927
+      }
+    },
+    {
+      "coach": "Víctor Sánchez",
+      "club": "Real Betis Balompié",
+      "predecessor": "Gustavo Poyet",
+      "league_season": "ES1_2016",
+      "midseason": true,
+      "first_match": "2016-11-18",
+      "prior_club": "Deportivo de La Coruña",
+      "new_spell": "150_4",
+      "prior_spell": "897_2",
+      "pred_spell": "150_3",
+      "a_minus_p_sq": 0.7241449060414095,
+      "numerator": {
+        "1": 0.48739047360856247,
+        "3": 0.8246973763727841,
+        "5": 0.689275767017562,
+        "10": 0.565784384441615
+      }
+    },
+    {
+      "coach": "Quique Setién",
+      "club": "Real Betis Balompié",
+      "predecessor": "Víctor Sánchez",
+      "league_season": "ES1_2017",
+      "midseason": false,
+      "first_match": "2017-08-20",
+      "prior_club": "UD Las Palmas",
+      "new_spell": "150_6",
+      "prior_spell": "472_2",
+      "pred_spell": "150_4",
+      "a_minus_p_sq": 0.6173793758439149,
+      "numerator": {
+        "1": 0.5646929446147813,
+        "3": 0.6228694316242924,
+        "5": 0.48457963897088185,
+        "10": 0.6555673759013584
+      }
+    },
+    {
+      "coach": "Dirk Schuster",
+      "club": "FC Augsburg",
+      "predecessor": "Markus Weinzierl",
+      "league_season": "L1_2016",
+      "midseason": false,
+      "first_match": "2016-08-27",
+      "prior_club": "SV Darmstadt 98",
+      "new_spell": "167_2",
+      "prior_spell": "105_1",
+      "pred_spell": "167_1",
+      "a_minus_p_sq": 0.8638222845877627,
+      "numerator": {
+        "1": -1.1234816710961908,
+        "3": -0.5228400130287596,
+        "5": -0.3280292912659573,
+        "10": 0.031352088071388985
+      }
+    },
+    {
+      "coach": "Claude Puel",
+      "club": "Southampton FC",
+      "predecessor": "Ronald Koeman",
+      "league_season": "GB1_2016",
+      "midseason": false,
+      "first_match": "2016-08-13",
+      "prior_club": "OGC Nice",
+      "new_spell": "180_2",
+      "prior_spell": "417_1",
+      "pred_spell": "180_1",
+      "a_minus_p_sq": 0.7012806268410556,
+      "numerator": {
+        "1": -0.025414298871950625,
+        "3": 0.08693790542445409,
+        "5": 0.29725231708521827,
+        "10": 0.254747068341705
+      }
+    },
+    {
+      "coach": "Mauricio Pellegrino",
+      "club": "Southampton FC",
+      "predecessor": "Claude Puel",
+      "league_season": "GB1_2017",
+      "midseason": false,
+      "first_match": "2017-08-12",
+      "prior_club": "Deportivo Alavés",
+      "new_spell": "180_3",
+      "prior_spell": "1108_1",
+      "pred_spell": "180_2",
+      "a_minus_p_sq": 2.021896552043396,
+      "numerator": {
+        "1": -1.1164038428222123,
+        "3": -0.7432305633027751,
+        "5": -0.37605154486872105,
+        "10": -0.37879974075759687
+      }
+    },
+    {
+      "coach": "Mark Hughes",
+      "club": "Southampton FC",
+      "predecessor": "Mauricio Pellegrino",
+      "league_season": "GB1_2017",
+      "midseason": true,
+      "first_match": "2018-03-31",
+      "prior_club": "Stoke City",
+      "new_spell": "180_4",
+      "prior_spell": "512_1",
+      "pred_spell": "180_3",
+      "a_minus_p_sq": 0.5143233582940255,
+      "numerator": {
+        "1": 0.1840871897100049,
+        "3": 0.56021442574689,
+        "5": 0.4919136512169061,
+        "10": 0.5256200041105544
+      }
+    },
+    {
+      "coach": "Ralph Hasenhüttl",
+      "club": "Southampton FC",
+      "predecessor": "Mark Hughes",
+      "league_season": "GB1_2018",
+      "midseason": true,
+      "first_match": "2018-12-08",
+      "prior_club": "RB Leipzig",
+      "new_spell": "180_6",
+      "prior_spell": "23826_1",
+      "pred_spell": "180_4",
+      "a_minus_p_sq": 0.996965122463074,
+      "numerator": {
+        "1": 0.005924282638707035,
+        "3": -0.16672053372013296,
+        "5": -0.3661349045753775,
+        "10": -0.2426422465070403
+      }
+    },
+    {
+      "coach": "Dmitriy Alenichev",
+      "club": "FK Spartak Moskva",
+      "predecessor": "Murat Yakin",
+      "league_season": "RU1_2015",
+      "midseason": false,
+      "first_match": "2015-07-17",
+      "prior_club": "Arsenal Tula",
+      "new_spell": "232_2",
+      "prior_spell": "3729_1",
+      "pred_spell": "232_1",
+      "a_minus_p_sq": 1.1687685058698871,
+      "numerator": {
+        "1": -1.6308672519349678,
+        "3": -0.7069941541108411,
+        "5": -0.39757037050176824,
+        "10": -0.1737167797816569
+      }
+    },
+    {
+      "coach": "Oleg Kononov",
+      "club": "FK Spartak Moskva",
+      "predecessor": "Massimo Carrera",
+      "league_season": "RU1_2018",
+      "midseason": true,
+      "first_match": "2018-11-25",
+      "prior_club": "RFK Akhmat Grozny",
+      "new_spell": "232_5",
+      "prior_spell": "3725_2",
+      "pred_spell": "232_3",
+      "a_minus_p_sq": 1.0987306117323166,
+      "numerator": {
+        "1": -0.18258253016951997,
+        "3": 0.25431483263889104,
+        "5": 0.5946550904540602,
+        "10": 0.22392811450132144
+      }
+    },
+    {
+      "coach": "Rudi Garcia",
+      "club": "Olympique Marseille",
+      "predecessor": "Franck Passi",
+      "league_season": "FR1_2016",
+      "midseason": true,
+      "first_match": "2016-10-23",
+      "prior_club": "Associazione Sportiva Roma",
+      "new_spell": "244_5",
+      "prior_spell": "12_1",
+      "pred_spell": "244_4",
+      "a_minus_p_sq": 0.812134848943978,
+      "numerator": {
+        "1": 0.014269904843899006,
+        "3": 0.733552856479445,
+        "5": 0.8053906758058313,
+        "10": 0.5022573697101755
+      }
+    },
+    {
+      "coach": "Rolland Courbis",
+      "club": "Stade Rennais FC",
+      "predecessor": "Philippe Montanier",
+      "league_season": "FR1_2015",
+      "midseason": true,
+      "first_match": "2016-01-22",
+      "prior_club": "Montpellier HSC",
+      "new_spell": "273_2",
+      "prior_spell": "969_1",
+      "pred_spell": "273_1",
+      "a_minus_p_sq": 1.0168346995554178,
+      "numerator": {
+        "1": 0.009222209925877495,
+        "3": 0.1632349401442038,
+        "5": 0.13291136403761214,
+        "10": 0.5817130909776499
+      }
+    },
+    {
+      "coach": "Pep Guardiola",
+      "club": "Manchester City",
+      "predecessor": "Manuel Pellegrini",
+      "league_season": "GB1_2016",
+      "midseason": false,
+      "first_match": "2016-08-13",
+      "prior_club": "Bayern Munich",
+      "new_spell": "281_2",
+      "prior_spell": "27_1",
+      "pred_spell": "281_1",
+      "a_minus_p_sq": 1.4042668524871837,
+      "numerator": {
+        "1": 0.22814731423897547,
+        "3": -0.06852102839471164,
+        "5": 0.030856714000374364,
+        "10": -0.12917298115581682
+      }
+    },
+    {
+      "coach": "Sam Allardyce",
+      "club": "Sunderland AFC",
+      "predecessor": "Dick Advocaat",
+      "league_season": "GB1_2015",
+      "midseason": true,
+      "first_match": "2015-10-17",
+      "prior_club": "West Ham United",
+      "new_spell": "289_3",
+      "prior_spell": "379_1",
+      "pred_spell": "289_2",
+      "a_minus_p_sq": 0.3252293704295989,
+      "numerator": {
+        "1": 0.5983302975302585,
+        "3": 0.5265138294298937,
+        "5": 0.44120082574468317,
+        "10": 0.3036163573242002
+      }
+    },
+    {
+      "coach": "David Moyes",
+      "club": "Sunderland AFC",
+      "predecessor": "Sam Allardyce",
+      "league_season": "GB1_2016",
+      "midseason": false,
+      "first_match": "2016-08-13",
+      "prior_club": "Real Sociedad",
+      "new_spell": "289_4",
+      "prior_spell": "681_3",
+      "pred_spell": "289_3",
+      "a_minus_p_sq": 1.074359041500855,
+      "numerator": {
+        "1": -0.7022155204427959,
+        "3": 0.07241489009413364,
+        "5": -0.05760964041198016,
+        "10": 0.1918615467284577
+      }
+    },
+    {
+      "coach": "Frédéric Hantz",
+      "club": "FC Metz",
+      "predecessor": "Philippe Hinschberger",
+      "league_season": "FR1_2017",
+      "midseason": true,
+      "first_match": "2017-11-05",
+      "prior_club": "Montpellier HSC",
+      "new_spell": "347_4",
+      "prior_spell": "969_3",
+      "pred_spell": "347_2",
+      "a_minus_p_sq": 0.9791595136214781,
+      "numerator": {
+        "1": 0.1344235014095496,
+        "3": 0.6021647282733249,
+        "5": 0.16830742178014407,
+        "10": 0.596903267792851
+      }
+    },
+    {
+      "coach": "Míchel",
+      "club": "Rayo Vallecano",
+      "predecessor": "Paco Jémez",
+      "league_season": "ES1_2018",
+      "midseason": false,
+      "first_match": "2018-08-19",
+      "prior_club": "Málaga CF",
+      "new_spell": "367_2",
+      "prior_spell": "1084_4",
+      "pred_spell": "367_1",
+      "a_minus_p_sq": 0.3600611313992075,
+      "numerator": {
+        "1": 0.2797510547407222,
+        "3": 0.4050518513808777,
+        "5": 0.5068878743483307,
+        "10": 0.44712636864176286
+      }
+    },
+    {
+      "coach": "Paco Jémez",
+      "club": "Rayo Vallecano",
+      "predecessor": "Míchel",
+      "league_season": "ES1_2018",
+      "midseason": true,
+      "first_match": "2019-03-31",
+      "prior_club": "UD Las Palmas",
+      "new_spell": "367_3",
+      "prior_spell": "472_6",
+      "pred_spell": "367_2",
+      "a_minus_p_sq": 0.7623129816182976,
+      "numerator": {
+        "1": 0.9313287611820319,
+        "3": 0.6062864060659224,
+        "5": 0.5532571736047165,
+        "10": 0.7176454548728719
+      }
+    },
+    {
+      "coach": "Eduardo Berizzo",
+      "club": "Sevilla FC",
+      "predecessor": "Jorge Sampaoli",
+      "league_season": "ES1_2017",
+      "midseason": false,
+      "first_match": "2017-08-19",
+      "prior_club": "Celta de Vigo",
+      "new_spell": "368_3",
+      "prior_spell": "940_1",
+      "pred_spell": "368_2",
+      "a_minus_p_sq": 0.17981548570714845,
+      "numerator": {
+        "1": -0.23007300821808102,
+        "3": 0.18913466697071227,
+        "5": 0.11818650458345963,
+        "10": 0.030232056350577595
+      }
+    },
+    {
+      "coach": "Vincenzo Montella",
+      "club": "Sevilla FC",
+      "predecessor": "Eduardo Berizzo",
+      "league_season": "ES1_2017",
+      "midseason": true,
+      "first_match": "2018-01-06",
+      "prior_club": "AC Milan",
+      "new_spell": "368_4",
+      "prior_spell": "5_4",
+      "pred_spell": "368_3",
+      "a_minus_p_sq": 0.4369420814572698,
+      "numerator": {
+        "1": 0.41138650580012737,
+        "3": 0.3591391259292346,
+        "5": 0.2850812188356584,
+        "10": 0.3901647946966021
+      }
+    },
+    {
+      "coach": "Joaquín Caparrós",
+      "club": "Sevilla FC",
+      "predecessor": "Pablo Machín",
+      "league_season": "ES1_2018",
+      "midseason": true,
+      "first_match": "2019-03-17",
+      "prior_club": "Granada CF",
+      "new_spell": "368_7",
+      "prior_spell": "16795_1",
+      "pred_spell": "368_6",
+      "a_minus_p_sq": 2.334143332667015,
+      "numerator": {
+        "1": 2.2041774297774412,
+        "3": 0.24225107603246765,
+        "5": 0.5932945696407782,
+        "10": 1.1980567863652067
+      }
+    },
+    {
+      "coach": "David Moyes",
+      "club": "West Ham United",
+      "predecessor": "Slaven Bilic",
+      "league_season": "GB1_2017",
+      "midseason": true,
+      "first_match": "2017-11-19",
+      "prior_club": "Sunderland AFC",
+      "new_spell": "379_3",
+      "prior_spell": "289_4",
+      "pred_spell": "379_2",
+      "a_minus_p_sq": 0.35282032476729086,
+      "numerator": {
+        "1": 0.4642334761690128,
+        "3": 0.0827330775304997,
+        "5": 0.5267654159468748,
+        "10": 0.2875380075421802
+      }
+    },
+    {
+      "coach": "Manuel Pellegrini",
+      "club": "West Ham United",
+      "predecessor": "David Moyes",
+      "league_season": "GB1_2018",
+      "midseason": false,
+      "first_match": "2018-08-12",
+      "prior_club": "Manchester City",
+      "new_spell": "379_4",
+      "prior_spell": "281_1",
+      "pred_spell": "379_3",
+      "a_minus_p_sq": 5.887914805204224,
+      "numerator": {
+        "1": -3.3038686118103864,
+        "3": 0.11423176035820737,
+        "5": 0.7130272099926378,
+        "10": 1.2411422317344498
+      }
+    },
+    {
+      "coach": "Stefano Colantuono",
+      "club": "Udinese Calcio",
+      "predecessor": "Andrea Stramaccioni",
+      "league_season": "IT1_2015",
+      "midseason": false,
+      "first_match": "2015-08-23",
+      "prior_club": "Atalanta BC",
+      "new_spell": "410_2",
+      "prior_spell": "800_1",
+      "pred_spell": "410_1",
+      "a_minus_p_sq": 0.19739996013538216,
+      "numerator": {
+        "1": 0.24541831865323588,
+        "3": 0.36330417626905864,
+        "5": 0.4158864796516817,
+        "10": 0.28929351815870313
+      }
+    },
+    {
+      "coach": "Massimo Oddo",
+      "club": "Udinese Calcio",
+      "predecessor": "Luigi Delneri",
+      "league_season": "IT1_2017",
+      "midseason": true,
+      "first_match": "2017-11-26",
+      "prior_club": "Delfino Pescara 1936",
+      "new_spell": "410_6",
+      "prior_spell": "2921_1",
+      "pred_spell": "410_5",
+      "a_minus_p_sq": 0.17943469021540118,
+      "numerator": {
+        "1": 0.045167593832221756,
+        "3": 0.3199465288789026,
+        "5": 0.454590563336558,
+        "10": 0.4297260015399385
+      }
+    },
+    {
+      "coach": "Davide Nicola",
+      "club": "Udinese Calcio",
+      "predecessor": "Julio Velázquez",
+      "league_season": "IT1_2018",
+      "midseason": true,
+      "first_match": "2018-11-24",
+      "prior_club": "FC Crotone",
+      "new_spell": "410_9",
+      "prior_spell": "4083_1",
+      "pred_spell": "410_8",
+      "a_minus_p_sq": 0.14146722256353345,
+      "numerator": {
+        "1": 0.5035201985002867,
+        "3": 0.2001345678963429,
+        "5": 0.13174627653995308,
+        "10": 0.11355552564487736
+      }
+    },
+    {
+      "coach": "Pascal Dupraz",
+      "club": "FC Toulouse",
+      "predecessor": "Dominique Arribagé",
+      "league_season": "FR1_2015",
+      "midseason": true,
+      "first_match": "2016-03-06",
+      "prior_club": "Thonon Évian Grand Genève FC",
+      "new_spell": "415_3",
+      "prior_spell": "14171_1",
+      "pred_spell": "415_2",
+      "a_minus_p_sq": 0.542087456025008,
+      "numerator": {
+        "1": 0.526379584562984,
+        "3": -0.1243267212570189,
+        "5": -0.016600746326842254,
+        "10": -0.1158708777427851
+      }
+    },
+    {
+      "coach": "Siniša Mihajlović",
+      "club": "Torino FC",
+      "predecessor": "Gian Piero Ventura",
+      "league_season": "IT1_2016",
+      "midseason": false,
+      "first_match": "2016-08-21",
+      "prior_club": "AC Milan",
+      "new_spell": "416_2",
+      "prior_spell": "5_2",
+      "pred_spell": "416_1",
+      "a_minus_p_sq": 0.9005422464184202,
+      "numerator": {
+        "1": 1.5944474616061972,
+        "3": 1.360213081535598,
+        "5": 1.125597657957926,
+        "10": 0.8681325985914439
+      }
+    },
+    {
+      "coach": "Walter Mazzarri",
+      "club": "Torino FC",
+      "predecessor": "Siniša Mihajlović",
+      "league_season": "IT1_2017",
+      "midseason": true,
+      "first_match": "2018-01-06",
+      "prior_club": "Watford FC",
+      "new_spell": "416_3",
+      "prior_spell": "1010_2",
+      "pred_spell": "416_2",
+      "a_minus_p_sq": 0.4431890370561107,
+      "numerator": {
+        "1": -0.4492487846773521,
+        "3": 0.35145051387239645,
+        "5": 0.5403780002172001,
+        "10": 0.34499957229412925
+      }
+    },
+    {
+      "coach": "Lucien Favre",
+      "club": "OGC Nice",
+      "predecessor": "Claude Puel",
+      "league_season": "FR1_2016",
+      "midseason": false,
+      "first_match": "2016-08-14",
+      "prior_club": "Borussia Mönchengladbach",
+      "new_spell": "417_2",
+      "prior_spell": "18_1",
+      "pred_spell": "417_1",
+      "a_minus_p_sq": 0.5974149419546669,
+      "numerator": {
+        "1": -0.12622115475677892,
+        "3": 0.3253760986636189,
+        "5": 0.17004748967539385,
+        "10": 0.28039818628544444
+      }
+    },
+    {
+      "coach": "Rafael Benítez",
+      "club": "Real Madrid",
+      "predecessor": "Carlo Ancelotti",
+      "league_season": "ES1_2015",
+      "midseason": false,
+      "first_match": "2015-08-23",
+      "prior_club": "SSC Napoli",
+      "new_spell": "418_2",
+      "prior_spell": "6195_1",
+      "pred_spell": "418_1",
+      "a_minus_p_sq": 0.8965044892774232,
+      "numerator": {
+        "1": 0.7967355426844098,
+        "3": 0.17860441549054124,
+        "5": 0.11474942826185376,
+        "10": -0.12413810352740262
+      }
+    },
+    {
+      "coach": "Stefano Pioli",
+      "club": "ACF Fiorentina",
+      "predecessor": "Paulo Sousa",
+      "league_season": "IT1_2017",
+      "midseason": false,
+      "first_match": "2017-08-20",
+      "prior_club": "Inter Milan",
+      "new_spell": "430_3",
+      "prior_spell": "46_5",
+      "pred_spell": "430_2",
+      "a_minus_p_sq": 0.49496328162224823,
+      "numerator": {
+        "1": -0.5723051862036972,
+        "3": -0.06366994965586434,
+        "5": -0.16642406410129595,
+        "10": 0.13064619996011714
+      }
+    },
+    {
+      "coach": "Paul Lambert",
+      "club": "Stoke City",
+      "predecessor": "Mark Hughes",
+      "league_season": "GB1_2017",
+      "midseason": true,
+      "first_match": "2018-01-20",
+      "prior_club": "Aston Villa",
+      "new_spell": "512_3",
+      "prior_spell": "405_1",
+      "pred_spell": "512_1",
+      "a_minus_p_sq": 1.376848527191998,
+      "numerator": {
+        "1": -1.397339575207091,
+        "3": -1.2101554196305178,
+        "5": -1.0494576688460389,
+        "10": -0.27937492187513946
+      }
+    },
+    {
+      "coach": "Huub Stevens",
+      "club": "TSG 1899 Hoffenheim",
+      "predecessor": "Markus Gisdol",
+      "league_season": "L1_2015",
+      "midseason": true,
+      "first_match": "2015-10-31",
+      "prior_club": "VfB Stuttgart",
+      "new_spell": "533_2",
+      "prior_spell": "79_2",
+      "pred_spell": "533_1",
+      "a_minus_p_sq": 0.5544582612740434,
+      "numerator": {
+        "1": 0.012115133501771956,
+        "3": -0.06168184059863656,
+        "5": 0.07617631185165771,
+        "10": -0.14249994072813849
+      }
+    },
+    {
+      "coach": "Unai Emery",
+      "club": "Paris Saint-Germain",
+      "predecessor": "Laurent Blanc",
+      "league_season": "FR1_2016",
+      "midseason": false,
+      "first_match": "2016-08-12",
+      "prior_club": "Sevilla FC",
+      "new_spell": "583_2",
+      "prior_spell": "368_1",
+      "pred_spell": "583_1",
+      "a_minus_p_sq": 3.261510032662431,
+      "numerator": {
+        "1": 2.729703371733328,
+        "3": -0.8156972451838113,
+        "5": -0.05278171340481938,
+        "10": -0.29164033669756595
+      }
+    },
+    {
+      "coach": "Thomas Tuchel",
+      "club": "Paris Saint-Germain",
+      "predecessor": "Unai Emery",
+      "league_season": "FR1_2018",
+      "midseason": false,
+      "first_match": "2018-08-12",
+      "prior_club": "Borussia Dortmund",
+      "new_spell": "583_3",
+      "prior_spell": "16_2",
+      "pred_spell": "583_2",
+      "a_minus_p_sq": 0.7477014826749173,
+      "numerator": {
+        "1": -2.052664161512421,
+        "3": -0.7479473178013402,
+        "5": -0.3025515066149573,
+        "10": 0.11876690751824709
+      }
+    },
+    {
+      "coach": "Eduardo Berizzo",
+      "club": "Athletic Bilbao",
+      "predecessor": "Cuco Ziganda",
+      "league_season": "ES1_2018",
+      "midseason": false,
+      "first_match": "2018-08-20",
+      "prior_club": "Sevilla FC",
+      "new_spell": "621_3",
+      "prior_spell": "368_3",
+      "pred_spell": "621_2",
+      "a_minus_p_sq": 1.0241298410734805,
+      "numerator": {
+        "1": 0.9442150024100517,
+        "3": 0.8666921606945956,
+        "5": 0.7721426208483144,
+        "10": 0.060639504980738994
+      }
+    },
+    {
+      "coach": "Gaizka Garitano",
+      "club": "Athletic Bilbao",
+      "predecessor": "Eduardo Berizzo",
+      "league_season": "ES1_2018",
+      "midseason": true,
+      "first_match": "2018-12-10",
+      "prior_club": "Deportivo de La Coruña",
+      "new_spell": "621_4",
+      "prior_spell": "897_3",
+      "pred_spell": "621_3",
+      "a_minus_p_sq": 0.8558960712892922,
+      "numerator": {
+        "1": -0.8707987213257298,
+        "3": -0.14436531731314856,
+        "5": 0.18815698889417548,
+        "10": 0.07079703541324173
+      }
+    },
+    {
+      "coach": "Maurizio Sarri",
+      "club": "Chelsea FC",
+      "predecessor": "Antonio Conte",
+      "league_season": "GB1_2018",
+      "midseason": false,
+      "first_match": "2018-08-11",
+      "prior_club": "SSC Napoli",
+      "new_spell": "631_5",
+      "prior_spell": "6195_2",
+      "pred_spell": "631_4",
+      "a_minus_p_sq": 2.901350399321797,
+      "numerator": {
+        "1": -0.1767069407889658,
+        "3": 1.0575030115000366,
+        "5": 1.2715999859402267,
+        "10": 0.8734111302709967
+      }
+    },
+    {
+      "coach": "Quique Sánchez Flores",
+      "club": "RCD Espanyol Barcelona",
+      "predecessor": "Constantin Gâlcă",
+      "league_season": "ES1_2016",
+      "midseason": false,
+      "first_match": "2016-08-21",
+      "prior_club": "Watford FC",
+      "new_spell": "714_3",
+      "prior_spell": "1010_1",
+      "pred_spell": "714_2",
+      "a_minus_p_sq": 0.05088010348821074,
+      "numerator": {
+        "1": -0.16610392755360848,
+        "3": 0.08376792351937795,
+        "5": 0.07836051375774476,
+        "10": 0.05235137721184294
+      }
+    },
+    {
+      "coach": "Giuseppe Iachini",
+      "club": "FC Empoli",
+      "predecessor": "Aurelio Andreazzoli",
+      "league_season": "IT1_2018",
+      "midseason": true,
+      "first_match": "2018-11-11",
+      "prior_club": "US Sassuolo",
+      "new_spell": "749_5",
+      "prior_spell": "6574_3",
+      "pred_spell": "749_4",
+      "a_minus_p_sq": 1.853092153575722,
+      "numerator": {
+        "1": 1.0184755010865962,
+        "3": 1.022557493387438,
+        "5": 0.9856907078235624,
+        "10": 1.1517710428906551
+      }
+    },
+    {
+      "coach": "Rafael Benítez",
+      "club": "Newcastle United",
+      "predecessor": "Steve McClaren",
+      "league_season": "GB1_2015",
+      "midseason": true,
+      "first_match": "2016-03-14",
+      "prior_club": "Real Madrid",
+      "new_spell": "762_4",
+      "prior_spell": "418_2",
+      "pred_spell": "762_3",
+      "a_minus_p_sq": 6.579026332510765,
+      "numerator": {
+        "1": 2.3435158764087722,
+        "3": 3.324142689970172,
+        "5": 1.3945189081946743,
+        "10": 1.045120378805777
+      }
+    },
+    {
+      "coach": "Gian Piero Gasperini",
+      "club": "Atalanta BC",
+      "predecessor": "Edoardo Reja",
+      "league_season": "IT1_2016",
+      "midseason": false,
+      "first_match": "2016-08-21",
+      "prior_club": "Genoa CFC",
+      "new_spell": "800_3",
+      "prior_spell": "252_1",
+      "pred_spell": "800_2",
+      "a_minus_p_sq": 0.12059040275538,
+      "numerator": {
+        "1": 0.22201329208958986,
+        "3": 0.043064124265426294,
+        "5": 0.045420118720061894,
+        "10": -0.015367890399444764
+      }
+    },
+    {
+      "coach": "Antoine Kombouaré",
+      "club": "EA Guingamp",
+      "predecessor": "Jocelyn Gourvennec",
+      "league_season": "FR1_2016",
+      "midseason": false,
+      "first_match": "2016-08-12",
+      "prior_club": "RC Lens",
+      "new_spell": "855_2",
+      "prior_spell": "826_1",
+      "pred_spell": "855_1",
+      "a_minus_p_sq": 0.12031521177100833,
+      "numerator": {
+        "1": -0.16218681795358414,
+        "3": -0.20905614711204668,
+        "5": -0.11263512128956106,
+        "10": -0.10717789555959199
+      }
+    },
+    {
+      "coach": "Jocelyn Gourvennec",
+      "club": "EA Guingamp",
+      "predecessor": "Antoine Kombouaré",
+      "league_season": "FR1_2018",
+      "midseason": true,
+      "first_match": "2018-11-24",
+      "prior_club": "FC Girondins Bordeaux",
+      "new_spell": "855_4",
+      "prior_spell": "40_3",
+      "pred_spell": "855_2",
+      "a_minus_p_sq": 0.09428980541983616,
+      "numerator": {
+        "1": 0.18094290237893548,
+        "3": 0.1997349788637683,
+        "5": 0.21154195462745898,
+        "10": -0.04795566172241693
+      }
+    },
+    {
+      "coach": "Alan Pardew",
+      "club": "Crystal Palace",
+      "predecessor": "Neil Warnock",
+      "league_season": "GB1_2014",
+      "midseason": true,
+      "first_match": "2015-01-10",
+      "prior_club": "Newcastle United",
+      "new_spell": "873_4",
+      "prior_spell": "762_1",
+      "pred_spell": "873_2",
+      "a_minus_p_sq": 1.2542646728996427,
+      "numerator": {
+        "1": 1.220889716341405,
+        "3": 1.2424906948898933,
+        "5": 1.2233898410532342,
+        "10": 1.1039243332757414
+      }
+    },
+    {
+      "coach": "Sam Allardyce",
+      "club": "Crystal Palace",
+      "predecessor": "Alan Pardew",
+      "league_season": "GB1_2016",
+      "midseason": true,
+      "first_match": "2016-12-26",
+      "prior_club": "Sunderland AFC",
+      "new_spell": "873_5",
+      "prior_spell": "289_3",
+      "pred_spell": "873_4",
+      "a_minus_p_sq": 0.7393596377315792,
+      "numerator": {
+        "1": -0.7086848029465205,
+        "3": 0.3891970762751081,
+        "5": 0.21745863569231408,
+        "10": -0.23800314921639243
+      }
+    },
+    {
+      "coach": "Gaizka Garitano",
+      "club": "Deportivo de La Coruña",
+      "predecessor": "Víctor Sánchez",
+      "league_season": "ES1_2016",
+      "midseason": false,
+      "first_match": "2016-08-20",
+      "prior_club": "SD Eibar",
+      "new_spell": "897_3",
+      "prior_spell": "1533_1",
+      "pred_spell": "897_2",
+      "a_minus_p_sq": 0.2088989382092291,
+      "numerator": {
+        "1": -0.16950419899188174,
+        "3": 0.07091195170097755,
+        "5": 0.1025079590454866,
+        "10": 0.38371691748668035
+      }
+    },
+    {
+      "coach": "Pepe Mel",
+      "club": "Deportivo de La Coruña",
+      "predecessor": "Gaizka Garitano",
+      "league_season": "ES1_2016",
+      "midseason": true,
+      "first_match": "2017-03-02",
+      "prior_club": "Real Betis Balompié",
+      "new_spell": "897_4",
+      "prior_spell": "150_1",
+      "pred_spell": "897_3",
+      "a_minus_p_sq": 0.5222891592825173,
+      "numerator": {
+        "1": 0.5954282941401379,
+        "3": 0.1370218723573825,
+        "5": 0.3298502120995338,
+        "10": 0.3018273281878667
+      }
+    },
+    {
+      "coach": "Claudio Ranieri",
+      "club": "Fulham FC",
+      "predecessor": "Slavisa Jokanovic",
+      "league_season": "GB1_2018",
+      "midseason": true,
+      "first_match": "2018-11-24",
+      "prior_club": "FC Nantes",
+      "new_spell": "931_2",
+      "prior_spell": "995_5",
+      "pred_spell": "931_1",
+      "a_minus_p_sq": 0.8954207031162731,
+      "numerator": {
+        "1": 0.8694136060357727,
+        "3": 1.1611598515840762,
+        "5": 1.0786404148742952,
+        "10": 0.832619979345974
+      }
+    },
+    {
+      "coach": "Yuriy Semin",
+      "club": "Футбольный клуб \"Локомотив\" Москва",
+      "predecessor": "Igor Cherevchenko",
+      "league_season": "RU1_2016",
+      "midseason": true,
+      "first_match": "2016-08-28",
+      "prior_club": "Mordovia Saransk (-2020)",
+      "new_spell": "932_6",
+      "prior_spell": "11126_1",
+      "pred_spell": "932_4",
+      "a_minus_p_sq": 1.4776874098219408,
+      "numerator": {
+        "1": -0.1740006908626277,
+        "3": -0.5530207310793924,
+        "5": -1.087849529362239,
+        "10": -0.27133900828047186
+      }
+    },
+    {
+      "coach": "Fran Escribá",
+      "club": "Celta de Vigo",
+      "predecessor": "Miguel Cardoso",
+      "league_season": "ES1_2018",
+      "midseason": true,
+      "first_match": "2019-03-10",
+      "prior_club": "Villarreal CF",
+      "new_spell": "940_5",
+      "prior_spell": "1050_2",
+      "pred_spell": "940_4",
+      "a_minus_p_sq": 0.7626504561635918,
+      "numerator": {
+        "1": 0.9066093152261416,
+        "3": 0.6310097568083801,
+        "5": 0.24869805215334473,
+        "10": 0.5787299349991832
+      }
+    },
+    {
+      "coach": "Roberto Mancini",
+      "club": "AO FK Zenit Sankt-Peterburg",
+      "predecessor": "Mircea Lucescu",
+      "league_season": "RU1_2017",
+      "midseason": false,
+      "first_match": "2017-07-16",
+      "prior_club": "Inter Milan",
+      "new_spell": "964_3",
+      "prior_spell": "46_2",
+      "pred_spell": "964_2",
+      "a_minus_p_sq": 0.17440762246958727,
+      "numerator": {
+        "1": 0.2432493329649263,
+        "3": 0.36470836187956074,
+        "5": 0.34070342423381794,
+        "10": 0.09424760913901965
+      }
+    },
+    {
+      "coach": "Sergey Semak",
+      "club": "AO FK Zenit Sankt-Peterburg",
+      "predecessor": "Roberto Mancini",
+      "league_season": "RU1_2018",
+      "midseason": false,
+      "first_match": "2018-07-29",
+      "prior_club": "FK Ufa",
+      "new_spell": "964_4",
+      "prior_spell": "28095_5",
+      "pred_spell": "964_3",
+      "a_minus_p_sq": 1.4659698139790094,
+      "numerator": {
+        "1": -1.3692727613464895,
+        "3": -0.0006283880716168311,
+        "5": 0.32917563508117054,
+        "10": 0.1988446309858294
+      }
+    },
+    {
+      "coach": "Michel Der Zakarian",
+      "club": "Montpellier HSC",
+      "predecessor": "Jean-Louis Gasset",
+      "league_season": "FR1_2017",
+      "midseason": false,
+      "first_match": "2017-08-05",
+      "prior_club": "FC Nantes",
+      "new_spell": "969_5",
+      "prior_spell": "995_1",
+      "pred_spell": "969_4",
+      "a_minus_p_sq": 0.4259142040380434,
+      "numerator": {
+        "1": 0.6135057848899464,
+        "3": 0.6120966104576742,
+        "5": 0.6514174190913857,
+        "10": 0.5474574853938856
+      }
+    },
+    {
+      "coach": "Alan Pardew",
+      "club": "West Bromwich Albion",
+      "predecessor": "Tony Pulis",
+      "league_season": "GB1_2017",
+      "midseason": true,
+      "first_match": "2017-12-02",
+      "prior_club": "Crystal Palace",
+      "new_spell": "984_5",
+      "prior_spell": "873_4",
+      "pred_spell": "984_3",
+      "a_minus_p_sq": 0.9450085705380868,
+      "numerator": {
+        "1": 1.757800586679598,
+        "3": 0.45122750553812196,
+        "5": 0.6452348788304515,
+        "10": 0.6632698903706273
+      }
+    },
+    {
+      "coach": "José Mourinho",
+      "club": "Manchester United",
+      "predecessor": "Louis van Gaal",
+      "league_season": "GB1_2016",
+      "midseason": false,
+      "first_match": "2016-08-14",
+      "prior_club": "Chelsea FC",
+      "new_spell": "985_2",
+      "prior_spell": "631_1",
+      "pred_spell": "985_1",
+      "a_minus_p_sq": 0.6402938071682058,
+      "numerator": {
+        "1": -0.2808247277784127,
+        "3": 0.6451920008231714,
+        "5": 0.47582632499439553,
+        "10": 0.36875685980310047
+      }
+    },
+    {
+      "coach": "René Girard",
+      "club": "FC Nantes",
+      "predecessor": "Michel Der Zakarian",
+      "league_season": "FR1_2016",
+      "midseason": false,
+      "first_match": "2016-08-13",
+      "prior_club": "LOSC Lille",
+      "new_spell": "995_2",
+      "prior_spell": "1082_1",
+      "pred_spell": "995_1",
+      "a_minus_p_sq": 0.0592429795202352,
+      "numerator": {
+        "1": -0.14537541445120447,
+        "3": -0.08000144098700263,
+        "5": -0.03684118144090822,
+        "10": -0.03676706988579275
+      }
+    },
+    {
+      "coach": "Claudio Ranieri",
+      "club": "FC Nantes",
+      "predecessor": "Sérgio Conceição",
+      "league_season": "FR1_2017",
+      "midseason": false,
+      "first_match": "2017-08-06",
+      "prior_club": "Leicester City",
+      "new_spell": "995_5",
+      "prior_spell": "1003_2",
+      "pred_spell": "995_4",
+      "a_minus_p_sq": 0.46430117640043794,
+      "numerator": {
+        "1": 0.7244626686026521,
+        "3": 0.9484844150136176,
+        "5": 0.9884491547430128,
+        "10": 0.8662777076725462
+      }
+    },
+    {
+      "coach": "Claude Puel",
+      "club": "Leicester City",
+      "predecessor": "Craig Shakespeare",
+      "league_season": "GB1_2017",
+      "midseason": true,
+      "first_match": "2017-10-29",
+      "prior_club": "Southampton FC",
+      "new_spell": "1003_5",
+      "prior_spell": "180_2",
+      "pred_spell": "1003_3",
+      "a_minus_p_sq": 1.5828080477341382,
+      "numerator": {
+        "1": -0.42004442511636,
+        "3": -0.6056653335570852,
+        "5": -0.34621695180380574,
+        "10": 0.19923816703730585
+      }
+    },
+    {
+      "coach": "Brendan Rodgers",
+      "club": "Leicester City",
+      "predecessor": "Claude Puel",
+      "league_season": "GB1_2018",
+      "midseason": true,
+      "first_match": "2019-03-03",
+      "prior_club": "Liverpool FC",
+      "new_spell": "1003_7",
+      "prior_spell": "31_1",
+      "pred_spell": "1003_5",
+      "a_minus_p_sq": 1.0133900282815307,
+      "numerator": {
+        "1": -0.2501784772420539,
+        "3": -0.05029093954789486,
+        "5": 0.029128704812389314,
+        "10": 0.14053830240474255
+      }
+    },
+    {
+      "coach": "Marco Silva",
+      "club": "Watford FC",
+      "predecessor": "Walter Mazzarri",
+      "league_season": "GB1_2017",
+      "midseason": false,
+      "first_match": "2017-08-12",
+      "prior_club": "Hull City",
+      "new_spell": "1010_3",
+      "prior_spell": "3008_3",
+      "pred_spell": "1010_2",
+      "a_minus_p_sq": 0.49225879031945696,
+      "numerator": {
+        "1": 0.3019921869548538,
+        "3": 0.47887013340311485,
+        "5": 0.6094252255897394,
+        "10": 0.2206635137570518
+      }
+    },
+    {
+      "coach": "Javi Gracia",
+      "club": "Watford FC",
+      "predecessor": "Marco Silva",
+      "league_season": "GB1_2017",
+      "midseason": true,
+      "first_match": "2018-01-31",
+      "prior_club": "FC Rubin Kazan",
+      "new_spell": "1010_4",
+      "prior_spell": "2698_3",
+      "pred_spell": "1010_3",
+      "a_minus_p_sq": 0.11930090128050677,
+      "numerator": {
+        "1": 0.028602462895096426,
+        "3": -0.18706602658168747,
+        "5": -0.09704934183003777,
+        "10": -0.05850929332680326
+      }
+    },
+    {
+      "coach": "Roberto Donadoni",
+      "club": "Bologna Football Club 1909",
+      "predecessor": "Delio Rossi",
+      "league_season": "IT1_2015",
+      "midseason": true,
+      "first_match": "2015-11-01",
+      "prior_club": "Parma Calcio 1913",
+      "new_spell": "1025_2",
+      "prior_spell": "130_1",
+      "pred_spell": "1025_1",
+      "a_minus_p_sq": 0.4017558567162829,
+      "numerator": {
+        "1": -0.008172576642375577,
+        "3": 0.1529215865331037,
+        "5": 0.14858202942107626,
+        "10": 0.18015796011640556
+      }
+    },
+    {
+      "coach": "Filippo Inzaghi",
+      "club": "Bologna Football Club 1909",
+      "predecessor": "Roberto Donadoni",
+      "league_season": "IT1_2018",
+      "midseason": false,
+      "first_match": "2018-08-19",
+      "prior_club": "AC Milan",
+      "new_spell": "1025_3",
+      "prior_spell": "5_1",
+      "pred_spell": "1025_2",
+      "a_minus_p_sq": 0.09355852590250018,
+      "numerator": {
+        "1": 0.06291297172437785,
+        "3": -0.17100189256925302,
+        "5": -0.2131287547368439,
+        "10": -0.1623758018685199
+      }
+    },
+    {
+      "coach": "Siniša Mihajlović",
+      "club": "Bologna Football Club 1909",
+      "predecessor": "Filippo Inzaghi",
+      "league_season": "IT1_2018",
+      "midseason": true,
+      "first_match": "2019-02-03",
+      "prior_club": "Torino FC",
+      "new_spell": "1025_4",
+      "prior_spell": "416_2",
+      "pred_spell": "1025_3",
+      "a_minus_p_sq": 1.4152908796867822,
+      "numerator": {
+        "1": -0.8602871035175541,
+        "3": 1.0485105781028552,
+        "5": 1.467908689251993,
+        "10": 1.3909188582359875
+      }
+    },
+    {
+      "coach": "Vincenzo Montella",
+      "club": "UC Sampdoria",
+      "predecessor": "Walter Zenga",
+      "league_season": "IT1_2015",
+      "midseason": true,
+      "first_match": "2015-11-22",
+      "prior_club": "ACF Fiorentina",
+      "new_spell": "1038_3",
+      "prior_spell": "430_1",
+      "pred_spell": "1038_2",
+      "a_minus_p_sq": 3.040921321902222,
+      "numerator": {
+        "1": 0.8488645871130819,
+        "3": 1.1633866969349103,
+        "5": 1.4963956202927569,
+        "10": 1.4408641989476285
+      }
+    },
+    {
+      "coach": "Marco Giampaolo",
+      "club": "UC Sampdoria",
+      "predecessor": "Vincenzo Montella",
+      "league_season": "IT1_2016",
+      "midseason": false,
+      "first_match": "2016-08-21",
+      "prior_club": "FC Empoli",
+      "new_spell": "1038_4",
+      "prior_spell": "749_2",
+      "pred_spell": "1038_3",
+      "a_minus_p_sq": 0.2851111494163347,
+      "numerator": {
+        "1": 0.7538069420181491,
+        "3": 0.4340203395287765,
+        "5": 0.4356067860292042,
+        "10": 0.3573452271339891
+      }
+    },
+    {
+      "coach": "Marcelino",
+      "club": "Valencia CF",
+      "predecessor": "Voro",
+      "league_season": "ES1_2017",
+      "midseason": false,
+      "first_match": "2017-08-18",
+      "prior_club": "Villarreal CF",
+      "new_spell": "1049_8",
+      "prior_spell": "1050_1",
+      "pred_spell": "1049_7",
+      "a_minus_p_sq": 0.20737758146141816,
+      "numerator": {
+        "1": 0.5769964067744713,
+        "3": -0.06905727648679628,
+        "5": 0.15324793647095514,
+        "10": 0.14977189978802272
+      }
+    },
+    {
+      "coach": "Fran Escribá",
+      "club": "Villarreal CF",
+      "predecessor": "Marcelino",
+      "league_season": "ES1_2016",
+      "midseason": false,
+      "first_match": "2016-08-20",
+      "prior_club": "Getafe CF",
+      "new_spell": "1050_2",
+      "prior_spell": "3709_6",
+      "pred_spell": "1050_1",
+      "a_minus_p_sq": 0.502589523422239,
+      "numerator": {
+        "1": 0.633748207953323,
+        "3": 0.23520541575476675,
+        "5": 0.3281832332965246,
+        "10": -0.0805741414361222
+      }
+    },
+    {
+      "coach": "Marcelo Bielsa",
+      "club": "LOSC Lille",
+      "predecessor": "Franck Passi",
+      "league_season": "FR1_2017",
+      "midseason": false,
+      "first_match": "2017-08-06",
+      "prior_club": "Olympique Marseille",
+      "new_spell": "1082_7",
+      "prior_spell": "244_1",
+      "pred_spell": "1082_6",
+      "a_minus_p_sq": 0.5652927939636638,
+      "numerator": {
+        "1": 1.1084845211426733,
+        "3": 0.6227121541592984,
+        "5": 0.2033478412011419,
+        "10": 0.3492487000658975
+      }
+    },
+    {
+      "coach": "Leonid Kuchuk",
+      "club": "FK Rostov",
+      "predecessor": "Ivan Daniliant",
+      "league_season": "RU1_2017",
+      "midseason": false,
+      "first_match": "2017-07-15",
+      "prior_club": "Kuban Krasnodar (-2018)",
+      "new_spell": "1083_6",
+      "prior_spell": "2439_2",
+      "pred_spell": "1083_5",
+      "a_minus_p_sq": 0.08745168649777824,
+      "numerator": {
+        "1": -0.3457700622199698,
+        "3": -0.269676540640314,
+        "5": -0.16386102096834465,
+        "10": -0.008065394807842078
+      }
+    },
+    {
+      "coach": "Míchel",
+      "club": "Málaga CF",
+      "predecessor": "Marcelo Romero",
+      "league_season": "ES1_2016",
+      "midseason": true,
+      "first_match": "2017-03-11",
+      "prior_club": "Olympique Marseille",
+      "new_spell": "1084_4",
+      "prior_spell": "244_3",
+      "pred_spell": "1084_3",
+      "a_minus_p_sq": 0.26441154803300626,
+      "numerator": {
+        "1": 0.7491393786359497,
+        "3": 0.4284767351385517,
+        "5": 0.25633505112406463,
+        "10": 0.12025817144516773
+      }
+    },
+    {
+      "coach": "Mauricio Pellegrino",
+      "club": "CD Leganés",
+      "predecessor": "Asier Garitano",
+      "league_season": "ES1_2018",
+      "midseason": false,
+      "first_match": "2018-08-20",
+      "prior_club": "Southampton FC",
+      "new_spell": "1244_2",
+      "prior_spell": "180_3",
+      "pred_spell": "1244_1",
+      "a_minus_p_sq": 0.8615731080274234,
+      "numerator": {
+        "1": -1.2042652697910987,
+        "3": 0.09408077763064487,
+        "5": 0.32061202893187524,
+        "10": 0.07376230961840477
+      }
+    },
+    {
+      "coach": "Rolando Maran",
+      "club": "Cagliari Calcio",
+      "predecessor": "Diego López",
+      "league_season": "IT1_2018",
+      "midseason": false,
+      "first_match": "2018-08-19",
+      "prior_club": "Chievo Verona",
+      "new_spell": "1390_7",
+      "prior_spell": "862_2",
+      "pred_spell": "1390_6",
+      "a_minus_p_sq": 0.05894407362614222,
+      "numerator": {
+        "1": -0.14124963428613793,
+        "3": -0.04322663761038727,
+        "5": -0.03438812908674027,
+        "10": 0.04846785795708394
+      }
+    },
+    {
+      "coach": "Viktor Goncharenko",
+      "club": "PFK CSKA Moskva",
+      "predecessor": "Leonid Slutskiy",
+      "league_season": "RU1_2016",
+      "midseason": true,
+      "first_match": "2017-03-04",
+      "prior_club": "FK Ufa",
+      "new_spell": "2410_2",
+      "prior_spell": "28095_4",
+      "pred_spell": "2410_1",
+      "a_minus_p_sq": 4.825982896194085,
+      "numerator": {
+        "1": 4.231425834089008,
+        "3": 0.7943704812674466,
+        "5": 1.2720140558579893,
+        "10": -0.07248400174847403
+      }
+    },
+    {
+      "coach": "Rubi",
+      "club": "Sporting Gijón",
+      "predecessor": "Abelardo",
+      "league_season": "ES1_2016",
+      "midseason": true,
+      "first_match": "2017-01-22",
+      "prior_club": "Levante UD",
+      "new_spell": "2448_2",
+      "prior_spell": "3368_3",
+      "pred_spell": "2448_1",
+      "a_minus_p_sq": 0.1695137639412017,
+      "numerator": {
+        "1": 0.011915036927454742,
+        "3": 0.20847064266086282,
+        "5": 0.14474050397875668,
+        "10": 0.16577527032640882
+      }
+    },
+    {
+      "coach": "Vadim Skripchenko",
+      "club": "PFK Krylya Sovetov Samara",
+      "predecessor": "Frank Vercauteren",
+      "league_season": "RU1_2016",
+      "midseason": true,
+      "first_match": "2016-11-05",
+      "prior_club": "Ural Yekaterinburg",
+      "new_spell": "2696_2",
+      "prior_spell": "11127_4",
+      "pred_spell": "2696_1",
+      "a_minus_p_sq": 0.06913011401917667,
+      "numerator": {
+        "1": 0.20228410338452088,
+        "3": 0.004034503167609116,
+        "5": -0.01469804850222934,
+        "10": 0.00039454186439483174
+      }
+    },
+    {
+      "coach": "Javi Gracia",
+      "club": "FC Rubin Kazan",
+      "predecessor": "Valeriy Chalyi",
+      "league_season": "RU1_2016",
+      "midseason": false,
+      "first_match": "2016-08-01",
+      "prior_club": "Málaga CF",
+      "new_spell": "2698_3",
+      "prior_spell": "1084_1",
+      "pred_spell": "2698_2",
+      "a_minus_p_sq": 0.8089630420041111,
+      "numerator": {
+        "1": 1.1315632335720307,
+        "3": 0.6849536190777534,
+        "5": 0.5920834989545718,
+        "10": 0.551612766312852
+      }
+    },
+    {
+      "coach": "Kurban Berdyev",
+      "club": "FC Rubin Kazan",
+      "predecessor": "Javi Gracia",
+      "league_season": "RU1_2017",
+      "midseason": false,
+      "first_match": "2017-07-16",
+      "prior_club": "FK Rostov",
+      "new_spell": "2698_4",
+      "prior_spell": "1083_3",
+      "pred_spell": "2698_3",
+      "a_minus_p_sq": 0.3669395616114781,
+      "numerator": {
+        "1": -0.07621826949429522,
+        "3": 0.26725247026677806,
+        "5": 0.06446185035513077,
+        "10": 0.28295194361083853
+      }
+    },
+    {
+      "coach": "Vadim Skripchenko",
+      "club": "Anzhi Makhachkala ( -2022)",
+      "predecessor": "Aleksandr Grigoryan",
+      "league_season": "RU1_2017",
+      "midseason": true,
+      "first_match": "2017-08-19",
+      "prior_club": "PFK Krylya Sovetov Samara",
+      "new_spell": "2700_5",
+      "prior_spell": "2696_2",
+      "pred_spell": "2700_4",
+      "a_minus_p_sq": 1.7700557784665487,
+      "numerator": {
+        "1": 1.5978624088520488,
+        "3": 0.6782355492259694,
+        "5": 0.5574749655189151,
+        "10": 0.5235074774445957
+      }
+    },
+    {
+      "coach": "Zdenek Zeman",
+      "club": "Delfino Pescara 1936",
+      "predecessor": "Massimo Oddo",
+      "league_season": "IT1_2016",
+      "midseason": true,
+      "first_match": "2017-02-19",
+      "prior_club": "Cagliari Calcio",
+      "new_spell": "2921_2",
+      "prior_spell": "1390_1",
+      "pred_spell": "2921_1",
+      "a_minus_p_sq": 0.5738658516750764,
+      "numerator": {
+        "1": 0.925383472927021,
+        "3": 0.683549928658572,
+        "5": 0.6130567851277845,
+        "10": 0.7285424500395037
+      }
+    },
+    {
+      "coach": "Antoine Kombouaré",
+      "club": "Dijon FCO",
+      "predecessor": "Olivier Dall'Oglio",
+      "league_season": "FR1_2018",
+      "midseason": true,
+      "first_match": "2019-01-13",
+      "prior_club": "EA Guingamp",
+      "new_spell": "2969_2",
+      "prior_spell": "855_2",
+      "pred_spell": "2969_1",
+      "a_minus_p_sq": 0.03567185195903943,
+      "numerator": {
+        "1": -0.10043236780150946,
+        "3": 0.1701285854234942,
+        "5": 0.13968969992672625,
+        "10": 0.080985115073256
+      }
+    },
+    {
+      "coach": "Fran Escribá",
+      "club": "Getafe CF",
+      "predecessor": "Pablo Franco",
+      "league_season": "ES1_2015",
+      "midseason": false,
+      "first_match": "2015-08-22",
+      "prior_club": "Elche CF",
+      "new_spell": "3709_6",
+      "prior_spell": "1531_1",
+      "pred_spell": "3709_5",
+      "a_minus_p_sq": 0.22827329687628498,
+      "numerator": {
+        "1": 0.9429503053853948,
+        "3": 0.6583162471196179,
+        "5": 0.46154716495946374,
+        "10": 0.15876696788940312
+      }
+    },
+    {
+      "coach": "Oleg Kononov",
+      "club": "RFK Akhmat Grozny",
+      "predecessor": "Rashid Rakhimov",
+      "league_season": "RU1_2017",
+      "midseason": false,
+      "first_match": "2017-07-16",
+      "prior_club": "FK Krasnodar",
+      "new_spell": "3725_2",
+      "prior_spell": "16704_1",
+      "pred_spell": "3725_1",
+      "a_minus_p_sq": 0.6034670906576904,
+      "numerator": {
+        "1": 0.2122912605605801,
+        "3": -0.33061094780730516,
+        "5": -0.4114672916456611,
+        "10": -0.5889503384266228
+      }
+    },
+    {
+      "coach": "Miodrag Bozovic",
+      "club": "Arsenal Tula",
+      "predecessor": "Sergey Kiryakov",
+      "league_season": "RU1_2017",
+      "midseason": false,
+      "first_match": "2017-07-18",
+      "prior_club": "Футбольный клуб \"Локомотив\" Москва",
+      "new_spell": "3729_4",
+      "prior_spell": "932_3",
+      "pred_spell": "3729_3",
+      "a_minus_p_sq": 0.6664271648554159,
+      "numerator": {
+        "1": 0.436040212617114,
+        "3": 0.7319430548574954,
+        "5": 0.5321067615231029,
+        "10": 0.6883126628813343
+      }
+    },
+    {
+      "coach": "Oleg Kononov",
+      "club": "Arsenal Tula",
+      "predecessor": "Miodrag Bozovic",
+      "league_season": "RU1_2018",
+      "midseason": false,
+      "first_match": "2018-07-29",
+      "prior_club": "RFK Akhmat Grozny",
+      "new_spell": "3729_5",
+      "prior_spell": "3725_2",
+      "pred_spell": "3729_4",
+      "a_minus_p_sq": 0.364930951179467,
+      "numerator": {
+        "1": 0.13818371779564567,
+        "3": 0.37820330774950595,
+        "5": 0.3062129550149825,
+        "10": 0.2749275295051108
+      }
+    },
+    {
+      "coach": "Igor Cherevchenko",
+      "club": "Arsenal Tula",
+      "predecessor": "Oleg Kononov",
+      "league_season": "RU1_2018",
+      "midseason": true,
+      "first_match": "2018-11-25",
+      "prior_club": "Футбольный клуб \"Локомотив\" Москва",
+      "new_spell": "3729_6",
+      "prior_spell": "932_4",
+      "pred_spell": "3729_5",
+      "a_minus_p_sq": 0.5469931210600504,
+      "numerator": {
+        "1": 0.3048545963420396,
+        "3": -0.009476370311981952,
+        "5": -0.1794290215560925,
+        "10": -0.03393845100866896
+      }
+    },
+    {
+      "coach": "Maurizio Sarri",
+      "club": "SSC Napoli",
+      "predecessor": "Rafael Benítez",
+      "league_season": "IT1_2015",
+      "midseason": false,
+      "first_match": "2015-08-23",
+      "prior_club": "FC Empoli",
+      "new_spell": "6195_2",
+      "prior_spell": "749_1",
+      "pred_spell": "6195_1",
+      "a_minus_p_sq": 1.1881193916955173,
+      "numerator": {
+        "1": 0.9876211259141707,
+        "3": -0.6502326996662505,
+        "5": -1.5200971976281707,
+        "10": -0.7492231531170983
+      }
+    },
+    {
+      "coach": "Carlo Ancelotti",
+      "club": "SSC Napoli",
+      "predecessor": "Maurizio Sarri",
+      "league_season": "IT1_2018",
+      "midseason": false,
+      "first_match": "2018-08-18",
+      "prior_club": "Bayern Munich",
+      "new_spell": "6195_3",
+      "prior_spell": "27_2",
+      "pred_spell": "6195_2",
+      "a_minus_p_sq": 0.9866755338646096,
+      "numerator": {
+        "1": -0.4611198286513936,
+        "3": -0.10138887025102929,
+        "5": -0.33637823164798236,
+        "10": -0.2970938804038289
+      }
+    },
+    {
+      "coach": "Giuseppe Iachini",
+      "club": "US Sassuolo",
+      "predecessor": "Cristian Bucchi",
+      "league_season": "IT1_2017",
+      "midseason": true,
+      "first_match": "2017-12-03",
+      "prior_club": "Palermo FC",
+      "new_spell": "6574_3",
+      "prior_spell": "458_1",
+      "pred_spell": "6574_2",
+      "a_minus_p_sq": 0.101996525108318,
+      "numerator": {
+        "1": 0.28060852016370474,
+        "3": 0.12864194097650516,
+        "5": 0.0873697222330018,
+        "10": 0.06004981437844331
+      }
+    },
+    {
+      "coach": "Roberto De Zerbi",
+      "club": "US Sassuolo",
+      "predecessor": "Giuseppe Iachini",
+      "league_season": "IT1_2018",
+      "midseason": false,
+      "first_match": "2018-08-19",
+      "prior_club": "Benevento Calcio",
+      "new_spell": "6574_4",
+      "prior_spell": "4171_2",
+      "pred_spell": "6574_3",
+      "a_minus_p_sq": 0.26779440227977985,
+      "numerator": {
+        "1": 0.11333469516095504,
+        "3": -0.07056939838462833,
+        "5": 0.2619567206495143,
+        "10": 0.1383301424857311
+      }
+    },
+    {
+      "coach": "Dmitriy Parfenov",
+      "club": "Ural Yekaterinburg",
+      "predecessor": "Aleksandr Tarkhanov",
+      "league_season": "RU1_2018",
+      "midseason": false,
+      "first_match": "2018-07-28",
+      "prior_club": "FC Tosno (-2018)",
+      "new_spell": "11127_7",
+      "prior_spell": "40426_1",
+      "pred_spell": "11127_6",
+      "a_minus_p_sq": 0.015751337096015262,
+      "numerator": {
+        "1": -0.06246492480926929,
+        "3": -0.04116752962425698,
+        "5": -0.05217251958880486,
+        "10": -0.03991350537069277
+      }
+    },
+    {
+      "coach": "Eusebio",
+      "club": "Girona FC",
+      "predecessor": "Pablo Machín",
+      "league_season": "ES1_2018",
+      "midseason": false,
+      "first_match": "2018-08-17",
+      "prior_club": "Real Sociedad",
+      "new_spell": "12321_2",
+      "prior_spell": "681_4",
+      "pred_spell": "12321_1",
+      "a_minus_p_sq": 0.8988176841181722,
+      "numerator": {
+        "1": 2.4723316360749235,
+        "3": 0.5123351503698146,
+        "5": 0.06645944113400608,
+        "10": 0.1351202690363082
+      }
+    }
+  ]
+}

@@ -1,0 +1,968 @@
+{
+ "note": "Analysis plan in plans/understat_later_appointments.md",
+ "generated_by": "code/understat_out_of_time.py",
+ "seed": 20261124,
+ "coverage": {
+  "EPL_2018": {
+   "kind": "page",
+   "timestamp": "20190808125940",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2019-05-12"
+  },
+  "EPL_2019": {
+   "kind": "page",
+   "timestamp": "20200912004634",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2020-07-26",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "La_liga_2019": {
+   "kind": "page",
+   "timestamp": "20201111165648",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2020-07-19",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "Bundesliga_2019": {
+   "kind": "page",
+   "timestamp": "20201105183604",
+   "after_season_end": true,
+   "n_teams": 18,
+   "per_team_min": 34,
+   "per_team_max": 34,
+   "last_match": "2020-06-27",
+   "n_team_matches": 612,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "Serie_A_2019": {
+   "kind": "page",
+   "timestamp": "20201117135817",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2020-08-02",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "Ligue_1_2019": {
+   "kind": "page",
+   "timestamp": "20220704124629",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 27,
+   "per_team_max": 28,
+   "last_match": "2020-03-08",
+   "n_team_matches": 558,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "RFPL_2019": {
+   "kind": "page",
+   "timestamp": "20220817082005",
+   "after_season_end": true,
+   "n_teams": 16,
+   "per_team_min": 30,
+   "per_team_max": 30,
+   "last_match": "2020-07-22",
+   "n_team_matches": 480,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "EPL_2020": {
+   "kind": "page",
+   "timestamp": "20210817083508",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2021-05-23",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "La_liga_2020": {
+   "kind": "page",
+   "timestamp": "20210924034214",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2021-05-23",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "Bundesliga_2020": {
+   "kind": "page",
+   "timestamp": "20210803012327",
+   "after_season_end": true,
+   "n_teams": 18,
+   "per_team_min": 34,
+   "per_team_max": 34,
+   "last_match": "2021-05-22",
+   "n_team_matches": 612,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "Serie_A_2020": {
+   "kind": "page",
+   "timestamp": "20240803203841",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2021-05-23",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 0.9973684210526316,
+   "used": true
+  },
+  "Ligue_1_2020": {
+   "kind": "page",
+   "timestamp": "20210619174309",
+   "after_season_end": false,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2021-05-23",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "RFPL_2020": {
+   "kind": "page",
+   "timestamp": "20221207001716",
+   "after_season_end": true,
+   "n_teams": 16,
+   "per_team_min": 30,
+   "per_team_max": 30,
+   "last_match": "2021-05-16",
+   "n_team_matches": 480,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "EPL_2021": {
+   "kind": "page",
+   "timestamp": "20220622010756",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2022-05-22",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "La_liga_2021": {
+   "kind": "page",
+   "timestamp": "20241005212821",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2022-05-22",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "Bundesliga_2021": {
+   "kind": "page",
+   "timestamp": "20220814184843",
+   "after_season_end": true,
+   "n_teams": 18,
+   "per_team_min": 34,
+   "per_team_max": 34,
+   "last_match": "2022-05-14",
+   "n_team_matches": 612,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "Serie_A_2021": {
+   "kind": "page",
+   "timestamp": "20240908063837",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2022-05-22",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "Ligue_1_2021": {
+   "kind": "page",
+   "timestamp": "20240624232603",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2022-05-21",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "RFPL_2021": {
+   "kind": "page",
+   "timestamp": "20220827213707",
+   "after_season_end": true,
+   "n_teams": 16,
+   "per_team_min": 30,
+   "per_team_max": 30,
+   "last_match": "2022-05-21",
+   "n_team_matches": 480,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "EPL_2022": {
+   "kind": "page",
+   "timestamp": "20231001211524",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2023-05-28",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "La_liga_2022": {
+   "kind": "page",
+   "timestamp": "20251107162219",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2023-06-04",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "Bundesliga_2022": {
+   "kind": "page",
+   "timestamp": "20250617131432",
+   "after_season_end": true,
+   "n_teams": 18,
+   "per_team_min": 34,
+   "per_team_max": 34,
+   "last_match": "2023-05-27",
+   "n_team_matches": 612,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "Serie_A_2022": {
+   "kind": "page",
+   "timestamp": "20230324114639",
+   "after_season_end": false,
+   "n_teams": 20,
+   "per_team_min": 27,
+   "per_team_max": 27,
+   "last_match": "2023-03-19",
+   "n_team_matches": 540,
+   "coverage_vs_transfermarkt": 0.7105263157894737,
+   "merged_share": 1.0,
+   "used": false
+  },
+  "Ligue_1_2022": {
+   "kind": "page",
+   "timestamp": "20230803133432",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2023-06-03",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "RFPL_2022": {
+   "kind": "page",
+   "timestamp": "20230804193620",
+   "after_season_end": true,
+   "n_teams": 16,
+   "per_team_min": 30,
+   "per_team_max": 30,
+   "last_match": "2023-06-03",
+   "n_team_matches": 480,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 0.9958333333333333,
+   "used": true
+  },
+  "EPL_2023": {
+   "kind": "page",
+   "timestamp": "20240803185933",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2024-05-19",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "La_liga_2023": {
+   "kind": "page",
+   "timestamp": "20240804234915",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2024-05-26",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "Bundesliga_2023": {
+   "kind": "page",
+   "timestamp": "20240714053939",
+   "after_season_end": true,
+   "n_teams": 18,
+   "per_team_min": 34,
+   "per_team_max": 34,
+   "last_match": "2024-05-18",
+   "n_team_matches": 612,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "Serie_A_2023": {
+   "kind": "page",
+   "timestamp": "20240908070353",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2024-06-02",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 0.9973684210526316,
+   "used": true
+  },
+  "Ligue_1_2023": {
+   "kind": "page",
+   "timestamp": "20240818144514",
+   "after_season_end": true,
+   "n_teams": 18,
+   "per_team_min": 34,
+   "per_team_max": 34,
+   "last_match": "2024-05-19",
+   "n_team_matches": 612,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "RFPL_2023": {
+   "kind": "page",
+   "timestamp": "20251007143757",
+   "after_season_end": true,
+   "n_teams": 16,
+   "per_team_min": 30,
+   "per_team_max": 30,
+   "last_match": "2024-05-25",
+   "n_team_matches": 480,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "EPL_2024": {
+   "kind": "page",
+   "timestamp": "20250717152222",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2025-05-25",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "La_liga_2024": {
+   "kind": "page",
+   "timestamp": "20250525232349",
+   "after_season_end": false,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2025-05-25",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "Bundesliga_2024": {
+   "kind": "page",
+   "timestamp": "20250717161210",
+   "after_season_end": true,
+   "n_teams": 18,
+   "per_team_min": 34,
+   "per_team_max": 34,
+   "last_match": "2025-05-17",
+   "n_team_matches": 612,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 0.9967320261437909,
+   "used": true
+  },
+  "Serie_A_2024": {
+   "kind": "page",
+   "timestamp": "20250717150543",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2025-05-25",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "Ligue_1_2024": {
+   "kind": "page",
+   "timestamp": "20250131173528",
+   "after_season_end": false,
+   "n_teams": 18,
+   "per_team_min": 19,
+   "per_team_max": 19,
+   "last_match": "2025-01-26",
+   "n_team_matches": 342,
+   "coverage_vs_transfermarkt": 0.5588235294117647,
+   "merged_share": 1.0,
+   "used": false
+  },
+  "RFPL_2024": {
+   "kind": "page",
+   "timestamp": "20250802222423",
+   "after_season_end": true,
+   "n_teams": 16,
+   "per_team_min": 30,
+   "per_team_max": 30,
+   "last_match": "2025-05-24",
+   "n_team_matches": 480,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "EPL_2025": {
+   "kind": "api",
+   "timestamp": "20260807140724",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2026-05-24",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "La_liga_2025": {
+   "kind": "api",
+   "timestamp": "20260807132623",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2026-05-24",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "Bundesliga_2025": {
+   "kind": "page",
+   "timestamp": "20250824081246",
+   "after_season_end": false,
+   "n_teams": 18,
+   "per_team_min": 0,
+   "per_team_max": 1,
+   "last_match": "2025-08-23",
+   "n_team_matches": 14,
+   "coverage_vs_transfermarkt": 0.02287581699346405,
+   "merged_share": 1.0,
+   "used": false
+  },
+  "Serie_A_2025": {
+   "kind": "api",
+   "timestamp": "20260808002316",
+   "after_season_end": true,
+   "n_teams": 20,
+   "per_team_min": 38,
+   "per_team_max": 38,
+   "last_match": "2026-05-24",
+   "n_team_matches": 760,
+   "coverage_vs_transfermarkt": 1.0,
+   "merged_share": 1.0,
+   "used": true
+  },
+  "Ligue_1_2025": {
+   "missing": true
+  },
+  "RFPL_2025": {
+   "kind": "page",
+   "timestamp": "20251107153757",
+   "after_season_end": false,
+   "n_teams": 16,
+   "per_team_min": 14,
+   "per_team_max": 14,
+   "last_match": "2025-11-02",
+   "n_team_matches": 224,
+   "coverage_vs_transfermarkt": 0.4666666666666667,
+   "merged_share": 1.0,
+   "used": false
+  }
+ },
+ "field_check": {
+  "n_archive": 760,
+  "n_openml": 760,
+  "n_matched": 760,
+  "agreement": {
+   "ppda_own": 1.0,
+   "ppda_opp": 1.0,
+   "deep_own": 1.0,
+   "deep_opp": 1.0
+  },
+  "passed": true
+ },
+ "merge": {
+  "n_archive": 26322,
+  "n_merged": 26314,
+  "n_unmerged": 8
+ },
+ "team_map": {
+  "n": 164,
+  "n_flagged": 0,
+  "unmapped": []
+ },
+ "appointments": {
+  "n_dropped_for_gaps": 21,
+  "n_all_combined": 319,
+  "n_before_cut": 123,
+  "n_out_of_time": 196,
+  "n_coaches": 142,
+  "n_midseason": 111,
+  "n_season_start": 85
+ },
+ "full": {
+  "n": 196,
+  "n_coaches": 142,
+  "lambda_1": {
+   "real": 0.26639016512890773,
+   "ci95": [
+    0.12019177106330253,
+    0.42295372758096866
+   ],
+   "swap_mean": 0.07721085080752178,
+   "swap_p97_5": 0.16267038120365676,
+   "swap_max": 0.28469549327493815,
+   "share_ge_real": 0.0001
+  },
+  "lambda_3": {
+   "real": 0.337221259603922,
+   "ci95": [
+    0.2311375142691739,
+    0.43860583194102687
+   ],
+   "swap_mean": 0.11282087202876806,
+   "swap_p97_5": 0.16671134660929912,
+   "swap_max": 0.2205883152134516,
+   "share_ge_real": 0.0
+  },
+  "lambda_5": {
+   "real": 0.3340523129600861,
+   "ci95": [
+    0.24660782474328172,
+    0.4226379761225831
+   ],
+   "swap_mean": 0.14568876176127737,
+   "swap_p97_5": 0.19037231010666136,
+   "swap_max": 0.22950439605129574,
+   "share_ge_real": 0.0
+  },
+  "lambda_10": {
+   "real": 0.3395753944487524,
+   "ci95": [
+    0.26296591991328094,
+    0.4192097407189986
+   ],
+   "swap_mean": 0.15004884499967708,
+   "swap_p97_5": 0.18659643138890672,
+   "swap_max": 0.2160889049709471,
+   "share_ge_real": 0.0
+  },
+  "coach_term_3": {
+   "beta_coach": 0.33754517116278954,
+   "beta_mean": -0.0006150419041576863,
+   "ci95": [
+    0.22214759410282292,
+    0.45622869896943186
+   ],
+   "swap_mean": 0.0036204861790212397,
+   "swap_p97_5": 0.113049135844791,
+   "share_ge_real": 0.0
+  },
+  "coach_term_10": {
+   "beta_coach": 0.2826729747405318,
+   "beta_mean": 0.10804607495601407,
+   "ci95": [
+    0.19983838513267738,
+    0.36951875798491535
+   ],
+   "swap_mean": 0.001907103131770983,
+   "swap_p97_5": 0.07574274909954595,
+   "share_ge_real": 0.0
+  }
+ },
+ "midseason": {
+  "n": 111,
+  "n_coaches": 91,
+  "lambda_1": {
+   "real": 0.35300319622445275,
+   "ci95": [
+    0.15095427796880012,
+    0.5660520576697632
+   ],
+   "swap_mean": 0.1831798645259488,
+   "swap_p97_5": 0.30183691417076486,
+   "swap_max": 0.43546498226873726,
+   "share_ge_real": 0.0046
+  },
+  "lambda_3": {
+   "real": 0.3538395562382013,
+   "ci95": [
+    0.20940825351634704,
+    0.4935716705628591
+   ],
+   "swap_mean": 0.1361911363512824,
+   "swap_p97_5": 0.2119464458046592,
+   "swap_max": 0.29419940831289515,
+   "share_ge_real": 0.0
+  },
+  "lambda_5": {
+   "real": 0.3337310175101617,
+   "ci95": [
+    0.23051330257047928,
+    0.44419385133523687
+   ],
+   "swap_mean": 0.14871471586254234,
+   "swap_p97_5": 0.20672608296831196,
+   "swap_max": 0.27036740306631724,
+   "share_ge_real": 0.0
+  },
+  "lambda_10": {
+   "real": 0.36250285625001183,
+   "ci95": [
+    0.2651459123227287,
+    0.46842591139895207
+   ],
+   "swap_mean": 0.17243833123935381,
+   "swap_p97_5": 0.22073339281614487,
+   "swap_max": 0.2637134965254189,
+   "share_ge_real": 0.0
+  },
+  "coach_term_3": {
+   "beta_coach": 0.33675879221993393,
+   "beta_mean": 0.03370834634211665,
+   "ci95": [
+    0.1809802073537702,
+    0.504893918634621
+   ],
+   "swap_mean": 0.013376850130689349,
+   "swap_p97_5": 0.15871652424003282,
+   "share_ge_real": 0.0
+  },
+  "coach_term_10": {
+   "beta_coach": 0.2962249385396826,
+   "beta_mean": 0.13079736963901412,
+   "ci95": [
+    0.1959119029235408,
+    0.4103322500968119
+   ],
+   "swap_mean": 0.015075581727255297,
+   "swap_p97_5": 0.10767090089481654,
+   "share_ge_real": 0.0
+  }
+ },
+ "season_start": {
+  "n": 85,
+  "n_coaches": 72,
+  "lambda_1": {
+   "real": 0.1426453855000488,
+   "ci95": [
+    -0.09131144595746221,
+    0.36805923437619203
+   ],
+   "swap_mean": -0.054113418227136445,
+   "swap_p97_5": 0.07667711796848733,
+   "swap_max": 0.20218076547793226,
+   "share_ge_real": 0.0016
+  },
+  "lambda_3": {
+   "real": 0.313478556816539,
+   "ci95": [
+    0.16353555003649403,
+    0.44866019498227006
+   ],
+   "swap_mean": 0.08575238501145746,
+   "swap_p97_5": 0.16623857932475852,
+   "swap_max": 0.23606168981831313,
+   "share_ge_real": 0.0
+  },
+  "lambda_5": {
+   "real": 0.3345113505222607,
+   "ci95": [
+    0.18635541656219032,
+    0.47264930470458444
+   ],
+   "swap_mean": 0.14201771196140944,
+   "swap_p97_5": 0.2077748489219923,
+   "swap_max": 0.2784391229535306,
+   "share_ge_real": 0.0
+  },
+  "lambda_10": {
+   "real": 0.3068187333302172,
+   "ci95": [
+    0.18451850443980994,
+    0.42865434975104666
+   ],
+   "swap_mean": 0.12811398730140655,
+   "swap_p97_5": 0.18544138175425404,
+   "swap_max": 0.2581933208678145,
+   "share_ge_real": 0.0
+  },
+  "coach_term_3": {
+   "beta_coach": 0.33595577088094664,
+   "beta_mean": -0.040490720119873556,
+   "ci95": [
+    0.16654240174737167,
+    0.48979802644952974
+   ],
+   "swap_mean": -0.004938712033845946,
+   "swap_p97_5": 0.164643887230544,
+   "share_ge_real": 0.0
+  },
+  "coach_term_10": {
+   "beta_coach": 0.2606131082478772,
+   "beta_mean": 0.0832353612779525,
+   "ci95": [
+    0.11934175633428261,
+    0.38575797337330403
+   ],
+   "swap_mean": -0.0029912118788577133,
+   "swap_p97_5": 0.11442344090360441,
+   "share_ge_real": 0.0
+  }
+ },
+ "frozen_forecast": {
+  "coefficients": {
+   "b_c": 0.21583106799674118,
+   "b_m": 0.16786081285503232,
+   "g": 0.32203861665305605
+  },
+  "mae": {
+   "two_term": 0.28667801051617875,
+   "regression_only": 0.3017975259524411,
+   "midpoint": 0.2908344441945505,
+   "shrink_half": 0.3122758327362364,
+   "keep": 0.314294727712098,
+   "copy": 0.3682361073969048
+  },
+  "tests": {
+   "midpoint_vs_copy": {
+    "mean_diff": 0.0774016632023543,
+    "p_one_sided": 9.999000099990002e-05,
+    "ci95": [
+     0.0591237410210485,
+     0.09636794879240196
+    ],
+    "share_better": 0.7346938775510204,
+    "holds": true
+   },
+   "midpoint_vs_shrink_half": {
+    "mean_diff": 0.021441388541685757,
+    "p_one_sided": 0.0046995300469953,
+    "ci95": [
+     0.006129154854850992,
+     0.03665571209181957
+    ],
+    "share_better": 0.576530612244898,
+    "holds": true
+   },
+   "two_term_vs_regression_only": {
+    "mean_diff": 0.015119515436262353,
+    "p_one_sided": 9.999000099990002e-05,
+    "ci95": [
+     0.008430733226233991,
+     0.022017458053798056
+    ],
+    "share_better": 0.6224489795918368,
+    "holds": true
+   },
+   "two_term_vs_shrink_half": {
+    "mean_diff": 0.02559782222005758,
+    "p_one_sided": 9.999000099990002e-05,
+    "ci95": [
+     0.016107369088664326,
+     0.035486496909340734
+    ],
+    "share_better": 0.6530612244897959,
+    "holds": true
+   }
+  }
+ },
+ "heldout_three": [
+  {
+   "coach": "Ange Postecoglou",
+   "club": "Nottingham Forest",
+   "found": true,
+   "refs": true,
+   "n": 5,
+   "first_date": "2025-09-13",
+   "prior_club": "Tottenham Hotspur",
+   "prior_n": 76,
+   "pred_coach": "Nuno Espírito Santo",
+   "pred_n": 31,
+   "in_out_of_time_set": false,
+   "readings": {
+    "3": {
+     "matches_used": 3,
+     "share_of_way": 0.6549543035266715,
+     "points_per_match": 0.3333333333333333
+    },
+    "5": {
+     "matches_used": 5,
+     "share_of_way": 0.48409514540786924,
+     "points_per_match": 0.2
+    },
+    "10": {
+     "matches_used": 5,
+     "share_of_way": 0.48409514540786924,
+     "points_per_match": 0.2
+    }
+   }
+  },
+  {
+   "coach": "Nuno Espírito Santo",
+   "club": "West Ham United",
+   "found": true,
+   "refs": true,
+   "n": 33,
+   "first_date": "2025-09-29",
+   "prior_club": "Nottingham Forest",
+   "prior_n": 31,
+   "pred_coach": "Graham Potter",
+   "pred_n": 23,
+   "in_out_of_time_set": true,
+   "readings": {
+    "3": {
+     "matches_used": 3,
+     "share_of_way": 1.9641233225096486,
+     "points_per_match": 0.3333333333333333
+    },
+    "5": {
+     "matches_used": 5,
+     "share_of_way": 1.5419384283973203,
+     "points_per_match": 0.8
+    },
+    "10": {
+     "matches_used": 10,
+     "share_of_way": 2.513834547468332,
+     "points_per_match": 1.0
+    }
+   }
+  },
+  {
+   "coach": "Thomas Frank",
+   "club": "Tottenham Hotspur",
+   "found": true,
+   "refs": true,
+   "n": 26,
+   "first_date": "2025-08-16",
+   "prior_club": "Brentford FC",
+   "prior_n": 152,
+   "pred_coach": "Ange Postecoglou",
+   "pred_n": 76,
+   "in_out_of_time_set": true,
+   "readings": {
+    "3": {
+     "matches_used": 3,
+     "share_of_way": 1.1613521857132738,
+     "points_per_match": 2.0
+    },
+    "5": {
+     "matches_used": 5,
+     "share_of_way": 0.21279553211050345,
+     "points_per_match": 2.0
+    },
+    "10": {
+     "matches_used": 10,
+     "share_of_way": 0.8583655907995243,
+     "points_per_match": 1.7
+    }
+   }
+  }
+ ],
+ "reading": {
+  "lambda_10": {
+   "above_swap_p97_5": true,
+   "interval_excludes_swap_mean": true,
+   "text": "replicated"
+  },
+  "lambda_3": {
+   "above_swap_p97_5": true,
+   "interval_excludes_swap_mean": true,
+   "text": "replicated"
+  },
+  "coach_term_10": {
+   "interval_excludes_0": true,
+   "share_ge_real_below_0_025": true,
+   "text": "replicated"
+  },
+  "forecast": {
+   "midpoint_vs_copy": true,
+   "midpoint_vs_shrink_half": true,
+   "two_term_vs_regression_only": true,
+   "two_term_vs_shrink_half": true
+  }
+ },
+ "deviations": [
+  "When the data were fetched, the archives of Serie A 2022, Ligue 1 2024, the Bundesliga 2025 and the Russian Premier League 2025 were incomplete and Ligue 1 2025 had no archive, so these five league-seasons are not used, as the plan provides. The plan did not foresee that a missing league-season breaks a club's sequence of matches in the middle, so before any result was looked at a rule was added, that an appointment is not used if, over the time spanned by the three spells it depends on (from the start of the predecessor's spell to the tenth match of the new spell, and the coach's last spell), a single match of the Transfermarkt league schedule has no style data."
+ ]
+}

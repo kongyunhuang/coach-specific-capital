@@ -1,0 +1,961 @@
+{
+  "note": "Target is the spell signature at the new club (full_spell) or the mean of its first 10 matches (early_first10); predictors are the coach's previous signature against the mean of the new club's other coaches; w_coach is the least-squares blending weight.",
+  "families": {
+    "OUT": "Out of possession: pressing & defensive line",
+    "CONCEDED": "Conceded to the opponent",
+    "POSS": "In possession: retention & build-up",
+    "PROG": "In possession: progression & chance creation"
+  },
+  "results": {
+    "main_ge15": {
+      "threshold": 15,
+      "n_pairs": 9,
+      "n_boot": 4000,
+      "full_spell": {
+        "off_ball": {
+          "mae_coach": 0.26964475278814115,
+          "mae_club": 0.27561400943127806,
+          "w_coach": 0.5133219646723848,
+          "mae_club_minus_coach": 0.005205203219196057,
+          "diff_ci95": [
+            -0.09276256933861991,
+            0.1285621077505118
+          ],
+          "p_coach_better_boot": 0.49625,
+          "w_ci95": [
+            0.30611818843546434,
+            0.7109947369176723
+          ]
+        },
+        "on_ball": {
+          "mae_coach": 0.3378085733117706,
+          "mae_club": 0.2909249489872032,
+          "w_coach": 0.44780281944315586,
+          "mae_club_minus_coach": -0.04736785388038868,
+          "diff_ci95": [
+            -0.09783209259908644,
+            0.008079280857798094
+          ],
+          "p_coach_better_boot": 0.95325,
+          "w_ci95": [
+            0.3472533949480971,
+            0.5395232656031561
+          ]
+        },
+        "OUT": {
+          "mae_coach": 0.2703399737406564,
+          "mae_club": 0.26031743742557306,
+          "w_coach": 0.4683070817585947,
+          "mae_club_minus_coach": -0.01059981804940096,
+          "diff_ci95": [
+            -0.09444363836867244,
+            0.09504232420414127
+          ],
+          "p_coach_better_boot": 0.61725,
+          "w_ci95": [
+            0.2640959651535226,
+            0.678082378503472
+          ]
+        },
+        "CONCEDED": {
+          "mae_coach": 0.2668638689780803,
+          "mae_club": 0.3368002974540982,
+          "w_coach": 0.5999391767025434,
+          "mae_club_minus_coach": 0.06842528829358405,
+          "diff_ci95": [
+            -0.11272933182096152,
+            0.2823714316250097
+          ],
+          "p_coach_better_boot": 0.258,
+          "w_ci95": [
+            0.38368558676616504,
+            0.7760645459359139
+          ]
+        },
+        "POSS": {
+          "mae_coach": 0.3993309314303653,
+          "mae_club": 0.32187387913688087,
+          "w_coach": 0.4465062080836288,
+          "mae_club_minus_coach": -0.07864515790005024,
+          "diff_ci95": [
+            -0.1894538183174309,
+            0.03326452896326716
+          ],
+          "p_coach_better_boot": 0.911,
+          "w_ci95": [
+            0.2743252942955223,
+            0.5644133301714785
+          ]
+        },
+        "PROG": {
+          "mae_coach": 0.288590686816895,
+          "mae_club": 0.26616580486746116,
+          "w_coach": 0.4507343892372702,
+          "mae_club_minus_coach": -0.022346010664659452,
+          "diff_ci95": [
+            -0.07809981517286,
+            0.025647939256540613
+          ],
+          "p_coach_better_boot": 0.79325,
+          "w_ci95": [
+            0.30345530217957506,
+            0.5482752281235636
+          ]
+        }
+      },
+      "early_first10": {
+        "off_ball": {
+          "mae_coach": 0.33594531595631233,
+          "mae_club": 0.3162436601588257,
+          "w_coach": 0.443451851805767
+        },
+        "on_ball": {
+          "mae_coach": 0.3724122017983258,
+          "mae_club": 0.3419292145459678,
+          "w_coach": 0.4637712708721108
+        },
+        "OUT": {
+          "mae_coach": 0.3416415174645549,
+          "mae_club": 0.3141727595403205,
+          "w_coach": 0.39989811353745214
+        },
+        "CONCEDED": {
+          "mae_coach": 0.3131605099233417,
+          "mae_club": 0.3245272626328469,
+          "w_coach": 0.5272575431260694
+        },
+        "POSS": {
+          "mae_coach": 0.4415610118044027,
+          "mae_club": 0.355566221745308,
+          "w_coach": 0.43368701977354446
+        },
+        "PROG": {
+          "mae_coach": 0.3170931537934642,
+          "mae_club": 0.33101960878649567,
+          "w_coach": 0.5317901734916749
+        }
+      },
+      "prev_coach_predictor": {
+        "off_ball": {
+          "mae_coach": 0.27606238012807205,
+          "mae_prev": 0.3106417564891427,
+          "mae_club_others": 0.24950009089170355,
+          "w_coach_vs_prev": 0.5503954563212105,
+          "mae_prev_minus_coach": 0.03322357806029869,
+          "diff_ci95": [
+            -0.08759402212506329,
+            0.18214719611999317
+          ],
+          "share_boot_coach_better": 0.66,
+          "w_ci95": [
+            0.36395058767085353,
+            0.7317313217601729
+          ]
+        },
+        "on_ball": {
+          "mae_coach": 0.3128945017541811,
+          "mae_prev": 0.280076645356542,
+          "mae_club_others": 0.25489280769947054,
+          "w_coach_vs_prev": 0.44120821667601,
+          "mae_prev_minus_coach": -0.033177138501200035,
+          "diff_ci95": [
+            -0.08695935636392355,
+            0.014881503062371626
+          ],
+          "share_boot_coach_better": 0.1045,
+          "w_ci95": [
+            0.36892231456108643,
+            0.505790628845698
+          ]
+        },
+        "OUT": {
+          "mae_coach": 0.2781495445476884,
+          "mae_prev": 0.30119127797724843,
+          "mae_club_others": 0.24313008830961766,
+          "w_coach_vs_prev": 0.5282334214367983,
+          "mae_prev_minus_coach": 0.021923520419025396,
+          "diff_ci95": [
+            -0.09943542418785312,
+            0.15649604459927405
+          ],
+          "share_boot_coach_better": 0.6205,
+          "w_ci95": [
+            0.32353042071734983,
+            0.7239025804201792
+          ]
+        },
+        "CONCEDED": {
+          "mae_coach": 0.26771372244960645,
+          "mae_prev": 0.34844367053671976,
+          "mae_club_others": 0.274980101220047,
+          "w_coach_vs_prev": 0.5976801174850566,
+          "mae_prev_minus_coach": 0.07842380862539189,
+          "diff_ci95": [
+            -0.15474384672211927,
+            0.34156788748124395
+          ],
+          "share_boot_coach_better": 0.716,
+          "w_ci95": [
+            0.3307576810227813,
+            0.7554976636669771
+          ]
+        },
+        "POSS": {
+          "mae_coach": 0.364118745729553,
+          "mae_prev": 0.2952655347239684,
+          "mae_club_others": 0.27246996088703873,
+          "w_coach_vs_prev": 0.40319735771623777,
+          "mae_prev_minus_coach": -0.06856291497081117,
+          "diff_ci95": [
+            -0.16242767742333364,
+            0.03415145169350716
+          ],
+          "share_boot_coach_better": 0.09175,
+          "w_ci95": [
+            0.34898599774511413,
+            0.5385010915788935
+          ]
+        },
+        "PROG": {
+          "mae_coach": 0.2719151065738837,
+          "mae_prev": 0.26792553386260093,
+          "mae_club_others": 0.240831085149416,
+          "w_coach_vs_prev": 0.49281011836135463,
+          "mae_prev_minus_coach": -0.00486851732551116,
+          "diff_ci95": [
+            -0.06768438484519068,
+            0.06943788909087276
+          ],
+          "share_boot_coach_better": 0.4195,
+          "w_ci95": [
+            0.33193580996166533,
+            0.6003579639488861
+          ]
+        },
+        "n_pairs": 7,
+        "per_pair": [
+          {
+            "coach": "David Moyes",
+            "clubA": "West Ham United",
+            "clubB": "Everton",
+            "off_mae_coach": 0.1352419989769259,
+            "off_mae_prev": 0.3061655133188216,
+            "on_mae_coach": 0.18372740586470457,
+            "on_mae_prev": 0.2292735452970668
+          },
+          {
+            "coach": "Graham Potter",
+            "clubA": "Chelsea",
+            "clubB": "West Ham United",
+            "off_mae_coach": 0.41236280438630857,
+            "off_mae_prev": 0.3073263160875611,
+            "on_mae_coach": 0.4652175997408011,
+            "on_mae_prev": 0.32281078440431915
+          },
+          {
+            "coach": "Andoni Iraola",
+            "clubA": "Rayo Vallecano",
+            "clubB": "AFC Bournemouth",
+            "off_mae_coach": 0.1598467303327146,
+            "off_mae_prev": 0.5648144900861056,
+            "on_mae_coach": 0.32838784926334785,
+            "on_mae_prev": 0.2813129026031287
+          },
+          {
+            "coach": "Julen Lopetegui",
+            "clubA": "Wolverhampton Wanderers",
+            "clubB": "West Ham United",
+            "off_mae_coach": 0.39948319439983965,
+            "off_mae_prev": 0.281756262746005,
+            "on_mae_coach": 0.2713558970582042,
+            "on_mae_prev": 0.30998854462186376
+          },
+          {
+            "coach": "Jagoba Arrasate",
+            "clubA": "Osasuna",
+            "clubB": "Mallorca",
+            "off_mae_coach": 0.21159472397021908,
+            "off_mae_prev": 0.1503569178559103,
+            "on_mae_coach": 0.23725034942201717,
+            "on_mae_prev": 0.24390543943372364
+          },
+          {
+            "coach": "García Pimienta",
+            "clubA": "Las Palmas",
+            "clubB": "Sevilla",
+            "off_mae_coach": 0.30971193310421896,
+            "off_mae_prev": 0.3953594095200296,
+            "on_mae_coach": 0.40169360251154973,
+            "on_mae_prev": 0.39659429549828934
+          },
+          {
+            "coach": "Gary O'Neil",
+            "clubA": "AFC Bournemouth",
+            "clubB": "Wolverhampton Wanderers",
+            "off_mae_coach": 0.3041952757262776,
+            "off_mae_prev": 0.16871338580956566,
+            "on_mae_coach": 0.3026288084186433,
+            "on_mae_prev": 0.17665100563740277
+          }
+        ]
+      },
+      "per_pair": [
+        {
+          "coach": "David Moyes",
+          "clubA": "West Ham United",
+          "clubB": "Everton",
+          "nA": 76,
+          "nB": 19,
+          "n_others_B": 2,
+          "off_mae_coach": 0.1352419989769259,
+          "off_mae_club": 0.11918935689907394,
+          "on_mae_coach": 0.18372740586470457,
+          "on_mae_club": 0.26812995114172455
+        },
+        {
+          "coach": "Quique Sánchez Flores",
+          "clubA": "Getafe",
+          "clubB": "Sevilla",
+          "nA": 31,
+          "nB": 22,
+          "n_others_B": 3,
+          "off_mae_coach": 0.2634865515583059,
+          "off_mae_club": 0.39709347066716383,
+          "on_mae_coach": 0.4589391284546809,
+          "on_mae_club": 0.36675597394047615
+        },
+        {
+          "coach": "Graham Potter",
+          "clubA": "Chelsea",
+          "clubB": "West Ham United",
+          "nA": 22,
+          "nB": 18,
+          "n_others_B": 2,
+          "off_mae_coach": 0.41236280438630857,
+          "off_mae_club": 0.2816604313349137,
+          "on_mae_coach": 0.4652175997408011,
+          "on_mae_club": 0.31326546089245805
+        },
+        {
+          "coach": "Andoni Iraola",
+          "clubA": "Rayo Vallecano",
+          "clubB": "AFC Bournemouth",
+          "nA": 38,
+          "nB": 76,
+          "n_others_B": 1,
+          "off_mae_coach": 0.1598467303327146,
+          "off_mae_club": 0.5648144900861056,
+          "on_mae_coach": 0.32838784926334785,
+          "on_mae_club": 0.2813129026031287
+        },
+        {
+          "coach": "Julen Lopetegui",
+          "clubA": "Wolverhampton Wanderers",
+          "clubB": "West Ham United",
+          "nA": 23,
+          "nB": 20,
+          "n_others_B": 2,
+          "off_mae_coach": 0.39948319439983965,
+          "off_mae_club": 0.23517258666651888,
+          "on_mae_coach": 0.2713558970582042,
+          "on_mae_club": 0.22569468439888007
+        },
+        {
+          "coach": "Jagoba Arrasate",
+          "clubA": "Osasuna",
+          "clubB": "Mallorca",
+          "nA": 76,
+          "nB": 38,
+          "n_others_B": 1,
+          "off_mae_coach": 0.21159472397021908,
+          "off_mae_club": 0.1503569178559103,
+          "on_mae_coach": 0.23725034942201717,
+          "on_mae_club": 0.24390543943372364
+        },
+        {
+          "coach": "Diego Martínez Penas",
+          "clubA": "Espanyol",
+          "clubB": "Las Palmas",
+          "nA": 27,
+          "nB": 29,
+          "n_others_B": 1,
+          "off_mae_coach": 0.23087956263845993,
+          "off_mae_club": 0.33693197797241403,
+          "on_mae_coach": 0.3910765190719872,
+          "on_mae_club": 0.46731891304805945
+        },
+        {
+          "coach": "García Pimienta",
+          "clubA": "Las Palmas",
+          "clubB": "Sevilla",
+          "nA": 38,
+          "nB": 31,
+          "n_others_B": 3,
+          "off_mae_coach": 0.30971193310421896,
+          "off_mae_club": 0.2333652912036914,
+          "on_mae_coach": 0.40169360251154973,
+          "on_mae_club": 0.28623888396670377
+        },
+        {
+          "coach": "Gary O'Neil",
+          "clubA": "AFC Bournemouth",
+          "clubB": "Wolverhampton Wanderers",
+          "nA": 34,
+          "nB": 54,
+          "n_others_B": 2,
+          "off_mae_coach": 0.3041952757262776,
+          "off_mae_club": 0.16194156219571096,
+          "on_mae_coach": 0.3026288084186433,
+          "on_mae_club": 0.16570233145967475
+        }
+      ]
+    },
+    "ge5": {
+      "threshold": 5,
+      "n_pairs": 18,
+      "n_boot": 4000,
+      "full_spell": {
+        "off_ball": {
+          "mae_coach": 0.3795921843981562,
+          "mae_club": 0.2613750215701995,
+          "w_coach": 0.24416565941491117,
+          "mae_club_minus_coach": -0.118401053269641,
+          "diff_ci95": [
+            -0.2269652866191291,
+            -0.01431723897922139
+          ],
+          "p_coach_better_boot": 0.987,
+          "w_ci95": [
+            0.07808106788024079,
+            0.46120631765248665
+          ]
+        },
+        "on_ball": {
+          "mae_coach": 0.4203584951550592,
+          "mae_club": 0.26679329756796344,
+          "w_coach": 0.2802828444714194,
+          "mae_club_minus_coach": -0.1534964823932588,
+          "diff_ci95": [
+            -0.22886270715486587,
+            -0.0749211214504893
+          ],
+          "p_coach_better_boot": 1.0,
+          "w_ci95": [
+            0.15521766880136537,
+            0.40633186849885095
+          ]
+        },
+        "OUT": {
+          "mae_coach": 0.3943988836030171,
+          "mae_club": 0.26471706346572643,
+          "w_coach": 0.1854247878694639,
+          "mae_club_minus_coach": -0.12978192263821853,
+          "diff_ci95": [
+            -0.23350269129972112,
+            -0.03148467921275216
+          ],
+          "p_coach_better_boot": 0.99525,
+          "w_ci95": [
+            0.024437048252039316,
+            0.40638275191953754
+          ]
+        },
+        "CONCEDED": {
+          "mae_coach": 0.3203653875787122,
+          "mae_club": 0.24800685398809197,
+          "w_coach": 0.41900884612583633,
+          "mae_club_minus_coach": -0.0728775757953309,
+          "diff_ci95": [
+            -0.21370733275356335,
+            0.06912987954858535
+          ],
+          "p_coach_better_boot": 0.845,
+          "w_ci95": [
+            0.23267364647648134,
+            0.625792783179951
+          ]
+        },
+        "POSS": {
+          "mae_coach": 0.5314554874525544,
+          "mae_club": 0.26310113056175954,
+          "w_coach": 0.23379515440549314,
+          "mae_club_minus_coach": -0.2690026762133514,
+          "diff_ci95": [
+            -0.3864905962437407,
+            -0.15266803290021902
+          ],
+          "p_coach_better_boot": 1.0,
+          "w_ci95": [
+            0.08841991525575256,
+            0.3776759561635709
+          ]
+        },
+        "PROG": {
+          "mae_coach": 0.33148090131706287,
+          "mae_club": 0.2697470311729266,
+          "w_coach": 0.3695289403674822,
+          "mae_club_minus_coach": -0.06109152733718475,
+          "diff_ci95": [
+            -0.1277612223333981,
+            0.011217036181282
+          ],
+          "p_coach_better_boot": 0.9535,
+          "w_ci95": [
+            0.20379249577527697,
+            0.5262561133737993
+          ]
+        }
+      },
+      "early_first10": {
+        "off_ball": {
+          "mae_coach": 0.41244979736882975,
+          "mae_club": 0.2864689760076219,
+          "w_coach": 0.22392154792258473
+        },
+        "on_ball": {
+          "mae_coach": 0.447403509058671,
+          "mae_club": 0.3129994046693927,
+          "w_coach": 0.290199817442027
+        },
+        "OUT": {
+          "mae_coach": 0.4216503016017951,
+          "mae_club": 0.29110664813925424,
+          "w_coach": 0.17755162341351044
+        },
+        "CONCEDED": {
+          "mae_coach": 0.37564778043696795,
+          "mae_club": 0.2679182874810924,
+          "w_coach": 0.3619424038514742
+        },
+        "POSS": {
+          "mae_coach": 0.551663908204711,
+          "mae_club": 0.3000205439302255,
+          "w_coach": 0.24158119344372658
+        },
+        "PROG": {
+          "mae_coach": 0.363995189741839,
+          "mae_club": 0.3233824932607265,
+          "w_coach": 0.3835368357695367
+        }
+      },
+      "prev_coach_predictor": {
+        "off_ball": {
+          "mae_coach": 0.3490064303697256,
+          "mae_prev": 0.29805388428393137,
+          "mae_club_others": 0.25258604442820826,
+          "w_coach_vs_prev": 0.38259674197441046,
+          "mae_prev_minus_coach": -0.051681326512079975,
+          "diff_ci95": [
+            -0.22483374960612645,
+            0.09882118548812287
+          ],
+          "share_boot_coach_better": 0.271,
+          "w_ci95": [
+            0.1704195324893392,
+            0.657009127379878
+          ]
+        },
+        "on_ball": {
+          "mae_coach": 0.3955484636680688,
+          "mae_prev": 0.26992821969718317,
+          "mae_club_others": 0.24342603514438257,
+          "w_coach_vs_prev": 0.3019577423055662,
+          "mae_prev_minus_coach": -0.125513504692899,
+          "diff_ci95": [
+            -0.21425155999929474,
+            -0.047282024177248055
+          ],
+          "share_boot_coach_better": 0.0005,
+          "w_ci95": [
+            0.18889805812210658,
+            0.4111680463456426
+          ]
+        },
+        "OUT": {
+          "mae_coach": 0.356835786357244,
+          "mae_prev": 0.29775160910032156,
+          "mae_club_others": 0.2547969540237958,
+          "w_coach_vs_prev": 0.34959317855319794,
+          "mae_prev_minus_coach": -0.05981144520344492,
+          "diff_ci95": [
+            -0.2315758494398582,
+            0.08818832131480764
+          ],
+          "share_boot_coach_better": 0.23425,
+          "w_ci95": [
+            0.12972230941587196,
+            0.6503882999607307
+          ]
+        },
+        "CONCEDED": {
+          "mae_coach": 0.317689006419652,
+          "mae_prev": 0.2992629850183704,
+          "mae_club_others": 0.24374240604585815,
+          "w_coach_vs_prev": 0.4676811385396854,
+          "mae_prev_minus_coach": -0.019160851746620258,
+          "diff_ci95": [
+            -0.23822006163783443,
+            0.19578593275677975
+          ],
+          "share_boot_coach_better": 0.43125,
+          "w_ci95": [
+            0.2439634020084021,
+            0.6980936759584384
+          ]
+        },
+        "POSS": {
+          "mae_coach": 0.4806357080993932,
+          "mae_prev": 0.28746703040562316,
+          "mae_club_others": 0.25133600598767636,
+          "w_coach_vs_prev": 0.268808222769127,
+          "mae_prev_minus_coach": -0.19269153478804274,
+          "diff_ci95": [
+            -0.31706484480547337,
+            -0.07151910021360457
+          ],
+          "share_boot_coach_better": 0.001,
+          "w_ci95": [
+            0.16579263278821038,
+            0.3819447271247842
+          ]
+        },
+        "PROG": {
+          "mae_coach": 0.32747866812300913,
+          "mae_prev": 0.25589717113043114,
+          "mae_club_others": 0.23709805846974752,
+          "w_coach_vs_prev": 0.3564834807869592,
+          "mae_prev_minus_coach": -0.07177108061678394,
+          "diff_ci95": [
+            -0.14081583551184398,
+            -0.003144801069544122
+          ],
+          "share_boot_coach_better": 0.019,
+          "w_ci95": [
+            0.2070007216137755,
+            0.48609923584656006
+          ]
+        },
+        "n_pairs": 11,
+        "per_pair": [
+          {
+            "coach": "David Moyes",
+            "clubA": "West Ham United",
+            "clubB": "Everton",
+            "off_mae_coach": 0.1352419989769259,
+            "off_mae_prev": 0.3061655133188216,
+            "on_mae_coach": 0.18372740586470457,
+            "on_mae_prev": 0.2292735452970668
+          },
+          {
+            "coach": "Graham Potter",
+            "clubA": "Chelsea",
+            "clubB": "West Ham United",
+            "off_mae_coach": 0.41236280438630857,
+            "off_mae_prev": 0.3073263160875611,
+            "on_mae_coach": 0.4652175997408011,
+            "on_mae_prev": 0.32281078440431915
+          },
+          {
+            "coach": "Francisco ",
+            "clubA": "Elche",
+            "clubB": "Rayo Vallecano",
+            "off_mae_coach": 0.9578980038023517,
+            "off_mae_prev": 0.22498925952815454,
+            "on_mae_coach": 0.5061320958087729,
+            "on_mae_prev": 0.21019662857504712
+          },
+          {
+            "coach": "Andoni Iraola",
+            "clubA": "Rayo Vallecano",
+            "clubB": "AFC Bournemouth",
+            "off_mae_coach": 0.1598467303327146,
+            "off_mae_prev": 0.5648144900861056,
+            "on_mae_coach": 0.32838784926334785,
+            "on_mae_prev": 0.2813129026031287
+          },
+          {
+            "coach": "Julen Lopetegui",
+            "clubA": "Wolverhampton Wanderers",
+            "clubB": "West Ham United",
+            "off_mae_coach": 0.39948319439983965,
+            "off_mae_prev": 0.281756262746005,
+            "on_mae_coach": 0.2713558970582042,
+            "on_mae_prev": 0.30998854462186376
+          },
+          {
+            "coach": "Jagoba Arrasate",
+            "clubA": "Osasuna",
+            "clubB": "Mallorca",
+            "off_mae_coach": 0.21159472397021908,
+            "off_mae_prev": 0.1503569178559103,
+            "on_mae_coach": 0.23725034942201717,
+            "on_mae_prev": 0.24390543943372364
+          },
+          {
+            "coach": "Vicente Moreno",
+            "clubA": "Almería",
+            "clubB": "Osasuna",
+            "off_mae_coach": 0.3354319961673528,
+            "off_mae_prev": 0.1426960181659767,
+            "on_mae_coach": 0.4976786096961109,
+            "on_mae_prev": 0.12886303719316677
+          },
+          {
+            "coach": "Pacheta",
+            "clubA": "Real Valladolid",
+            "clubB": "Villarreal",
+            "off_mae_coach": 0.29466872357280255,
+            "off_mae_prev": 0.3349389536786241,
+            "on_mae_coach": 0.5458981081041032,
+            "on_mae_prev": 0.3826865465040979
+          },
+          {
+            "coach": "Eduardo Coudet",
+            "clubA": "Celta Vigo",
+            "clubB": "Deportivo Alavés",
+            "off_mae_coach": 0.3186353496279704,
+            "off_mae_prev": 0.4014762003264905,
+            "on_mae_coach": 0.6110627744605011,
+            "on_mae_prev": 0.28692768690090853
+          },
+          {
+            "coach": "García Pimienta",
+            "clubA": "Las Palmas",
+            "clubB": "Sevilla",
+            "off_mae_coach": 0.30971193310421896,
+            "off_mae_prev": 0.3953594095200296,
+            "on_mae_coach": 0.40169360251154973,
+            "on_mae_prev": 0.39659429549828934
+          },
+          {
+            "coach": "Gary O'Neil",
+            "clubA": "AFC Bournemouth",
+            "clubB": "Wolverhampton Wanderers",
+            "off_mae_coach": 0.3041952757262776,
+            "off_mae_prev": 0.16871338580956566,
+            "on_mae_coach": 0.3026288084186433,
+            "on_mae_prev": 0.17665100563740277
+          }
+        ]
+      },
+      "per_pair": [
+        {
+          "coach": "Unai Emery",
+          "clubA": "Villarreal",
+          "clubB": "Aston Villa",
+          "nA": 11,
+          "nB": 101,
+          "n_others_B": 1,
+          "off_mae_coach": 0.35604087433632803,
+          "off_mae_club": 0.18182647926294845,
+          "on_mae_coach": 0.24134436747032634,
+          "on_mae_club": 0.38359645341365367
+        },
+        {
+          "coach": "David Moyes",
+          "clubA": "West Ham United",
+          "clubB": "Everton",
+          "nA": 76,
+          "nB": 19,
+          "n_others_B": 2,
+          "off_mae_coach": 0.1352419989769259,
+          "off_mae_club": 0.11918935689907394,
+          "on_mae_coach": 0.18372740586470457,
+          "on_mae_club": 0.26812995114172455
+        },
+        {
+          "coach": "Quique Sánchez Flores",
+          "clubA": "Getafe",
+          "clubB": "Sevilla",
+          "nA": 31,
+          "nB": 22,
+          "n_others_B": 6,
+          "off_mae_coach": 0.2634865515583059,
+          "off_mae_club": 0.4222787877195826,
+          "on_mae_coach": 0.4589391284546809,
+          "on_mae_club": 0.37902268092080743
+        },
+        {
+          "coach": "Graham Potter",
+          "clubA": "Brighton & Hove Albion",
+          "clubB": "Chelsea",
+          "nA": 6,
+          "nB": 22,
+          "n_others_B": 4,
+          "off_mae_coach": 0.47265944532499177,
+          "off_mae_club": 0.22688764357835947,
+          "on_mae_coach": 0.5529725078025969,
+          "on_mae_club": 0.20676685477289578
+        },
+        {
+          "coach": "Graham Potter",
+          "clubA": "Chelsea",
+          "clubB": "West Ham United",
+          "nA": 22,
+          "nB": 18,
+          "n_others_B": 2,
+          "off_mae_coach": 0.41236280438630857,
+          "off_mae_club": 0.2816604313349137,
+          "on_mae_coach": 0.4652175997408011,
+          "on_mae_club": 0.31326546089245805
+        },
+        {
+          "coach": "Frank Lampard",
+          "clubA": "Everton",
+          "clubB": "Chelsea",
+          "nA": 20,
+          "nB": 9,
+          "n_others_B": 4,
+          "off_mae_coach": 0.5502881586239632,
+          "off_mae_club": 0.2971231867628797,
+          "on_mae_coach": 0.735635540208006,
+          "on_mae_club": 0.2632369812502988
+        },
+        {
+          "coach": "Francisco ",
+          "clubA": "Elche",
+          "clubB": "Rayo Vallecano",
+          "nA": 7,
+          "nB": 24,
+          "n_others_B": 2,
+          "off_mae_coach": 0.9578980038023517,
+          "off_mae_club": 0.20447842690355542,
+          "on_mae_coach": 0.5061320958087729,
+          "on_mae_club": 0.17364405624809198
+        },
+        {
+          "coach": "Andoni Iraola",
+          "clubA": "Rayo Vallecano",
+          "clubB": "AFC Bournemouth",
+          "nA": 38,
+          "nB": 76,
+          "n_others_B": 1,
+          "off_mae_coach": 0.1598467303327146,
+          "off_mae_club": 0.5648144900861056,
+          "on_mae_coach": 0.32838784926334785,
+          "on_mae_club": 0.2813129026031287
+        },
+        {
+          "coach": "Julen Lopetegui",
+          "clubA": "Sevilla",
+          "clubB": "Wolverhampton Wanderers",
+          "nA": 7,
+          "nB": 23,
+          "n_others_B": 4,
+          "off_mae_coach": 0.6630221499390109,
+          "off_mae_club": 0.264991114938116,
+          "on_mae_coach": 0.3841010224431616,
+          "on_mae_club": 0.1588562849370779
+        },
+        {
+          "coach": "Julen Lopetegui",
+          "clubA": "Wolverhampton Wanderers",
+          "clubB": "West Ham United",
+          "nA": 23,
+          "nB": 20,
+          "n_others_B": 2,
+          "off_mae_coach": 0.39948319439983965,
+          "off_mae_club": 0.23517258666651888,
+          "on_mae_coach": 0.2713558970582042,
+          "on_mae_club": 0.22569468439888007
+        },
+        {
+          "coach": "Jagoba Arrasate",
+          "clubA": "Osasuna",
+          "clubB": "Mallorca",
+          "nA": 76,
+          "nB": 38,
+          "n_others_B": 1,
+          "off_mae_coach": 0.21159472397021908,
+          "off_mae_club": 0.1503569178559103,
+          "on_mae_coach": 0.23725034942201717,
+          "on_mae_club": 0.24390543943372364
+        },
+        {
+          "coach": "Diego Martínez Penas",
+          "clubA": "Espanyol",
+          "clubB": "Las Palmas",
+          "nA": 27,
+          "nB": 29,
+          "n_others_B": 2,
+          "off_mae_coach": 0.23087956263845993,
+          "off_mae_club": 0.2516451859598005,
+          "on_mae_coach": 0.3910765190719872,
+          "on_mae_club": 0.4517181259214207
+        },
+        {
+          "coach": "Vicente Moreno",
+          "clubA": "Almería",
+          "clubB": "Osasuna",
+          "nA": 7,
+          "nB": 38,
+          "n_others_B": 1,
+          "off_mae_coach": 0.3354319961673528,
+          "off_mae_club": 0.1426960181659767,
+          "on_mae_coach": 0.4976786096961109,
+          "on_mae_club": 0.12886303719316677
+        },
+        {
+          "coach": "Pacheta",
+          "clubA": "Real Valladolid",
+          "clubB": "Villarreal",
+          "nA": 27,
+          "nB": 8,
+          "n_others_B": 3,
+          "off_mae_coach": 0.29466872357280255,
+          "off_mae_club": 0.3590675249872774,
+          "on_mae_coach": 0.5458981081041032,
+          "on_mae_club": 0.26972688039223597
+        },
+        {
+          "coach": "Eduardo Coudet",
+          "clubA": "Celta Vigo",
+          "clubB": "Deportivo Alavés",
+          "nA": 12,
+          "nB": 23,
+          "n_others_B": 1,
+          "off_mae_coach": 0.3186353496279704,
+          "off_mae_club": 0.4014762003264905,
+          "on_mae_coach": 0.6110627744605011,
+          "on_mae_club": 0.28692768690090853
+        },
+        {
+          "coach": "Steve Cooper",
+          "clubA": "Nottingham Forest",
+          "clubB": "Leicester City",
+          "nA": 55,
+          "nB": 12,
+          "n_others_B": 3,
+          "off_mae_coach": 0.4572118426787695,
+          "off_mae_club": 0.2815515013316137,
+          "on_mae_coach": 0.45135072699155,
+          "on_mae_club": 0.2813955884189798
+        },
+        {
+          "coach": "García Pimienta",
+          "clubA": "Las Palmas",
+          "clubB": "Sevilla",
+          "nA": 38,
+          "nB": 31,
+          "n_others_B": 6,
+          "off_mae_coach": 0.30971193310421896,
+          "off_mae_club": 0.13330997856355659,
+          "on_mae_coach": 0.40169360251154973,
+          "on_mae_club": 0.30595016914254985
+        },
+        {
+          "coach": "Gary O'Neil",
+          "clubA": "AFC Bournemouth",
+          "clubB": "Wolverhampton Wanderers",
+          "nA": 34,
+          "nB": 54,
+          "n_others_B": 4,
+          "off_mae_coach": 0.3041952757262776,
+          "off_mae_club": 0.18622455692091183,
+          "on_mae_coach": 0.3026288084186433,
+          "on_mae_club": 0.18026611824133987
+        }
+      ]
+    }
+  }
+}

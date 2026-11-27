@@ -1,0 +1,129 @@
+{
+  "raw": {
+    "obs_mean_sq": 0.14998007797703236,
+    "null_mean_sq": 0.2543246928267765,
+    "p": 0.0014499275036248187,
+    "per_pair": [
+      {
+        "coach": "David Moyes",
+        "nA": 76,
+        "nB": 19,
+        "d2": 0.04428210685429982
+      },
+      {
+        "coach": "Quique Sánchez Flores",
+        "nA": 31,
+        "nB": 22,
+        "d2": 0.22171047101206978
+      },
+      {
+        "coach": "Graham Potter",
+        "nA": 22,
+        "nB": 18,
+        "d2": 0.2818341088161422
+      },
+      {
+        "coach": "Andoni Iraola",
+        "nA": 38,
+        "nB": 76,
+        "d2": 0.09340773570147996
+      },
+      {
+        "coach": "Julen Lopetegui",
+        "nA": 23,
+        "nB": 20,
+        "d2": 0.16347800778052396
+      },
+      {
+        "coach": "Jagoba Arrasate",
+        "nA": 76,
+        "nB": 38,
+        "d2": 0.07707327980934037
+      },
+      {
+        "coach": "Diego Martínez Penas",
+        "nA": 27,
+        "nB": 29,
+        "d2": 0.1408378590742988
+      },
+      {
+        "coach": "García Pimienta",
+        "nA": 38,
+        "nB": 31,
+        "d2": 0.19931122769253068
+      },
+      {
+        "coach": "Gary O'Neil",
+        "nA": 34,
+        "nB": 54,
+        "d2": 0.12788590505260578
+      }
+    ]
+  },
+  "corrected": {
+    "obs_mean_sq": 0.09983610037326031,
+    "null_mean_sq": 0.2031432676213518,
+    "p": 0.0018999050047497626,
+    "per_pair": [
+      {
+        "coach": "David Moyes",
+        "nA": 76,
+        "nB": 19,
+        "d2": -0.006121310208209378
+      },
+      {
+        "coach": "Quique Sánchez Flores",
+        "nA": 31,
+        "nB": 22,
+        "d2": 0.15561806738439177
+      },
+      {
+        "coach": "Graham Potter",
+        "nA": 22,
+        "nB": 18,
+        "d2": 0.2060283652857886
+      },
+      {
+        "coach": "Andoni Iraola",
+        "nA": 38,
+        "nB": 76,
+        "d2": 0.060634514663699755
+      },
+      {
+        "coach": "Julen Lopetegui",
+        "nA": 23,
+        "nB": 20,
+        "d2": 0.1047562684154398
+      },
+      {
+        "coach": "Jagoba Arrasate",
+        "nA": 76,
+        "nB": 38,
+        "d2": 0.04738953821638538
+      },
+      {
+        "coach": "Diego Martínez Penas",
+        "nA": 27,
+        "nB": 29,
+        "d2": 0.08423272983740243
+      },
+      {
+        "coach": "García Pimienta",
+        "nA": 38,
+        "nB": 31,
+        "d2": 0.15595792603765493
+      },
+      {
+        "coach": "Gary O'Neil",
+        "nA": 34,
+        "nB": 54,
+        "d2": 0.09002880372678956
+      }
+    ]
+  },
+  "noise_share_median": 0.3508619579701571,
+  "spearman_minlen_vs_raw": {
+    "rho": -0.4435185266405332,
+    "p": 0.2317840652993742
+  }
+}

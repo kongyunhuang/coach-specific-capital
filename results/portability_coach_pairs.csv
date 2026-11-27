@@ -1,0 +1,28 @@
+kind,coach,clubA,clubB,nA,nB,cross_league,yoyo,sample
+coach,David Moyes,West Ham United,Everton,76,19,False,False,ge15
+coach,Quique Sánchez Flores,Getafe,Sevilla,31,22,False,False,ge15
+coach,Graham Potter,Chelsea,West Ham United,22,18,False,False,ge15
+coach,Andoni Iraola,Rayo Vallecano,AFC Bournemouth,38,76,True,False,ge15
+coach,Julen Lopetegui,Wolverhampton Wanderers,West Ham United,23,20,False,False,ge15
+coach,Jagoba Arrasate,Osasuna,Mallorca,76,38,False,False,ge15
+coach,Diego Martínez Penas,Espanyol,Las Palmas,27,29,False,True,ge15
+coach,García Pimienta,Las Palmas,Sevilla,38,31,False,True,ge15
+coach,Gary O'Neil,AFC Bournemouth,Wolverhampton Wanderers,34,54,False,False,ge15
+coach,Unai Emery,Villarreal,Aston Villa,11,101,True,False,ge5
+coach,David Moyes,West Ham United,Everton,76,19,False,False,ge5
+coach,Quique Sánchez Flores,Getafe,Sevilla,31,22,False,False,ge5
+coach,Graham Potter,Brighton & Hove Albion,Chelsea,6,22,False,False,ge5
+coach,Graham Potter,Chelsea,West Ham United,22,18,False,False,ge5
+coach,Frank Lampard,Everton,Chelsea,20,9,False,False,ge5
+coach,Francisco ,Elche,Rayo Vallecano,7,24,False,True,ge5
+coach,Andoni Iraola,Rayo Vallecano,AFC Bournemouth,38,76,True,False,ge5
+coach,Julen Lopetegui,Sevilla,Wolverhampton Wanderers,7,23,True,False,ge5
+coach,Julen Lopetegui,Wolverhampton Wanderers,West Ham United,23,20,False,False,ge5
+coach,Jagoba Arrasate,Osasuna,Mallorca,76,38,False,False,ge5
+coach,Diego Martínez Penas,Espanyol,Las Palmas,27,29,False,True,ge5
+coach,Vicente Moreno,Almería,Osasuna,7,38,False,True,ge5
+coach,Pacheta,Real Valladolid,Villarreal,27,8,False,True,ge5
+coach,Eduardo Coudet,Celta Vigo,Deportivo Alavés,12,23,False,True,ge5
+coach,Steve Cooper,Nottingham Forest,Leicester City,55,12,False,True,ge5
+coach,García Pimienta,Las Palmas,Sevilla,38,31,False,True,ge5
+coach,Gary O'Neil,AFC Bournemouth,Wolverhampton Wanderers,34,54,False,False,ge5

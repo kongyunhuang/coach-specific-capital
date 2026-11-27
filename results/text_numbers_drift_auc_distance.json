@@ -1,0 +1,36 @@
+{
+  "note": "Sources of a few numbers computed for the text.",
+  "first_match_net_of_drift": {
+    "drift_first5": 0.07186422292510482,
+    "drift_first10": 0.12071752849981834,
+    "net_ratio_first5": 0.6142159268533645,
+    "net_ratio_first10": 0.5699977021074711,
+    "drift_first1": 0.07874100852086584,
+    "net_ratio_first1": 0.8441405807427523
+  },
+  "spearman_early_vs_later": {
+    "n": 18,
+    "rho": 0.15552268806044986,
+    "fisher_ci95": [
+      -0.3357239304250309,
+      0.5802606812609553
+    ]
+  },
+  "early_reading_auc": {
+    "undirected_21": {
+      "1": 0.5209523809523808,
+      "3": 0.5676190476190476,
+      "5": 0.5597619047619047,
+      "10": 0.6283333333333334
+    },
+    "card_direction_7": {
+      "3": 0.7079150579150578,
+      "5": 0.7527027027027027,
+      "10": 0.8211711711711711
+    }
+  },
+  "distance_shortened": {
+    "keep_coach": 0.21594128944305524,
+    "keep_club": 0.24485018672154701
+  }
+}

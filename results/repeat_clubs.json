@@ -1,0 +1,1481 @@
+{
+ "note": "Analysis plan in plans/repeated_clubs.md (written on 2026-11-20 at 20:43, before the computation)",
+ "generated_by": "repeat_clubs.py",
+ "settings": {
+  "n_perm": 20000,
+  "seed_perm": 20260831,
+  "n_boot": 20000,
+  "seed_boot": 20261117,
+  "lam_matches": 10,
+  "n_metrics": 33
+ },
+ "reproduction": {
+  "portability": {
+   "obs_l1": 0.30682501852830274,
+   "null_l1": 0.391329136960106,
+   "p_l1": 0.0010499475026248687,
+   "ratio": 0.7840587105569448,
+   "families": {
+    "OUT": {
+     "name": "pressing",
+     "n_dims": 12,
+     "ratio": 0.7689560116193318,
+     "p_one_sided": 0.0016999150042497876
+    },
+    "CONCEDED": {
+     "name": "restricting the opponent",
+     "n_dims": 3,
+     "ratio": 0.6068606199487276,
+     "p_one_sided": 4.999750012499375e-05
+    },
+    "POSS": {
+     "name": "build-up",
+     "n_dims": 8,
+     "ratio": 0.8077568939110797,
+     "p_one_sided": 0.04954752262386881
+    },
+    "PROG": {
+     "name": "chance creation",
+     "n_dims": 10,
+     "ratio": 0.8874035808245161,
+     "p_one_sided": 0.10464476776161193
+    }
+   },
+   "family_check_vs_inference_addenda": {
+    "OUT": {
+     "ratio_diff": 3.3634010809802106e-07,
+     "p_diff": 0.0
+    },
+    "CONCEDED": {
+     "ratio_diff": 1.5307824841048756e-07,
+     "p_diff": 0.0
+    },
+    "POSS": {
+     "ratio_diff": 1.250646313177839e-07,
+     "p_diff": 0.0
+    },
+    "PROG": {
+     "ratio_diff": 1.1509887054561574e-07,
+     "p_diff": 0.0
+    }
+   },
+   "n_configurations": 36864
+  },
+  "appointments": {
+   "n_appointments": 7,
+   "appointments": [
+    "David Moyes (West Ham United to Everton)",
+    "Graham Potter (Chelsea to West Ham United)",
+    "Andoni Iraola (Rayo Vallecano to AFC Bournemouth)",
+    "Julen Lopetegui (Wolverhampton Wanderers to West Ham United)",
+    "Jagoba Arrasate (Osasuna to Mallorca)",
+    "García Pimienta (Las Palmas to Sevilla)",
+    "Gary O'Neil (AFC Bournemouth to Wolverhampton Wanderers)"
+   ],
+   "lam": 0.4699634683708881,
+   "lam_ci95": [
+    0.36191968741402547,
+    0.5547359091596378
+   ],
+   "n_derangements": 1854,
+   "lam_null_mean": 0.29475293669785735,
+   "lam_null_max": 0.43404194033725835,
+   "lam_share_null_at_or_above_own": 0.0,
+   "card_error": 0.12115698206310092,
+   "card_null_mean": 0.19357198552639157,
+   "card_null_min": 0.12808657242999014,
+   "card_share_null_at_or_below_own": 0.0,
+   "keep_predecessor": 0.19315143268000606,
+   "import_coach": 0.20135877700204374,
+   "shrink_half": 0.15737849183277222
+  },
+  "single_coach_drops_vs_portability_loo": {
+   "cases": {
+    "Chelsea": {
+     "coach": "Graham Potter",
+     "p_here": 0.00014999250037498125,
+     "p_loo": 9.99950002499875e-05,
+     "obs_diff": 0.0
+    },
+    "Espanyol": {
+     "coach": "Diego Martínez Penas",
+     "p_here": 0.002999850007499625,
+     "p_loo": 0.0034998250087495625,
+     "obs_diff": 0.0
+    },
+    "Everton": {
+     "coach": "David Moyes",
+     "p_here": 0.008699565021748913,
+     "p_loo": 0.009399530023498826,
+     "obs_diff": 0.0
+    },
+    "Getafe": {
+     "coach": "Quique Sánchez Flores",
+     "p_here": 0.011249437528123594,
+     "p_loo": 0.010199490025498725,
+     "obs_diff": 0.0
+    },
+    "Mallorca": {
+     "coach": "Jagoba Arrasate",
+     "p_here": 0.00039998000099995,
+     "p_loo": 0.0009499525023748813,
+     "obs_diff": 0.0
+    },
+    "Osasuna": {
+     "coach": "Jagoba Arrasate",
+     "p_here": 0.00039998000099995,
+     "p_loo": 0.0009499525023748813,
+     "obs_diff": 0.0
+    },
+    "Rayo Vallecano": {
+     "coach": "Andoni Iraola",
+     "p_here": 0.0012999350032498376,
+     "p_loo": 0.0016999150042497876,
+     "obs_diff": 0.0
+    }
+   },
+   "max_abs_p_diff": 0.0010499475026248695
+  }
+ },
+ "club_membership": {
+  "pairs": {
+   "David Moyes": [
+    "West Ham United",
+    "Everton"
+   ],
+   "Quique Sánchez Flores": [
+    "Getafe",
+    "Sevilla"
+   ],
+   "Graham Potter": [
+    "Chelsea",
+    "West Ham United"
+   ],
+   "Andoni Iraola": [
+    "Rayo Vallecano",
+    "AFC Bournemouth"
+   ],
+   "Julen Lopetegui": [
+    "Wolverhampton Wanderers",
+    "West Ham United"
+   ],
+   "Jagoba Arrasate": [
+    "Osasuna",
+    "Mallorca"
+   ],
+   "Diego Martínez Penas": [
+    "Espanyol",
+    "Las Palmas"
+   ],
+   "García Pimienta": [
+    "Las Palmas",
+    "Sevilla"
+   ],
+   "Gary O'Neil": [
+    "AFC Bournemouth",
+    "Wolverhampton Wanderers"
+   ]
+  },
+  "appointments": {
+   "David Moyes (West Ham United to Everton)": [
+    "West Ham United",
+    "Everton"
+   ],
+   "Graham Potter (Chelsea to West Ham United)": [
+    "Chelsea",
+    "West Ham United"
+   ],
+   "Andoni Iraola (Rayo Vallecano to AFC Bournemouth)": [
+    "Rayo Vallecano",
+    "AFC Bournemouth"
+   ],
+   "Julen Lopetegui (Wolverhampton Wanderers to West Ham United)": [
+    "Wolverhampton Wanderers",
+    "West Ham United"
+   ],
+   "Jagoba Arrasate (Osasuna to Mallorca)": [
+    "Osasuna",
+    "Mallorca"
+   ],
+   "García Pimienta (Las Palmas to Sevilla)": [
+    "Las Palmas",
+    "Sevilla"
+   ],
+   "Gary O'Neil (AFC Bournemouth to Wolverhampton Wanderers)": [
+    "AFC Bournemouth",
+    "Wolverhampton Wanderers"
+   ]
+  }
+ },
+ "loco_portability": {
+  "AFC Bournemouth": {
+   "n_pairs": 7,
+   "coaches": [
+    "David Moyes",
+    "Quique Sánchez Flores",
+    "Graham Potter",
+    "Julen Lopetegui",
+    "Jagoba Arrasate",
+    "Diego Martínez Penas",
+    "García Pimienta"
+   ],
+   "obs_l1": 0.31518658257032545,
+   "null_l1": 0.4042014536326496,
+   "ratio": 0.7797759749196164,
+   "p_l1": 0.004149792510374482,
+   "families": {
+    "OUT": {
+     "name": "pressing",
+     "n_dims": 12,
+     "ratio": 0.785631276871691,
+     "p_one_sided": 0.005499725013749313
+    },
+    "CONCEDED": {
+     "name": "restricting the opponent",
+     "n_dims": 3,
+     "ratio": 0.6036589048832658,
+     "p_one_sided": 4.999750012499375e-05
+    },
+    "POSS": {
+     "name": "build-up",
+     "n_dims": 8,
+     "ratio": 0.7767425858379127,
+     "p_one_sided": 0.0455977201139943
+    },
+    "PROG": {
+     "name": "chance creation",
+     "n_dims": 10,
+     "ratio": 0.8970826196970266,
+     "p_one_sided": 0.1734413279336033
+    }
+   },
+   "n_configurations": 4096,
+   "dropped_coaches": [
+    "Andoni Iraola",
+    "Gary O'Neil"
+   ]
+  },
+  "Chelsea": {
+   "n_pairs": 8,
+   "coaches": [
+    "David Moyes",
+    "Quique Sánchez Flores",
+    "Andoni Iraola",
+    "Julen Lopetegui",
+    "Jagoba Arrasate",
+    "Diego Martínez Penas",
+    "García Pimienta",
+    "Gary O'Neil"
+   ],
+   "obs_l1": 0.2900290592491548,
+   "null_l1": 0.37866982185159126,
+   "ratio": 0.7659154295184983,
+   "p_l1": 0.00014999250037498125,
+   "families": {
+    "OUT": {
+     "name": "pressing",
+     "n_dims": 12,
+     "ratio": 0.7501080375859202,
+     "p_one_sided": 0.0006499675016249188
+    },
+    "CONCEDED": {
+     "name": "restricting the opponent",
+     "n_dims": 3,
+     "ratio": 0.5902265675778251,
+     "p_one_sided": 4.999750012499375e-05
+    },
+    "POSS": {
+     "name": "build-up",
+     "n_dims": 8,
+     "ratio": 0.7893105385202912,
+     "p_one_sided": 0.051497425128743564
+    },
+    "PROG": {
+     "name": "chance creation",
+     "n_dims": 10,
+     "ratio": 0.8661280016498238,
+     "p_one_sided": 0.08184590770461476
+    }
+   },
+   "n_configurations": 9216,
+   "dropped_coaches": [
+    "Graham Potter"
+   ]
+  },
+  "Espanyol": {
+   "n_pairs": 8,
+   "coaches": [
+    "David Moyes",
+    "Quique Sánchez Flores",
+    "Graham Potter",
+    "Andoni Iraola",
+    "Julen Lopetegui",
+    "Jagoba Arrasate",
+    "García Pimienta",
+    "Gary O'Neil"
+   ],
+   "obs_l1": 0.3053956807577016,
+   "null_l1": 0.37758597065242927,
+   "ratio": 0.8088109847672827,
+   "p_l1": 0.002999850007499625,
+   "families": {
+    "OUT": {
+     "name": "pressing",
+     "n_dims": 12,
+     "ratio": 0.7975983394043743,
+     "p_one_sided": 0.01344932753362332
+    },
+    "CONCEDED": {
+     "name": "restricting the opponent",
+     "n_dims": 3,
+     "ratio": 0.6435844984022221,
+     "p_one_sided": 0.006899655017249137
+    },
+    "POSS": {
+     "name": "build-up",
+     "n_dims": 8,
+     "ratio": 0.8220483747514469,
+     "p_one_sided": 0.05794710264486776
+    },
+    "PROG": {
+     "name": "chance creation",
+     "n_dims": 10,
+     "ratio": 0.8862367856090316,
+     "p_one_sided": 0.12494375281235938
+    }
+   },
+   "n_configurations": 18432,
+   "dropped_coaches": [
+    "Diego Martínez Penas"
+   ]
+  },
+  "Everton": {
+   "n_pairs": 8,
+   "coaches": [
+    "Quique Sánchez Flores",
+    "Graham Potter",
+    "Andoni Iraola",
+    "Julen Lopetegui",
+    "Jagoba Arrasate",
+    "Diego Martínez Penas",
+    "García Pimienta",
+    "Gary O'Neil"
+   ],
+   "obs_l1": 0.3249670727753308,
+   "null_l1": 0.40063947188075966,
+   "ratio": 0.8111209593248694,
+   "p_l1": 0.008699565021748913,
+   "families": {
+    "OUT": {
+     "name": "pressing",
+     "n_dims": 12,
+     "ratio": 0.808517831736349,
+     "p_one_sided": 0.015799210039498024
+    },
+    "CONCEDED": {
+     "name": "restricting the opponent",
+     "n_dims": 3,
+     "ratio": 0.5898964348919279,
+     "p_one_sided": 4.999750012499375e-05
+    },
+    "POSS": {
+     "name": "build-up",
+     "n_dims": 8,
+     "ratio": 0.8449101998608299,
+     "p_one_sided": 0.10539473026348682
+    },
+    "PROG": {
+     "name": "chance creation",
+     "n_dims": 10,
+     "ratio": 0.9026093784756257,
+     "p_one_sided": 0.14354282285885706
+    }
+   },
+   "n_configurations": 9216,
+   "dropped_coaches": [
+    "David Moyes"
+   ]
+  },
+  "Getafe": {
+   "n_pairs": 8,
+   "coaches": [
+    "David Moyes",
+    "Graham Potter",
+    "Andoni Iraola",
+    "Julen Lopetegui",
+    "Jagoba Arrasate",
+    "Diego Martínez Penas",
+    "García Pimienta",
+    "Gary O'Neil"
+   ],
+   "obs_l1": 0.2989160148384359,
+   "null_l1": 0.3752531169338389,
+   "ratio": 0.7965717041362722,
+   "p_l1": 0.011249437528123594,
+   "families": {
+    "OUT": {
+     "name": "pressing",
+     "n_dims": 12,
+     "ratio": 0.7857685424472906,
+     "p_one_sided": 0.004149792510374482
+    },
+    "CONCEDED": {
+     "name": "restricting the opponent",
+     "n_dims": 3,
+     "ratio": 0.6350631188406933,
+     "p_one_sided": 0.0010499475026248687
+    },
+    "POSS": {
+     "name": "build-up",
+     "n_dims": 8,
+     "ratio": 0.8432723055355265,
+     "p_one_sided": 0.12834358282085895
+    },
+    "PROG": {
+     "name": "chance creation",
+     "n_dims": 10,
+     "ratio": 0.8709448966143002,
+     "p_one_sided": 0.10684465776711165
+    }
+   },
+   "n_configurations": 9216,
+   "dropped_coaches": [
+    "Quique Sánchez Flores"
+   ]
+  },
+  "Las Palmas": {
+   "n_pairs": 7,
+   "coaches": [
+    "David Moyes",
+    "Quique Sánchez Flores",
+    "Graham Potter",
+    "Andoni Iraola",
+    "Julen Lopetegui",
+    "Jagoba Arrasate",
+    "Gary O'Neil"
+   ],
+   "obs_l1": 0.297611670468667,
+   "null_l1": 0.37073581267630795,
+   "ratio": 0.8027594321687876,
+   "p_l1": 4.999750012499375e-05,
+   "families": {
+    "OUT": {
+     "name": "pressing",
+     "n_dims": 12,
+     "ratio": 0.7719158421349115,
+     "p_one_sided": 0.004699765011749413
+    },
+    "CONCEDED": {
+     "name": "restricting the opponent",
+     "n_dims": 3,
+     "ratio": 0.6452600829095231,
+     "p_one_sided": 0.005149742512874356
+    },
+    "POSS": {
+     "name": "build-up",
+     "n_dims": 8,
+     "ratio": 0.7867034343481827,
+     "p_one_sided": 0.02614869256537173
+    },
+    "PROG": {
+     "name": "chance creation",
+     "n_dims": 10,
+     "ratio": 0.9311716982236706,
+     "p_one_sided": 0.22283885805709713
+    }
+   },
+   "n_configurations": 4608,
+   "dropped_coaches": [
+    "Diego Martínez Penas",
+    "García Pimienta"
+   ]
+  },
+  "Mallorca": {
+   "n_pairs": 8,
+   "coaches": [
+    "David Moyes",
+    "Quique Sánchez Flores",
+    "Graham Potter",
+    "Andoni Iraola",
+    "Julen Lopetegui",
+    "Diego Martínez Penas",
+    "García Pimienta",
+    "Gary O'Neil"
+   ],
+   "obs_l1": 0.3169795581581678,
+   "null_l1": 0.4074126402380036,
+   "ratio": 0.7780307404625288,
+   "p_l1": 0.00039998000099995,
+   "families": {
+    "OUT": {
+     "name": "pressing",
+     "n_dims": 12,
+     "ratio": 0.7559711439671153,
+     "p_one_sided": 0.002449877506124694
+    },
+    "CONCEDED": {
+     "name": "restricting the opponent",
+     "n_dims": 3,
+     "ratio": 0.5995253572556191,
+     "p_one_sided": 4.999750012499375e-05
+    },
+    "POSS": {
+     "name": "build-up",
+     "n_dims": 8,
+     "ratio": 0.8124201359557046,
+     "p_one_sided": 0.05929703514824259
+    },
+    "PROG": {
+     "name": "chance creation",
+     "n_dims": 10,
+     "ratio": 0.874660487355683,
+     "p_one_sided": 0.10709464526773661
+    }
+   },
+   "n_configurations": 18432,
+   "dropped_coaches": [
+    "Jagoba Arrasate"
+   ]
+  },
+  "Osasuna": {
+   "n_pairs": 8,
+   "coaches": [
+    "David Moyes",
+    "Quique Sánchez Flores",
+    "Graham Potter",
+    "Andoni Iraola",
+    "Julen Lopetegui",
+    "Diego Martínez Penas",
+    "García Pimienta",
+    "Gary O'Neil"
+   ],
+   "obs_l1": 0.3169795581581678,
+   "null_l1": 0.4074126402380036,
+   "ratio": 0.7780307404625288,
+   "p_l1": 0.00039998000099995,
+   "families": {
+    "OUT": {
+     "name": "pressing",
+     "n_dims": 12,
+     "ratio": 0.7559711439671153,
+     "p_one_sided": 0.002449877506124694
+    },
+    "CONCEDED": {
+     "name": "restricting the opponent",
+     "n_dims": 3,
+     "ratio": 0.5995253572556191,
+     "p_one_sided": 4.999750012499375e-05
+    },
+    "POSS": {
+     "name": "build-up",
+     "n_dims": 8,
+     "ratio": 0.8124201359557046,
+     "p_one_sided": 0.05929703514824259
+    },
+    "PROG": {
+     "name": "chance creation",
+     "n_dims": 10,
+     "ratio": 0.874660487355683,
+     "p_one_sided": 0.10709464526773661
+    }
+   },
+   "n_configurations": 18432,
+   "dropped_coaches": [
+    "Jagoba Arrasate"
+   ]
+  },
+  "Rayo Vallecano": {
+   "n_pairs": 8,
+   "coaches": [
+    "David Moyes",
+    "Quique Sánchez Flores",
+    "Graham Potter",
+    "Julen Lopetegui",
+    "Jagoba Arrasate",
+    "Diego Martínez Penas",
+    "García Pimienta",
+    "Gary O'Neil"
+   ],
+   "obs_l1": 0.31370586462566263,
+   "null_l1": 0.39801071445935243,
+   "ratio": 0.7881844714954286,
+   "p_l1": 0.0012999350032498376,
+   "families": {
+    "OUT": {
+     "name": "pressing",
+     "n_dims": 12,
+     "ratio": 0.7853814099721985,
+     "p_one_sided": 0.005649717514124294
+    },
+    "CONCEDED": {
+     "name": "restricting the opponent",
+     "n_dims": 3,
+     "ratio": 0.645925025826927,
+     "p_one_sided": 4.999750012499375e-05
+    },
+    "POSS": {
+     "name": "build-up",
+     "n_dims": 8,
+     "ratio": 0.7806324441841902,
+     "p_one_sided": 0.03584820758962052
+    },
+    "PROG": {
+     "name": "chance creation",
+     "n_dims": 10,
+     "ratio": 0.9022707262248201,
+     "p_one_sided": 0.16204189790510473
+    }
+   },
+   "n_configurations": 12288,
+   "dropped_coaches": [
+    "Andoni Iraola"
+   ]
+  },
+  "Sevilla": {
+   "n_pairs": 7,
+   "coaches": [
+    "David Moyes",
+    "Graham Potter",
+    "Andoni Iraola",
+    "Julen Lopetegui",
+    "Jagoba Arrasate",
+    "Diego Martínez Penas",
+    "Gary O'Neil"
+   ],
+   "obs_l1": 0.290206337989506,
+   "null_l1": 0.36796156886149695,
+   "ratio": 0.7886865437807216,
+   "p_l1": 0.0009499525023748813,
+   "families": {
+    "OUT": {
+     "name": "pressing",
+     "n_dims": 12,
+     "ratio": 0.7586697574683395,
+     "p_one_sided": 4.999750012499375e-05
+    },
+    "CONCEDED": {
+     "name": "restricting the opponent",
+     "n_dims": 3,
+     "ratio": 0.6386657797249135,
+     "p_one_sided": 0.00039998000099995
+    },
+    "POSS": {
+     "name": "build-up",
+     "n_dims": 8,
+     "ratio": 0.8136526607789236,
+     "p_one_sided": 0.11559422028898556
+    },
+    "PROG": {
+     "name": "chance creation",
+     "n_dims": 10,
+     "ratio": 0.9129572178830754,
+     "p_one_sided": 0.17164141792910353
+    }
+   },
+   "n_configurations": 2304,
+   "dropped_coaches": [
+    "García Pimienta",
+    "Quique Sánchez Flores"
+   ]
+  },
+  "West Ham United": {
+   "n_pairs": 6,
+   "coaches": [
+    "Quique Sánchez Flores",
+    "Andoni Iraola",
+    "Jagoba Arrasate",
+    "Diego Martínez Penas",
+    "García Pimienta",
+    "Gary O'Neil"
+   ],
+   "obs_l1": 0.30482471862885363,
+   "null_l1": 0.3991059948052508,
+   "ratio": 0.7637688298257636,
+   "p_l1": 0.007549622518874056,
+   "families": {
+    "OUT": {
+     "name": "pressing",
+     "n_dims": 12,
+     "ratio": 0.7333067980624332,
+     "p_one_sided": 0.003249837508124594
+    },
+    "CONCEDED": {
+     "name": "restricting the opponent",
+     "n_dims": 3,
+     "ratio": 0.5398606039664003,
+     "p_one_sided": 4.999750012499375e-05
+    },
+    "POSS": {
+     "name": "build-up",
+     "n_dims": 8,
+     "ratio": 0.8199138211342453,
+     "p_one_sided": 0.11529423528823558
+    },
+    "PROG": {
+     "name": "chance creation",
+     "n_dims": 10,
+     "ratio": 0.891360456312255,
+     "p_one_sided": 0.1488425578721064
+    }
+   },
+   "n_configurations": 576,
+   "dropped_coaches": [
+    "David Moyes",
+    "Graham Potter",
+    "Julen Lopetegui"
+   ]
+  },
+  "Wolverhampton Wanderers": {
+   "n_pairs": 7,
+   "coaches": [
+    "David Moyes",
+    "Quique Sánchez Flores",
+    "Graham Potter",
+    "Andoni Iraola",
+    "Jagoba Arrasate",
+    "Diego Martínez Penas",
+    "García Pimienta"
+   ],
+   "obs_l1": 0.3040698214390948,
+   "null_l1": 0.40651593868458613,
+   "ratio": 0.747989912580085,
+   "p_l1": 0.0019499025048747563,
+   "families": {
+    "OUT": {
+     "name": "pressing",
+     "n_dims": 12,
+     "ratio": 0.7137649350396601,
+     "p_one_sided": 4.999750012499375e-05
+    },
+    "CONCEDED": {
+     "name": "restricting the opponent",
+     "n_dims": 3,
+     "ratio": 0.5373423876570906,
+     "p_one_sided": 4.999750012499375e-05
+    },
+    "POSS": {
+     "name": "build-up",
+     "n_dims": 8,
+     "ratio": 0.8036234312158022,
+     "p_one_sided": 0.06929653517324134
+    },
+    "PROG": {
+     "name": "chance creation",
+     "n_dims": 10,
+     "ratio": 0.8810482697877797,
+     "p_one_sided": 0.13554322283885806
+    }
+   },
+   "n_configurations": 3072,
+   "dropped_coaches": [
+    "Gary O'Neil",
+    "Julen Lopetegui"
+   ]
+  }
+ },
+ "loco_portability_summary": {
+  "max_p": {
+   "club": "Getafe",
+   "value": 0.011249437528123594,
+   "n": 8
+  },
+  "max_ratio": {
+   "club": "Everton",
+   "value": 0.8111209593248694,
+   "n": 8
+  },
+  "all_ratio_below_1": true,
+  "all_p_below_0_05": true,
+  "p_range": [
+   4.999750012499375e-05,
+   0.011249437528123594
+  ],
+  "ratio_range": [
+   0.747989912580085,
+   0.8111209593248694
+  ],
+  "families": {
+   "OUT": {
+    "name": "pressing",
+    "p_max": 0.015799210039498024,
+    "p_max_club": "Everton",
+    "ratio_range": [
+     0.7137649350396601,
+     0.808517831736349
+    ],
+    "clubs_with_p_ge_0_05": []
+   },
+   "CONCEDED": {
+    "name": "restricting the opponent",
+    "p_max": 0.006899655017249137,
+    "p_max_club": "Espanyol",
+    "ratio_range": [
+     0.5373423876570906,
+     0.645925025826927
+    ],
+    "clubs_with_p_ge_0_05": []
+   },
+   "POSS": {
+    "name": "build-up",
+    "p_max": 0.12834358282085895,
+    "p_max_club": "Getafe",
+    "ratio_range": [
+     0.7767425858379127,
+     0.8449101998608299
+    ],
+    "clubs_with_p_ge_0_05": [
+     "Chelsea",
+     "Espanyol",
+     "Everton",
+     "Getafe",
+     "Mallorca",
+     "Osasuna",
+     "Sevilla",
+     "West Ham United",
+     "Wolverhampton Wanderers"
+    ]
+   },
+   "PROG": {
+    "name": "chance creation",
+    "p_max": 0.22283885805709713,
+    "p_max_club": "Las Palmas",
+    "ratio_range": [
+     0.8661280016498238,
+     0.9311716982236706
+    ],
+    "clubs_with_p_ge_0_05": [
+     "AFC Bournemouth",
+     "Chelsea",
+     "Espanyol",
+     "Everton",
+     "Getafe",
+     "Las Palmas",
+     "Mallorca",
+     "Osasuna",
+     "Rayo Vallecano",
+     "Sevilla",
+     "West Ham United",
+     "Wolverhampton Wanderers"
+    ]
+   }
+  },
+  "west_ham": {
+   "n_pairs": 6,
+   "coaches": [
+    "Quique Sánchez Flores",
+    "Andoni Iraola",
+    "Jagoba Arrasate",
+    "Diego Martínez Penas",
+    "García Pimienta",
+    "Gary O'Neil"
+   ],
+   "obs_l1": 0.30482471862885363,
+   "null_l1": 0.3991059948052508,
+   "ratio": 0.7637688298257636,
+   "p_l1": 0.007549622518874056,
+   "families": {
+    "OUT": {
+     "name": "pressing",
+     "n_dims": 12,
+     "ratio": 0.7333067980624332,
+     "p_one_sided": 0.003249837508124594
+    },
+    "CONCEDED": {
+     "name": "restricting the opponent",
+     "n_dims": 3,
+     "ratio": 0.5398606039664003,
+     "p_one_sided": 4.999750012499375e-05
+    },
+    "POSS": {
+     "name": "build-up",
+     "n_dims": 8,
+     "ratio": 0.8199138211342453,
+     "p_one_sided": 0.11529423528823558
+    },
+    "PROG": {
+     "name": "chance creation",
+     "n_dims": 10,
+     "ratio": 0.891360456312255,
+     "p_one_sided": 0.1488425578721064
+    }
+   },
+   "n_configurations": 576,
+   "dropped_coaches": [
+    "David Moyes",
+    "Graham Potter",
+    "Julen Lopetegui"
+   ]
+  }
+ },
+ "loco_appointments": {
+  "AFC Bournemouth": {
+   "n_appointments": 5,
+   "appointments": [
+    "David Moyes (West Ham United to Everton)",
+    "Graham Potter (Chelsea to West Ham United)",
+    "Julen Lopetegui (Wolverhampton Wanderers to West Ham United)",
+    "Jagoba Arrasate (Osasuna to Mallorca)",
+    "García Pimienta (Las Palmas to Sevilla)"
+   ],
+   "lam": 0.4577739336220709,
+   "lam_ci95": [
+    0.32069393306828836,
+    0.578962466049158
+   ],
+   "n_derangements": 44,
+   "lam_null_mean": 0.3171306000378214,
+   "lam_null_max": 0.4344376057716358,
+   "lam_share_null_at_or_above_own": 0.0,
+   "card_error": 0.11565010616865035,
+   "card_null_mean": 0.1846394898634636,
+   "card_null_min": 0.13855008093445892,
+   "card_share_null_at_or_below_own": 0.0,
+   "keep_predecessor": 0.17158644554486852,
+   "import_coach": 0.1938952887908795,
+   "shrink_half": 0.145239833118629,
+   "dropped": [
+    "Andoni Iraola (Rayo Vallecano to AFC Bournemouth)",
+    "Gary O'Neil (AFC Bournemouth to Wolverhampton Wanderers)"
+   ]
+  },
+  "Chelsea": {
+   "n_appointments": 6,
+   "appointments": [
+    "David Moyes (West Ham United to Everton)",
+    "Andoni Iraola (Rayo Vallecano to AFC Bournemouth)",
+    "Julen Lopetegui (Wolverhampton Wanderers to West Ham United)",
+    "Jagoba Arrasate (Osasuna to Mallorca)",
+    "García Pimienta (Las Palmas to Sevilla)",
+    "Gary O'Neil (AFC Bournemouth to Wolverhampton Wanderers)"
+   ],
+   "lam": 0.5057569544617735,
+   "lam_ci95": [
+    0.3947234206395365,
+    0.5695898557006495
+   ],
+   "n_derangements": 265,
+   "lam_null_mean": 0.2688429152021704,
+   "lam_null_max": 0.40771547902448624,
+   "lam_share_null_at_or_above_own": 0.0,
+   "card_error": 0.1194673307423421,
+   "card_null_mean": 0.20962715288441175,
+   "card_null_min": 0.14455471609132808,
+   "card_share_null_at_or_below_own": 0.0,
+   "keep_predecessor": 0.21018536194343604,
+   "import_coach": 0.1812590726948439,
+   "shrink_half": 0.16969721683134634,
+   "dropped": [
+    "Graham Potter (Chelsea to West Ham United)"
+   ]
+  },
+  "Everton": {
+   "n_appointments": 6,
+   "appointments": [
+    "Graham Potter (Chelsea to West Ham United)",
+    "Andoni Iraola (Rayo Vallecano to AFC Bournemouth)",
+    "Julen Lopetegui (Wolverhampton Wanderers to West Ham United)",
+    "Jagoba Arrasate (Osasuna to Mallorca)",
+    "García Pimienta (Las Palmas to Sevilla)",
+    "Gary O'Neil (AFC Bournemouth to Wolverhampton Wanderers)"
+   ],
+   "lam": 0.4721684022959503,
+   "lam_ci95": [
+    0.3549364195049374,
+    0.5613391811462607
+   ],
+   "n_derangements": 265,
+   "lam_null_mean": 0.331283237885995,
+   "lam_null_max": 0.42784458991371516,
+   "lam_share_null_at_or_above_own": 0.0,
+   "card_error": 0.12347347136359767,
+   "card_null_mean": 0.1834665459463939,
+   "card_null_min": 0.1344296572185273,
+   "card_share_null_at_or_below_own": 0.0,
+   "keep_predecessor": 0.20277659911491516,
+   "import_coach": 0.2044692055872367,
+   "shrink_half": 0.15497676826762916,
+   "dropped": [
+    "David Moyes (West Ham United to Everton)"
+   ]
+  },
+  "Las Palmas": {
+   "n_appointments": 6,
+   "appointments": [
+    "David Moyes (West Ham United to Everton)",
+    "Graham Potter (Chelsea to West Ham United)",
+    "Andoni Iraola (Rayo Vallecano to AFC Bournemouth)",
+    "Julen Lopetegui (Wolverhampton Wanderers to West Ham United)",
+    "Jagoba Arrasate (Osasuna to Mallorca)",
+    "Gary O'Neil (AFC Bournemouth to Wolverhampton Wanderers)"
+   ],
+   "lam": 0.42986235764965336,
+   "lam_ci95": [
+    0.33747283734739814,
+    0.530540142465459
+   ],
+   "n_derangements": 265,
+   "lam_null_mean": 0.28633686692868543,
+   "lam_null_max": 0.38823346941437337,
+   "lam_share_null_at_or_above_own": 0.0,
+   "card_error": 0.11185233375485826,
+   "card_null_mean": 0.16910574268983547,
+   "card_null_min": 0.1139124298616503,
+   "card_share_null_at_or_below_own": 0.0,
+   "keep_predecessor": 0.1666027180659543,
+   "import_coach": 0.20581923906771757,
+   "shrink_half": 0.13283870636698233,
+   "dropped": [
+    "García Pimienta (Las Palmas to Sevilla)"
+   ]
+  },
+  "Mallorca": {
+   "n_appointments": 6,
+   "appointments": [
+    "David Moyes (West Ham United to Everton)",
+    "Graham Potter (Chelsea to West Ham United)",
+    "Andoni Iraola (Rayo Vallecano to AFC Bournemouth)",
+    "Julen Lopetegui (Wolverhampton Wanderers to West Ham United)",
+    "García Pimienta (Las Palmas to Sevilla)",
+    "Gary O'Neil (AFC Bournemouth to Wolverhampton Wanderers)"
+   ],
+   "lam": 0.45579980293463424,
+   "lam_ci95": [
+    0.33925925501914955,
+    0.542184646344456
+   ],
+   "n_derangements": 265,
+   "lam_null_mean": 0.27035734195963934,
+   "lam_null_max": 0.40895386785834864,
+   "lam_share_null_at_or_above_own": 0.0,
+   "card_error": 0.12914786413498058,
+   "card_null_mean": 0.20971443298690767,
+   "card_null_min": 0.14050261177090503,
+   "card_share_null_at_or_below_own": 0.0,
+   "keep_predecessor": 0.19306877688756827,
+   "import_coach": 0.2263376944237311,
+   "shrink_half": 0.17299783141261024,
+   "dropped": [
+    "Jagoba Arrasate (Osasuna to Mallorca)"
+   ]
+  },
+  "Osasuna": {
+   "n_appointments": 6,
+   "appointments": [
+    "David Moyes (West Ham United to Everton)",
+    "Graham Potter (Chelsea to West Ham United)",
+    "Andoni Iraola (Rayo Vallecano to AFC Bournemouth)",
+    "Julen Lopetegui (Wolverhampton Wanderers to West Ham United)",
+    "García Pimienta (Las Palmas to Sevilla)",
+    "Gary O'Neil (AFC Bournemouth to Wolverhampton Wanderers)"
+   ],
+   "lam": 0.45579980293463424,
+   "lam_ci95": [
+    0.33925925501914955,
+    0.542184646344456
+   ],
+   "n_derangements": 265,
+   "lam_null_mean": 0.27035734195963934,
+   "lam_null_max": 0.40895386785834864,
+   "lam_share_null_at_or_above_own": 0.0,
+   "card_error": 0.12914786413498058,
+   "card_null_mean": 0.20971443298690767,
+   "card_null_min": 0.14050261177090503,
+   "card_share_null_at_or_below_own": 0.0,
+   "keep_predecessor": 0.19306877688756827,
+   "import_coach": 0.2263376944237311,
+   "shrink_half": 0.17299783141261024,
+   "dropped": [
+    "Jagoba Arrasate (Osasuna to Mallorca)"
+   ]
+  },
+  "Rayo Vallecano": {
+   "n_appointments": 6,
+   "appointments": [
+    "David Moyes (West Ham United to Everton)",
+    "Graham Potter (Chelsea to West Ham United)",
+    "Julen Lopetegui (Wolverhampton Wanderers to West Ham United)",
+    "Jagoba Arrasate (Osasuna to Mallorca)",
+    "García Pimienta (Las Palmas to Sevilla)",
+    "Gary O'Neil (AFC Bournemouth to Wolverhampton Wanderers)"
+   ],
+   "lam": 0.4547009057410977,
+   "lam_ci95": [
+    0.3347421234585006,
+    0.5598078471479647
+   ],
+   "n_derangements": 265,
+   "lam_null_mean": 0.3029745057058951,
+   "lam_null_max": 0.44821648067548053,
+   "lam_share_null_at_or_above_own": 0.0,
+   "card_error": 0.13013389070301917,
+   "card_null_mean": 0.1905442812670277,
+   "card_null_min": 0.14486560045161959,
+   "card_share_null_at_or_below_own": 0.0,
+   "keep_predecessor": 0.17653855207403804,
+   "import_coach": 0.20802373611689573,
+   "shrink_half": 0.15421952508704784,
+   "dropped": [
+    "Andoni Iraola (Rayo Vallecano to AFC Bournemouth)"
+   ]
+  },
+  "Sevilla": {
+   "n_appointments": 6,
+   "appointments": [
+    "David Moyes (West Ham United to Everton)",
+    "Graham Potter (Chelsea to West Ham United)",
+    "Andoni Iraola (Rayo Vallecano to AFC Bournemouth)",
+    "Julen Lopetegui (Wolverhampton Wanderers to West Ham United)",
+    "Jagoba Arrasate (Osasuna to Mallorca)",
+    "Gary O'Neil (AFC Bournemouth to Wolverhampton Wanderers)"
+   ],
+   "lam": 0.42986235764965336,
+   "lam_ci95": [
+    0.33747283734739814,
+    0.530540142465459
+   ],
+   "n_derangements": 265,
+   "lam_null_mean": 0.28633686692868543,
+   "lam_null_max": 0.38823346941437337,
+   "lam_share_null_at_or_above_own": 0.0,
+   "card_error": 0.11185233375485826,
+   "card_null_mean": 0.16910574268983547,
+   "card_null_min": 0.1139124298616503,
+   "card_share_null_at_or_below_own": 0.0,
+   "keep_predecessor": 0.1666027180659543,
+   "import_coach": 0.20581923906771757,
+   "shrink_half": 0.13283870636698233,
+   "dropped": [
+    "García Pimienta (Las Palmas to Sevilla)"
+   ]
+  },
+  "West Ham United": {
+   "n_appointments": 4,
+   "appointments": [
+    "Andoni Iraola (Rayo Vallecano to AFC Bournemouth)",
+    "Jagoba Arrasate (Osasuna to Mallorca)",
+    "García Pimienta (Las Palmas to Sevilla)",
+    "Gary O'Neil (AFC Bournemouth to Wolverhampton Wanderers)"
+   ],
+   "lam": 0.5513435242934431,
+   "lam_ci95": [
+    0.4767959319646258,
+    0.5927920591141717
+   ],
+   "n_derangements": 9,
+   "lam_null_mean": 0.29274364499379746,
+   "lam_null_max": 0.35246033632687696,
+   "lam_share_null_at_or_above_own": 0.0,
+   "card_error": 0.13001122628570871,
+   "card_null_mean": 0.2274098339611586,
+   "card_null_min": 0.18965295816452118,
+   "card_share_null_at_or_below_own": 0.0,
+   "keep_predecessor": 0.2600547222086624,
+   "import_coach": 0.16652906803495726,
+   "shrink_half": 0.185932484054379,
+   "dropped": [
+    "David Moyes (West Ham United to Everton)",
+    "Graham Potter (Chelsea to West Ham United)",
+    "Julen Lopetegui (Wolverhampton Wanderers to West Ham United)"
+   ]
+  },
+  "Wolverhampton Wanderers": {
+   "n_appointments": 5,
+   "appointments": [
+    "David Moyes (West Ham United to Everton)",
+    "Graham Potter (Chelsea to West Ham United)",
+    "Andoni Iraola (Rayo Vallecano to AFC Bournemouth)",
+    "Jagoba Arrasate (Osasuna to Mallorca)",
+    "García Pimienta (Las Palmas to Sevilla)"
+   ],
+   "lam": 0.49972173627171446,
+   "lam_ci95": [
+    0.39113795010804575,
+    0.5844984278365868
+   ],
+   "n_derangements": 44,
+   "lam_null_mean": 0.3041134168217959,
+   "lam_null_max": 0.38425000301810025,
+   "lam_share_null_at_or_above_own": 0.0,
+   "card_error": 0.11120900560314917,
+   "card_null_mean": 0.19786201959935001,
+   "card_null_min": 0.14409286516077718,
+   "card_share_null_at_or_below_own": 0.0,
+   "keep_predecessor": 0.21305361905694825,
+   "import_coach": 0.1784207015457962,
+   "shrink_half": 0.15997338527066637,
+   "dropped": [
+    "Julen Lopetegui (Wolverhampton Wanderers to West Ham United)",
+    "Gary O'Neil (AFC Bournemouth to Wolverhampton Wanderers)"
+   ]
+  }
+ },
+ "loco_appointments_summary": {
+  "min_lam": {
+   "club": "Las Palmas",
+   "value": 0.42986235764965336,
+   "n": 6
+  },
+  "min_ci_lower": {
+   "club": "AFC Bournemouth",
+   "value": 0.32069393306828836,
+   "n": 5
+  },
+  "max_lam_share_null_at_or_above_own": {
+   "club": "AFC Bournemouth",
+   "value": 0.0,
+   "n": 5
+  },
+  "max_card_error": {
+   "club": "Rayo Vallecano",
+   "value": 0.13013389070301917,
+   "n": 6
+  },
+  "max_card_share_null_at_or_below_own": {
+   "club": "AFC Bournemouth",
+   "value": 0.0,
+   "n": 5
+  },
+  "own_first_on_lam_everywhere": true,
+  "own_first_on_card_error_everywhere": true,
+  "lam_range": [
+   0.42986235764965336,
+   0.5513435242934431
+  ],
+  "lam_all_within_full_ci": true,
+  "ci_lower_above_own_null_mean_everywhere": true,
+  "card_error_range": [
+   0.11120900560314917,
+   0.13013389070301917
+  ],
+  "west_ham": {
+   "n_appointments": 4,
+   "appointments": [
+    "Andoni Iraola (Rayo Vallecano to AFC Bournemouth)",
+    "Jagoba Arrasate (Osasuna to Mallorca)",
+    "García Pimienta (Las Palmas to Sevilla)",
+    "Gary O'Neil (AFC Bournemouth to Wolverhampton Wanderers)"
+   ],
+   "lam": 0.5513435242934431,
+   "lam_ci95": [
+    0.4767959319646258,
+    0.5927920591141717
+   ],
+   "n_derangements": 9,
+   "lam_null_mean": 0.29274364499379746,
+   "lam_null_max": 0.35246033632687696,
+   "lam_share_null_at_or_above_own": 0.0,
+   "card_error": 0.13001122628570871,
+   "card_null_mean": 0.2274098339611586,
+   "card_null_min": 0.18965295816452118,
+   "card_share_null_at_or_below_own": 0.0,
+   "keep_predecessor": 0.2600547222086624,
+   "import_coach": 0.16652906803495726,
+   "shrink_half": 0.185932484054379,
+   "dropped": [
+    "David Moyes (West Ham United to Everton)",
+    "Graham Potter (Chelsea to West Ham United)",
+    "Julen Lopetegui (Wolverhampton Wanderers to West Ham United)"
+   ]
+  }
+ },
+ "club_bootstrap": {
+  "ratio": {
+   "point": 0.784345940994283,
+   "analytic_null_l1": 0.39118583075645585,
+   "monte_carlo_null_l1": 0.391329136960106,
+   "per_pair": {
+    "coach": [
+     "David Moyes",
+     "Quique Sánchez Flores",
+     "Graham Potter",
+     "Andoni Iraola",
+     "Julen Lopetegui",
+     "Jagoba Arrasate",
+     "Diego Martínez Penas",
+     "García Pimienta",
+     "Gary O'Neil"
+    ],
+    "obs": [
+     0.16168858455207788,
+     0.37009704804723775,
+     0.4411926927614863,
+     0.25177824974942364,
+     0.3295955776680385,
+     0.22558870148938168,
+     0.31825972069311126,
+     0.35988375278094475,
+     0.3033408390130226
+    ],
+    "null": [
+     0.3167595028046777,
+     0.5192380931536692,
+     0.4907061544598178,
+     0.3350728976753116,
+     0.3183234275039828,
+     0.26033517530005,
+     0.49943356944626915,
+     0.4241653463513999,
+     0.35663831011292463
+    ]
+   },
+   "two_way_by_club": {
+    "n_clubs": 12,
+    "n_draws": 20000,
+    "n_discarded_all_zero": 184,
+    "ci95": [
+     0.6372413473246731,
+     0.9136194270196949
+    ],
+    "median": 0.7828717015545053,
+    "median_units_with_positive_weight": 4.0,
+    "weight_var_by_unit": [
+     2.1904579975000003,
+     2.2656873600000003,
+     2.1537269375,
+     2.1410852774999998,
+     2.2027511775,
+     2.16649431,
+     2.16871296,
+     2.1897693974999997,
+     2.19936384
+    ],
+    "posthoc": {
+     "share_valid_draws_with_1_unit": 0.058185304804198625,
+     "share_valid_draws_with_at_most_2_units": 0.20599515542995558,
+     "weight_mean_by_unit": [
+      0.92005,
+      0.9292,
+      0.92175,
+      0.92085,
+      0.92385,
+      0.9163,
+      0.9052,
+      0.91645,
+      0.9204
+     ],
+     "weight_rel_var_by_unit": [
+      2.587688945708616,
+      2.6241072403109595,
+      2.534920522475813,
+      2.524969754859112,
+      2.580848525423713,
+      2.5803711620868124,
+      2.646750380625986,
+      2.6072389229872703,
+      2.5962341638208435
+     ],
+     "unit_bootstrap_weight_var": 0.8888888888888888,
+     "arrasate_weight_mean": 0.9163,
+     "arrasate_weight_rel_var": 2.5803711620868124,
+     "conservative_factor_rel_var": 2.902917557347664,
+     "single_unit_values_min_max": [
+      0.5104458844026515,
+      1.035410997715255
+     ],
+     "ci_ends_nearest_single_unit": [
+      [
+       "Diego Martínez Penas",
+       0.6372413473246731,
+       0.0
+      ],
+      [
+       "Graham Potter",
+       0.8990975327121438,
+       0.01452189430755113
+      ]
+     ]
+    },
+    "arrasate_weight_var": 2.16649431,
+    "share_at_or_above_1": 0.001463463867581752
+   },
+   "by_pair": {
+    "n_units": 9,
+    "n_draws": 20000,
+    "ci95": [
+     0.6955324047267103,
+     0.8733864787941019
+    ],
+    "median": 0.7849070036913655
+   }
+  },
+  "lam": {
+   "point": 0.4699634683708881,
+   "two_way_by_club": {
+    "n_clubs": 10,
+    "n_draws": 20000,
+    "n_discarded_all_zero": 484,
+    "ci95": [
+     0.31956903661720343,
+     0.6321032240390326
+    ],
+    "median": 0.48388744582814136,
+    "median_units_with_positive_weight": 3.0,
+    "weight_var_by_unit": [
+     2.0307819375,
+     1.9871047899999998,
+     2.0479144974999994,
+     2.0189765775,
+     2.0761665774999996,
+     2.08156224,
+     2.1561535774999996
+    ],
+    "posthoc": {
+     "share_valid_draws_with_1_unit": 0.11918425906948145,
+     "share_valid_draws_with_at_most_2_units": 0.3869133019061283,
+     "weight_mean_by_unit": [
+      0.90425,
+      0.8961,
+      0.89495,
+      0.89815,
+      0.91065,
+      0.9076,
+      0.92065
+     ],
+     "weight_rel_var_by_unit": [
+      2.483626340120139,
+      2.474615994284698,
+      2.5569031352808578,
+      2.502842564519969,
+      2.5035669605465913,
+      2.526971981956976,
+      2.543844594270925
+     ],
+     "unit_bootstrap_weight_var": 0.8571428571428571,
+     "arrasate_weight_mean": 0.91065,
+     "arrasate_weight_rel_var": 2.5035669605465913,
+     "conservative_factor_rel_var": 2.9208281206376903,
+     "single_unit_values_min_max": [
+      0.2625326044224022,
+      0.6321032240390326
+     ],
+     "ci_ends_nearest_single_unit": [
+      [
+       "Graham Potter (Chelsea to West Ham United)",
+       0.32890332396202365,
+       0.009334287344820225
+      ],
+      [
+       "Jagoba Arrasate (Osasuna to Mallorca)",
+       0.6321032240390326,
+       0.0
+      ]
+     ]
+    },
+    "arrasate_weight_var": 2.0761665774999996,
+    "share_at_or_below_0_2948": 0.004355400696864111
+   },
+   "by_appointment": {
+    "ci95": [
+     0.36191968741402547,
+     0.5547359091596378
+    ],
+    "source": "halfway_ruler.json, reproduced"
+   }
+  }
+ },
+ "deviations": [
+  "Part 3 of the plan says that when neither club of a unit appears elsewhere, the variance of the two-way resampling weights is about 3 and that of resampling units about 1; this treats the number of times each club is drawn as independent Poisson counts. The counts are in fact multinomial. Arrasate's weight variance is 2.17 for the main ratio and 2.08 for λ, with weight means of 0.92 and 0.91 and relative variances (variance over the squared mean) of 2.58 and 2.50, against 0.89 and 0.86 when units are resampled, so by relative variance the two-way resampling is about 2.9 and 2.9 times as conservative, in line with the plan's statement of about three times, although the raw variance is not 3.",
+  "After the results were seen, the descriptive quantities posthoc were added (the share of draws left with only one or two units, weight means and relative variances, the values of single units, and the single unit nearest each end of an interval). They are not a new test and change no number of the plan. The ends of the two-way resampling intervals lie very close to values of single units, the lower end of the main ratio at 0.6372 against 0.6372 for the pair of Diego Martínez Penas, and the upper end of λ at 0.6321 against 0.6321 for Jagoba Arrasate (Osasuna to Mallorca), because many valid draws keep only one unit.",
+  "The seven runs leaving out one club that remove only one coach differ from portability_loo.json only in the seed (20260831 throughout here, 20260900 plus the run number there); leaving out Getafe (which removes only Sánchez Flores) gives p = 0.0112 here and 0.0102 there, a difference due to Monte Carlo error."
+ ]
+}

@@ -1,0 +1,97 @@
+{
+  "note": "Each family is shown by the measure most correlated with the family mean at the spell level; units are raw values per match; the card for a single measure is the midpoint of the two spell means.",
+  "representative": {
+    "OUT": "team_match_aggression",
+    "CONCEDED": "team_match_op_passes_conceded",
+    "POSS": "team_match_passes",
+    "PROG": "team_match_passes_inside_box"
+  },
+  "cards": {
+    "Angelos Postecoglou": {
+      "club": "Nottingham Forest",
+      "from_club": "Tottenham Hotspur",
+      "predecessor": "Nuno Espírito Santo",
+      "n_new": 4,
+      "rows": {
+        "OUT": {
+          "metric": "team_match_aggression",
+          "before": 0.1912981759502492,
+          "coach_last_team": 0.2538163879896852,
+          "card": 0.2225572819699672,
+          "observed": 0.25194426121071717
+        },
+        "CONCEDED": {
+          "metric": "team_match_op_passes_conceded",
+          "before": 506.03389830508473,
+          "coach_last_team": 364.89473684210526,
+          "card": 435.464317573595,
+          "observed": 406.75
+        },
+        "POSS": {
+          "metric": "team_match_passes",
+          "before": 386.93220338983053,
+          "coach_last_team": 568.3684210526316,
+          "card": 477.65031222123105,
+          "observed": 563.75
+        },
+        "PROG": {
+          "metric": "team_match_passes_inside_box",
+          "before": 2.5254237288135593,
+          "coach_last_team": 4.592105263157895,
+          "card": 3.558764495985727,
+          "observed": 1.5
+        }
+      }
+    },
+    "Thomas Frank": {
+      "club": "Tottenham Hotspur",
+      "from_club": "Brentford",
+      "predecessor": "Ange Postecoglou",
+      "n_new": 7,
+      "rows": {
+        "OUT": {
+          "metric": "team_match_aggression",
+          "before": 0.2538163879896852,
+          "coach_last_team": 0.18933585634075129,
+          "card": 0.22157612216521824,
+          "observed": 0.27020399842632264
+        },
+        "CONCEDED": {
+          "metric": "team_match_op_passes_conceded",
+          "before": 364.89473684210526,
+          "coach_last_team": 469.2368421052632,
+          "card": 417.0657894736842,
+          "observed": 357.42857142857144
+        },
+        "POSS": {
+          "metric": "team_match_passes",
+          "before": 568.3684210526316,
+          "coach_last_team": 426.5701754385965,
+          "card": 497.469298245614,
+          "observed": 504.14285714285717
+        },
+        "PROG": {
+          "metric": "team_match_passes_inside_box",
+          "before": 4.592105263157895,
+          "coach_last_team": 3.2280701754385963,
+          "card": 3.9100877192982457,
+          "observed": 3.857142857142857
+        }
+      }
+    }
+  },
+  "early_reading": {
+    "mean_percentile_7": {
+      "3": 0.7079150579150578,
+      "5": 0.7527027027027027,
+      "10": 0.8211711711711711
+    },
+    "n_above_90": {
+      "3": 2,
+      "5": 2,
+      "10": 2
+    },
+    "n_75_to_90_at_10": 2,
+    "n_below_75_at_10": 3
+  }
+}

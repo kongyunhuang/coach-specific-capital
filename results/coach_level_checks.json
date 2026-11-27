@@ -1,0 +1,93 @@
+{
+ "coaches": [
+  {
+   "coach": "David Moyes",
+   "obs": 0.16168858455207788,
+   "mean_replacement": 0.3167595028046777,
+   "closer": true
+  },
+  {
+   "coach": "Quique Sánchez Flores",
+   "obs": 0.3700970480472377,
+   "mean_replacement": 0.5192380931536691,
+   "closer": true
+  },
+  {
+   "coach": "Graham Potter",
+   "obs": 0.44119269276148637,
+   "mean_replacement": 0.4907061544598178,
+   "closer": true
+  },
+  {
+   "coach": "Andoni Iraola",
+   "obs": 0.25177824974942364,
+   "mean_replacement": 0.3350728976753115,
+   "closer": true
+  },
+  {
+   "coach": "Julen Lopetegui",
+   "obs": 0.32959557766803854,
+   "mean_replacement": 0.3183234275039828,
+   "closer": false
+  },
+  {
+   "coach": "Jagoba Arrasate",
+   "obs": 0.22558870148938168,
+   "mean_replacement": 0.26033517530004996,
+   "closer": true
+  },
+  {
+   "coach": "Diego Martínez Penas",
+   "obs": 0.3182597206931112,
+   "mean_replacement": 0.4994335694462691,
+   "closer": true
+  },
+  {
+   "coach": "García Pimienta",
+   "obs": 0.35988375278094487,
+   "mean_replacement": 0.4241653463513999,
+   "closer": true
+  },
+  {
+   "coach": "Gary O'Neil",
+   "obs": 0.30334083901302256,
+   "mean_replacement": 0.3566383101129245,
+   "closer": true
+  }
+ ],
+ "n_closer_than_mean": 8,
+ "sign_test_p_one_sided": 0.01953125,
+ "lam": 0.4699634683708881,
+ "lam_leave_one_out": [
+  {
+   "left_out": "David Moyes",
+   "lam": 0.4721684022959503
+  },
+  {
+   "left_out": "Graham Potter",
+   "lam": 0.5057569544617735
+  },
+  {
+   "left_out": "Andoni Iraola",
+   "lam": 0.4547009057410977
+  },
+  {
+   "left_out": "Julen Lopetegui",
+   "lam": 0.4928492304156868
+  },
+  {
+   "left_out": "Jagoba Arrasate",
+   "lam": 0.45579980293463424
+  },
+  {
+   "left_out": "García Pimienta",
+   "lam": 0.42986235764965336
+  },
+  {
+   "left_out": "Gary O'Neil",
+   "lam": 0.47386261903207133
+  }
+ ],
+ "lam_loo_min": 0.42986235764965336,
+ "lam_loo_max": 0.5057569544617735
+}

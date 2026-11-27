@@ -1,0 +1,43 @@
+{
+  "note": "Analysis plan in plans/card_coarse_measures.md",
+  "n_appointments": 7,
+  "full_33": {
+    "keep": 0.19315143268000606,
+    "import_coach": 0.20135877700204374,
+    "equal_blend": 0.12115698206310092,
+    "shrink_half": 0.15737849183277222,
+    "G": 0.23015540019381853,
+    "direction_correct": 25,
+    "direction_mean_reversion": 20,
+    "placebo_mean": 0.19357198552639157,
+    "placebo_min": 0.12808657242999014,
+    "n_placebo_le_real": 0
+  },
+  "coarse_4": {
+    "keep": 0.30750403335498605,
+    "import_coach": 0.3334694615890302,
+    "equal_blend": 0.2566017388174056,
+    "shrink_half": 0.23505962869596725,
+    "G": -0.09164529970946877,
+    "direction_correct": 20,
+    "direction_mean_reversion": 21,
+    "placebo_mean": 0.27820534903212835,
+    "placebo_min": 0.22661047118447855,
+    "n_placebo_le_real": 204
+  },
+  "reading": "the gain largely disappears",
+  "one_per_family": {
+    "n_draws": 2000,
+    "G_median": 0.06710405704959421,
+    "G_p05": -0.09383933481503225,
+    "G_p95": 0.23011010891780437,
+    "share_positive": 0.7725,
+    "share_at_least_full": 0.05
+  },
+  "coarse_vs_family_corr": {
+    "OUT": 0.560971483830038,
+    "CONCEDED": 0.5877411322001519,
+    "POSS": 0.6602457095521249,
+    "PROG": 0.6581138720819305
+  }
+}

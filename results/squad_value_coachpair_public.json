@@ -1,0 +1,191 @@
+{
+ "note": "A post hoc check. The plans (plans/public_replication.md, plans/squad_value_strength.md) do not include it, and it was run after their results were known.",
+ "generated_by": "code/squad_value_coachpair_public.py",
+ "seed": 20261115,
+ "n_perm": 20000,
+ "method": "As analysis one of public_replication.py. Spells of at least 15 matches; two spells of one coach that are consecutive by start date and at different clubs form a pair; each permutation replaces one side of every pair by a randomly chosen spell of at least 15 matches at the same club under another coach; the distance is the absolute difference of the spell means, averaged over pairs and, for all four measures together, then over the four; the one-sided p is the number of permutations whose distance is no larger than the observed one plus one, divided by the number of permutations plus one.",
+ "residualization": "As in squad_value_strength_public.py. In each league-season and for each measure, the standardized match values are regressed by least squares with an intercept on the club-season's squad value S (column S of squad_value_club_season.csv) and replaced by the residuals, without standardizing again; spell means are taken over the residuals.",
+ "reproduction": {
+  "passed": true,
+  "tolerance": 1e-12,
+  "reference": "portability in results/public_replication.json",
+  "differences": []
+ },
+ "residualization_check": {
+  "r2_this_script": {
+   "press": 0.05266526967831808,
+   "conceded": 0.053915302586794445,
+   "retention": 0.1373848793326008,
+   "progression": 0.178752621369474
+  },
+  "r2_squad_value_strength_public": {
+   "press": 0.05266526967831808,
+   "conceded": 0.053915302586794445,
+   "retention": 0.1373848793326008,
+   "progression": 0.178752621369474
+  },
+  "passed": true
+ },
+ "raw": {
+  "n_pairs": 128,
+  "n_coaches": 95,
+  "n_pairs_with_alternatives": 126,
+  "obs_l1": 0.32572107547104734,
+  "null_l1": 0.35664227965151063,
+  "p_l1": 0.0007499625018749063,
+  "dims": {
+   "press": {
+    "obs": 0.2895387209776644,
+    "null": 0.3410120363606833,
+    "ratio": 0.8490571889123106,
+    "p": 0.0012499375031248437
+   },
+   "conceded": {
+    "obs": 0.2512646888232666,
+    "null": 0.27756321992553373,
+    "ratio": 0.9052521039735644,
+    "p": 0.019099045047747613
+   },
+   "retention": {
+    "obs": 0.38291312345974793,
+    "null": 0.4059724517145893,
+    "ratio": 0.9431997709266915,
+    "p": 0.11874406279686016
+   },
+   "progression": {
+    "obs": 0.37916776862351054,
+    "null": 0.4020214106052363,
+    "ratio": 0.9431531719981779,
+    "p": 0.07429628518574072
+   }
+  },
+  "two_by_two": {
+   "same_coach_diff_club": 0.32572107547104734,
+   "consecutive_coaches_same_club": 0.2525066099416827,
+   "n_consecutive": 253,
+   "diff_coach_diff_club_null": 0.35664227965151063
+  }
+ },
+ "residualized": {
+  "n_pairs": 128,
+  "n_coaches": 95,
+  "n_pairs_with_alternatives": 126,
+  "obs_l1": 0.2762768846390465,
+  "null_l1": 0.3080522631880932,
+  "p_l1": 4.999750012499375e-05,
+  "dims": {
+   "press": {
+    "obs": 0.2521181085148057,
+    "null": 0.30583697572374496,
+    "ratio": 0.8243545696794289,
+    "p": 0.00034998250087495624
+   },
+   "conceded": {
+    "obs": 0.2283914256696976,
+    "null": 0.24955697663992168,
+    "ratio": 0.9151875004449856,
+    "p": 0.0375981200939953
+   },
+   "retention": {
+    "obs": 0.3256011107322171,
+    "null": 0.35202964320412294,
+    "ratio": 0.9249252641585601,
+    "p": 0.06739663016849158
+   },
+   "progression": {
+    "obs": 0.2989968936394656,
+    "null": 0.32478545718458324,
+    "ratio": 0.9205981580312526,
+    "p": 0.055347232638368084
+   }
+  },
+  "two_by_two": {
+   "same_coach_diff_club": 0.2762768846390465,
+   "consecutive_coaches_same_club": 0.25711551961033347,
+   "n_consecutive": 253,
+   "diff_coach_diff_club_null": 0.3080522631880932
+  }
+ },
+ "side_by_side": {
+  "overall": {
+   "raw": {
+    "obs": 0.32572107547104734,
+    "null": 0.35664227965151063,
+    "ratio": 0.9132991068510508,
+    "p": 0.0007499625018749063
+   },
+   "resid": {
+    "obs": 0.2762768846390465,
+    "null": 0.3080522631880932,
+    "ratio": 0.8968506894895135,
+    "p": 4.999750012499375e-05
+   },
+   "share_of_gap_below_1_remaining": 1.1897145088607035
+  },
+  "press": {
+   "raw": {
+    "obs": 0.2895387209776644,
+    "null": 0.3410120363606833,
+    "ratio": 0.8490571889123106,
+    "p": 0.0012499375031248437
+   },
+   "resid": {
+    "obs": 0.2521181085148057,
+    "null": 0.30583697572374496,
+    "ratio": 0.8243545696794289,
+    "p": 0.00034998250087495624
+   },
+   "share_of_gap_below_1_remaining": 1.1636554868355466
+  },
+  "conceded": {
+   "raw": {
+    "obs": 0.2512646888232666,
+    "null": 0.27756321992553373,
+    "ratio": 0.9052521039735644,
+    "p": 0.019099045047747613
+   },
+   "resid": {
+    "obs": 0.2283914256696976,
+    "null": 0.24955697663992168,
+    "ratio": 0.9151875004449856,
+    "p": 0.0375981200939953
+   },
+   "share_of_gap_below_1_remaining": 0.8951386058361739
+  },
+  "retention": {
+   "raw": {
+    "obs": 0.38291312345974793,
+    "null": 0.4059724517145893,
+    "ratio": 0.9431997709266915,
+    "p": 0.11874406279686016
+   },
+   "resid": {
+    "obs": 0.3256011107322171,
+    "null": 0.35202964320412294,
+    "ratio": 0.9249252641585601,
+    "p": 0.06739663016849158
+   },
+   "share_of_gap_below_1_remaining": 1.3217329765439079
+  },
+  "progression": {
+   "raw": {
+    "obs": 0.37916776862351054,
+    "null": 0.4020214106052363,
+    "ratio": 0.9431531719981779,
+    "p": 0.07429628518574072
+   },
+   "resid": {
+    "obs": 0.2989968936394656,
+    "null": 0.32478545718458324,
+    "ratio": 0.9205981580312526,
+    "p": 0.055347232638368084
+   },
+   "share_of_gap_below_1_remaining": 1.3967682060677589
+  }
+ },
+ "remarks": [
+  "Both runs use the same seed, so every pair draws exactly the same replacement spells in both, and the raw and residualized tests are a paired comparison.",
+  "Residualization pulls the spell means toward the league average, so both the same-coach and the permuted distances shrink; the two runs are compared by ratio and p, not by the distances themselves.",
+  "The panel has 0 team-matches without S; spells, coach pairs and candidates are the same as in public_replication.py, and no spell was dropped for missing S."
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "rows": [
+  {
+   "coach": "David Moyes",
+   "card": 0.1072580462601205,
+   "shrink": 0.1717888332236306
+  },
+  {
+   "coach": "Graham Potter",
+   "card": 0.13129488998765393,
+   "shrink": 0.08346614184132728
+  },
+  {
+   "coach": "Andoni Iraola",
+   "card": 0.06729553022359144,
+   "shrink": 0.17633229230711842
+  },
+  {
+   "coach": "Julen Lopetegui",
+   "card": 0.0895010330510972,
+   "shrink": 0.10266453154693153
+  },
+  {
+   "coach": "Jagoba Arrasate",
+   "card": 0.07321168963182306,
+   "shrink": 0.06366245435374404
+  },
+  {
+   "coach": "García Pimienta",
+   "card": 0.17698487191255696,
+   "shrink": 0.3046172046275115
+  },
+  {
+   "coach": "Gary O'Neil",
+   "card": 0.20255281337486342,
+   "shrink": 0.19911798492914207
+  }
+ ],
+ "n_card_better": 4,
+ "mean_gain": 0.03622150976967127,
+ "sign_flip_p_one_sided": 0.09375,
+ "n_flips": 128
+}

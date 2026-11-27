@@ -1,0 +1,872 @@
+{
+  "note": "Held-out test of the hiring expectation card; rules in plans/heldout_2025_26.md; units are within-league-season SD, higher means more pressing or more possession.",
+  "weights": {
+    "OUT": 0.5282334214367983,
+    "CONCEDED": 0.5976801174850566,
+    "POSS": 0.40319735771623777,
+    "PROG": 0.49281011836135463
+  },
+  "holdout": {
+    "rows": 292,
+    "first": "2025-08-15",
+    "last": "2025-10-05"
+  },
+  "primary": {
+    "z_mode": "own",
+    "pred_mode": "frozen",
+    "summary": {
+      "n_appointments": 3,
+      "n_cells": 12,
+      "dir_blend": 7,
+      "dir_meanrev": 5,
+      "mae": {
+        "keep": 0.3043308687578414,
+        "imp": 0.2617043261031868,
+        "equal": 0.22926938606056743,
+        "fitted": 0.2279881833953926
+      },
+      "mae_by_family": {
+        "OUT": {
+          "keep": 0.29719253938133366,
+          "imp": 0.19334483799932536,
+          "equal": 0.2452686886903295,
+          "fitted": 0.24233671277196847
+        },
+        "CONCEDED": {
+          "keep": 0.39879472037840474,
+          "imp": 0.4536528479731416,
+          "equal": 0.30467536523798383,
+          "fitted": 0.28628818590251576
+        },
+        "POSS": {
+          "keep": 0.3984714778832914,
+          "imp": 0.16082204454745347,
+          "equal": 0.18620233467337502,
+          "fitted": 0.20323166061533218
+        },
+        "PROG": {
+          "keep": 0.12286473738833588,
+          "imp": 0.23899757389282675,
+          "equal": 0.18093115564058135,
+          "fitted": 0.18009617429175387
+        }
+      },
+      "equal_beats_keep": 7,
+      "equal_beats_imp": 7
+    },
+    "cards": [
+      {
+        "coach": "Thomas Frank",
+        "from_club": "Brentford",
+        "to_club": "Tottenham Hotspur",
+        "predecessor": "Ange Postecoglou",
+        "n_prior": 114,
+        "n_pred": 76,
+        "n_new": 7,
+        "first_match": "2025-08-16",
+        "families": {
+          "OUT": {
+            "family": "Out of possession: pressing & defensive line",
+            "off_ball": true,
+            "coach_prior": -0.15337556545558803,
+            "predecessor": 0.1337969614856709,
+            "actual": 0.19795932534216834,
+            "pred_equal": -0.00978930198495856,
+            "pred_fitted": -0.017897164963161447,
+            "err": {
+              "keep": 0.06416236385649743,
+              "imp": 0.35133489079775637,
+              "equal": 0.2077486273271269,
+              "fitted": 0.21585649030532977
+            },
+            "dir_blend": false,
+            "dir_meanrev": false
+          },
+          "CONCEDED": {
+            "family": "Conceded to the opponent",
+            "off_ball": true,
+            "coach_prior": -0.24681890048334357,
+            "predecessor": 0.4512484664447663,
+            "actual": 0.490578084319921,
+            "pred_equal": 0.10221478298071136,
+            "pred_fitted": 0.0340274805666895,
+            "err": {
+              "keep": 0.03932961787515471,
+              "imp": 0.7373969848032645,
+              "equal": 0.38836330133920965,
+              "fitted": 0.45655060375323153
+            },
+            "dir_blend": false,
+            "dir_meanrev": false
+          },
+          "POSS": {
+            "family": "In possession: retention & build-up",
+            "off_ball": false,
+            "coach_prior": -0.2802311809236452,
+            "predecessor": 0.25425036437146875,
+            "actual": 0.06778513961380486,
+            "pred_equal": -0.012990408276088217,
+            "pred_fitted": 0.03874881756038717,
+            "err": {
+              "keep": 0.1864652247576639,
+              "imp": 0.34801632053745,
+              "equal": 0.08077554788989308,
+              "fitted": 0.02903632205341769
+            },
+            "dir_blend": true,
+            "dir_meanrev": true
+          },
+          "PROG": {
+            "family": "In possession: progression & chance creation",
+            "off_ball": false,
+            "coach_prior": 0.10204401470584398,
+            "predecessor": 0.15574349637427604,
+            "actual": 0.34778437210701263,
+            "pred_equal": 0.12889375554006,
+            "pred_fitted": 0.12927984845731263,
+            "err": {
+              "keep": 0.1920408757327366,
+              "imp": 0.24574035740116865,
+              "equal": 0.21889061656695263,
+              "fitted": 0.2185045236497
+            },
+            "dir_blend": false,
+            "dir_meanrev": false
+          }
+        }
+      },
+      {
+        "coach": "Nuno Herlander Simões Espírito Santo",
+        "from_club": "Nottingham Forest",
+        "to_club": "West Ham United",
+        "predecessor": "Graham Potter",
+        "n_prior": 59,
+        "n_pred": 18,
+        "n_new": 2,
+        "first_match": "2025-09-29",
+        "families": {
+          "OUT": {
+            "family": "Out of possession: pressing & defensive line",
+            "off_ball": true,
+            "coach_prior": -0.356922033110404,
+            "predecessor": -0.24892539661919513,
+            "actual": -0.5350326135901503,
+            "pred_equal": -0.3029237148647996,
+            "pred_fitted": -0.3059728294166126,
+            "err": {
+              "keep": 0.2861072169709552,
+              "imp": 0.17811058047974632,
+              "equal": 0.23210889872535073,
+              "fitted": 0.22905978417353773
+            },
+            "dir_blend": true,
+            "dir_meanrev": false
+          },
+          "CONCEDED": {
+            "family": "Conceded to the opponent",
+            "off_ball": true,
+            "coach_prior": -0.4573281182661025,
+            "predecessor": -0.10312120520633637,
+            "actual": -0.7162444205688949,
+            "pred_equal": -0.2802246617362194,
+            "pred_fitted": -0.31482363461791657,
+            "err": {
+              "keep": 0.6131232153625585,
+              "imp": 0.25891630230279244,
+              "equal": 0.4360197588326755,
+              "fitted": 0.40142078595097835
+            },
+            "dir_blend": true,
+            "dir_meanrev": false
+          },
+          "POSS": {
+            "family": "In possession: retention & build-up",
+            "off_ball": false,
+            "coach_prior": -0.3199743557698661,
+            "predecessor": 0.1680364296127553,
+            "actual": -0.22610630090153785,
+            "pred_equal": -0.0759689630785554,
+            "pred_fitted": -0.028728229590543636,
+            "err": {
+              "keep": 0.39414273051429316,
+              "imp": 0.09386805486832825,
+              "equal": 0.15013733782298244,
+              "fitted": 0.19737807131099422
+            },
+            "dir_blend": true,
+            "dir_meanrev": true
+          },
+          "PROG": {
+            "family": "In possession: progression & chance creation",
+            "off_ball": false,
+            "coach_prior": -0.08424714186585677,
+            "predecessor": -0.1389555314707645,
+            "actual": -0.22272290468911562,
+            "pred_equal": -0.11160133666831064,
+            "pred_fitted": -0.11199468351421081,
+            "err": {
+              "keep": 0.08376737321835112,
+              "imp": 0.13847576282325885,
+              "equal": 0.11112156802080499,
+              "fitted": 0.11072822117490481
+            },
+            "dir_blend": false,
+            "dir_meanrev": false
+          }
+        }
+      },
+      {
+        "coach": "Angelos Postecoglou",
+        "from_club": "Tottenham Hotspur",
+        "to_club": "Nottingham Forest",
+        "predecessor": "Nuno Espírito Santo",
+        "n_prior": 76,
+        "n_pred": 59,
+        "n_new": 4,
+        "first_match": "2025-09-13",
+        "families": {
+          "OUT": {
+            "family": "Out of possession: pressing & defensive line",
+            "off_ball": true,
+            "coach_prior": 0.1337969614856709,
+            "predecessor": -0.356922033110404,
+            "actual": 0.18438600420614434,
+            "pred_equal": -0.11156253581236654,
+            "pred_fitted": -0.09770785963089361,
+            "err": {
+              "keep": 0.5413080373165483,
+              "imp": 0.05058904272047343,
+              "equal": 0.2959485400185109,
+              "fitted": 0.28209386383703794
+            },
+            "dir_blend": true,
+            "dir_meanrev": true
+          },
+          "CONCEDED": {
+            "family": "Conceded to the opponent",
+            "off_ball": true,
+            "coach_prior": 0.4512484664447663,
+            "predecessor": -0.4573281182661025,
+            "actual": 0.08660320963139838,
+            "pred_equal": -0.0030398259106680925,
+            "pred_fitted": 0.085710041628061,
+            "err": {
+              "keep": 0.5439313278975009,
+              "imp": 0.3646452568133679,
+              "equal": 0.08964303554206647,
+              "fitted": 0.0008931680033373718
+            },
+            "dir_blend": true,
+            "dir_meanrev": true
+          },
+          "POSS": {
+            "family": "In possession: retention & build-up",
+            "off_ball": false,
+            "coach_prior": 0.25425036437146875,
+            "predecessor": -0.3199743557698661,
+            "actual": 0.29483212260805086,
+            "pred_equal": -0.032861995699198676,
+            "pred_fitted": -0.08844846587353379,
+            "err": {
+              "keep": 0.614806478377917,
+              "imp": 0.04058175823658211,
+              "equal": 0.32769411830724954,
+              "fitted": 0.38328058848158464
+            },
+            "dir_blend": true,
+            "dir_meanrev": true
+          },
+          "PROG": {
+            "family": "In possession: progression & chance creation",
+            "off_ball": false,
+            "coach_prior": 0.15574349637427604,
+            "predecessor": -0.08424714186585677,
+            "actual": -0.1770331050797767,
+            "pred_equal": 0.03574817725420963,
+            "pred_fitted": 0.034022672970880116,
+            "err": {
+              "keep": 0.09278596321391994,
+              "imp": 0.33277660145405275,
+              "equal": 0.21278128233398635,
+              "fitted": 0.21105577805065684
+            },
+            "dir_blend": false,
+            "dir_meanrev": false
+          }
+        }
+      }
+    ]
+  },
+  "sens_z_prev_season": {
+    "z_mode": "prev",
+    "pred_mode": "frozen",
+    "summary": {
+      "n_appointments": 3,
+      "n_cells": 12,
+      "dir_blend": 6,
+      "dir_meanrev": 4,
+      "mae": {
+        "keep": 0.3261915996634004,
+        "imp": 0.35162223077078164,
+        "equal": 0.3120059898738646,
+        "fitted": 0.30335951738598993
+      },
+      "mae_by_family": {
+        "OUT": {
+          "keep": 0.40955693928033665,
+          "imp": 0.3656274040461467,
+          "equal": 0.3815523759067479,
+          "fitted": 0.3806531430229289
+        },
+        "CONCEDED": {
+          "keep": 0.4512860071329523,
+          "imp": 0.3987789007658218,
+          "equal": 0.35716665199253145,
+          "fitted": 0.3387794726570634
+        },
+        "POSS": {
+          "keep": 0.3437984215807639,
+          "imp": 0.42582475110711826,
+          "equal": 0.35111348268438486,
+          "fitted": 0.3366489863010009
+        },
+        "PROG": {
+          "keep": 0.10012503065954874,
+          "imp": 0.2162578671640396,
+          "equal": 0.15819144891179418,
+          "fitted": 0.15735646756296673
+        }
+      },
+      "equal_beats_keep": 4,
+      "equal_beats_imp": 8
+    },
+    "cards": [
+      {
+        "coach": "Thomas Frank",
+        "from_club": "Brentford",
+        "to_club": "Tottenham Hotspur",
+        "predecessor": "Ange Postecoglou",
+        "n_prior": 114,
+        "n_pred": 76,
+        "n_new": 7,
+        "first_match": "2025-08-16",
+        "families": {
+          "OUT": {
+            "family": "Out of possession: pressing & defensive line",
+            "off_ball": true,
+            "coach_prior": -0.15337556545558803,
+            "predecessor": 0.1337969614856709,
+            "actual": 0.4498634236524584,
+            "pred_equal": -0.00978930198495856,
+            "pred_fitted": -0.017897164963161447,
+            "err": {
+              "keep": 0.31606646216678747,
+              "imp": 0.6032389891080464,
+              "equal": 0.459652725637417,
+              "fitted": 0.46776058861561987
+            },
+            "dir_blend": false,
+            "dir_meanrev": false
+          },
+          "CONCEDED": {
+            "family": "Conceded to the opponent",
+            "off_ball": true,
+            "coach_prior": -0.24681890048334357,
+            "predecessor": 0.4512484664447663,
+            "actual": 0.651793767441914,
+            "pred_equal": 0.10221478298071136,
+            "pred_fitted": 0.0340274805666895,
+            "err": {
+              "keep": 0.20054530099714768,
+              "imp": 0.8986126679252575,
+              "equal": 0.5495789844612026,
+              "fitted": 0.6177662868752245
+            },
+            "dir_blend": false,
+            "dir_meanrev": false
+          },
+          "POSS": {
+            "family": "In possession: retention & build-up",
+            "off_ball": false,
+            "coach_prior": -0.2802311809236452,
+            "predecessor": 0.25425036437146875,
+            "actual": 0.283021468717676,
+            "pred_equal": -0.012990408276088217,
+            "pred_fitted": 0.03874881756038717,
+            "err": {
+              "keep": 0.02877110434620722,
+              "imp": 0.5632526496413212,
+              "equal": 0.2960118769937642,
+              "fitted": 0.2442726511572888
+            },
+            "dir_blend": false,
+            "dir_meanrev": false
+          },
+          "PROG": {
+            "family": "In possession: progression & chance creation",
+            "off_ball": false,
+            "coach_prior": 0.10204401470584398,
+            "predecessor": 0.15574349637427604,
+            "actual": 0.316422898815792,
+            "pred_equal": 0.12889375554006,
+            "pred_fitted": 0.12927984845731263,
+            "err": {
+              "keep": 0.16067940244151596,
+              "imp": 0.21437888410994801,
+              "equal": 0.187529143275732,
+              "fitted": 0.18714305035847936
+            },
+            "dir_blend": false,
+            "dir_meanrev": false
+          }
+        }
+      },
+      {
+        "coach": "Nuno Herlander Simões Espírito Santo",
+        "from_club": "Nottingham Forest",
+        "to_club": "West Ham United",
+        "predecessor": "Graham Potter",
+        "n_prior": 59,
+        "n_pred": 18,
+        "n_new": 2,
+        "first_match": "2025-09-29",
+        "families": {
+          "OUT": {
+            "family": "Out of possession: pressing & defensive line",
+            "off_ball": true,
+            "coach_prior": -0.356922033110404,
+            "predecessor": -0.24892539661919513,
+            "actual": -0.26704478388867653,
+            "pred_equal": -0.3029237148647996,
+            "pred_fitted": -0.3059728294166126,
+            "err": {
+              "keep": 0.018119387269481396,
+              "imp": 0.08987724922172746,
+              "equal": 0.03587893097612305,
+              "fitted": 0.03892804552793605
+            },
+            "dir_blend": true,
+            "dir_meanrev": false
+          },
+          "CONCEDED": {
+            "family": "Conceded to the opponent",
+            "off_ball": true,
+            "coach_prior": -0.4573281182661025,
+            "predecessor": -0.10312120520633637,
+            "actual": -0.5514547467677436,
+            "pred_equal": -0.2802246617362194,
+            "pred_fitted": -0.31482363461791657,
+            "err": {
+              "keep": 0.44833354156140726,
+              "imp": 0.09412662850164116,
+              "equal": 0.27123008503152424,
+              "fitted": 0.23663111214982707
+            },
+            "dir_blend": true,
+            "dir_meanrev": false
+          },
+          "POSS": {
+            "family": "In possession: retention & build-up",
+            "off_ball": false,
+            "coach_prior": -0.3199743557698661,
+            "predecessor": 0.1680364296127553,
+            "actual": 0.06694211863408661,
+            "pred_equal": -0.0759689630785554,
+            "pred_fitted": -0.028728229590543636,
+            "err": {
+              "keep": 0.1010943109786687,
+              "imp": 0.3869164744039527,
+              "equal": 0.142911081712642,
+              "fitted": 0.09567034822463025
+            },
+            "dir_blend": true,
+            "dir_meanrev": true
+          },
+          "PROG": {
+            "family": "In possession: progression & chance creation",
+            "off_ball": false,
+            "coach_prior": -0.08424714186585677,
+            "predecessor": -0.1389555314707645,
+            "actual": -0.2146753518467701,
+            "pred_equal": -0.11160133666831064,
+            "pred_fitted": -0.11199468351421081,
+            "err": {
+              "keep": 0.07571982037600561,
+              "imp": 0.13042820998091334,
+              "equal": 0.10307401517845947,
+              "fitted": 0.1026806683325593
+            },
+            "dir_blend": false,
+            "dir_meanrev": false
+          }
+        }
+      },
+      {
+        "coach": "Angelos Postecoglou",
+        "from_club": "Tottenham Hotspur",
+        "to_club": "Nottingham Forest",
+        "predecessor": "Nuno Espírito Santo",
+        "n_prior": 76,
+        "n_pred": 59,
+        "n_new": 4,
+        "first_match": "2025-09-13",
+        "families": {
+          "OUT": {
+            "family": "Out of possession: pressing & defensive line",
+            "off_ball": true,
+            "coach_prior": 0.1337969614856709,
+            "predecessor": -0.356922033110404,
+            "actual": 0.5375629352943372,
+            "pred_equal": -0.11156253581236654,
+            "pred_fitted": -0.09770785963089361,
+            "err": {
+              "keep": 0.8944849684047411,
+              "imp": 0.4037659738086663,
+              "equal": 0.6491254711067037,
+              "fitted": 0.6352707949252308
+            },
+            "dir_blend": true,
+            "dir_meanrev": true
+          },
+          "CONCEDED": {
+            "family": "Conceded to the opponent",
+            "off_ball": true,
+            "coach_prior": 0.4512484664447663,
+            "predecessor": -0.4573281182661025,
+            "actual": 0.2476510605741995,
+            "pred_equal": -0.0030398259106680925,
+            "pred_fitted": 0.085710041628061,
+            "err": {
+              "keep": 0.7049791788403019,
+              "imp": 0.2035974058705668,
+              "equal": 0.2506908864848676,
+              "fitted": 0.1619410189461385
+            },
+            "dir_blend": true,
+            "dir_meanrev": true
+          },
+          "POSS": {
+            "family": "In possession: retention & build-up",
+            "off_ball": false,
+            "coach_prior": 0.25425036437146875,
+            "predecessor": -0.3199743557698661,
+            "actual": 0.5815554936475497,
+            "pred_equal": -0.032861995699198676,
+            "pred_fitted": -0.08844846587353379,
+            "err": {
+              "keep": 0.9015298494174158,
+              "imp": 0.3273051292760809,
+              "equal": 0.6144174893467483,
+              "fitted": 0.6700039595210835
+            },
+            "dir_blend": true,
+            "dir_meanrev": true
+          },
+          "PROG": {
+            "family": "In possession: progression & chance creation",
+            "off_ball": false,
+            "coach_prior": 0.15574349637427604,
+            "predecessor": -0.08424714186585677,
+            "actual": -0.1482230110269814,
+            "pred_equal": 0.03574817725420963,
+            "pred_fitted": 0.034022672970880116,
+            "err": {
+              "keep": 0.06397586916112463,
+              "imp": 0.3039665074012574,
+              "equal": 0.18397118828119102,
+              "fitted": 0.1822456839978615
+            },
+            "dir_blend": false,
+            "dir_meanrev": false
+          }
+        }
+      }
+    ]
+  },
+  "sens_pred_to_appointment": {
+    "z_mode": "own",
+    "pred_mode": "to_appointment",
+    "summary": {
+      "n_appointments": 3,
+      "n_cells": 12,
+      "dir_blend": 7,
+      "dir_meanrev": 5,
+      "mae": {
+        "keep": 0.2846944048429572,
+        "imp": 0.2617043261031868,
+        "equal": 0.21945115410312532,
+        "fitted": 0.22170639917852944
+      },
+      "mae_by_family": {
+        "OUT": {
+          "keep": 0.25862095684159875,
+          "imp": 0.19334483799932536,
+          "equal": 0.22598289742046207,
+          "fitted": 0.22413992924742962
+        },
+        "CONCEDED": {
+          "keep": 0.3703041260847697,
+          "imp": 0.4536528479731416,
+          "equal": 0.29043006809116634,
+          "fitted": 0.28704920997161637
+        },
+        "POSS": {
+          "keep": 0.37763770717971995,
+          "imp": 0.16082204454745347,
+          "equal": 0.17578544932158935,
+          "fitted": 0.19079801121070675
+        },
+        "PROG": {
+          "keep": 0.13221482926574027,
+          "imp": 0.23899757389282675,
+          "equal": 0.1856062015792835,
+          "fitted": 0.18483844628436508
+        }
+      },
+      "equal_beats_keep": 7,
+      "equal_beats_imp": 7
+    },
+    "cards": [
+      {
+        "coach": "Thomas Frank",
+        "from_club": "Brentford",
+        "to_club": "Tottenham Hotspur",
+        "predecessor": "Ange Postecoglou",
+        "n_prior": 114,
+        "n_pred": 76,
+        "n_new": 7,
+        "first_match": "2025-08-16",
+        "families": {
+          "OUT": {
+            "family": "Out of possession: pressing & defensive line",
+            "off_ball": true,
+            "coach_prior": -0.15337556545558803,
+            "predecessor": 0.1337969614856709,
+            "actual": 0.19795932534216834,
+            "pred_equal": -0.00978930198495856,
+            "pred_fitted": -0.017897164963161447,
+            "err": {
+              "keep": 0.06416236385649743,
+              "imp": 0.35133489079775637,
+              "equal": 0.2077486273271269,
+              "fitted": 0.21585649030532977
+            },
+            "dir_blend": false,
+            "dir_meanrev": false
+          },
+          "CONCEDED": {
+            "family": "Conceded to the opponent",
+            "off_ball": true,
+            "coach_prior": -0.24681890048334357,
+            "predecessor": 0.4512484664447663,
+            "actual": 0.490578084319921,
+            "pred_equal": 0.10221478298071136,
+            "pred_fitted": 0.0340274805666895,
+            "err": {
+              "keep": 0.03932961787515471,
+              "imp": 0.7373969848032645,
+              "equal": 0.38836330133920965,
+              "fitted": 0.45655060375323153
+            },
+            "dir_blend": false,
+            "dir_meanrev": false
+          },
+          "POSS": {
+            "family": "In possession: retention & build-up",
+            "off_ball": false,
+            "coach_prior": -0.2802311809236452,
+            "predecessor": 0.25425036437146875,
+            "actual": 0.06778513961380486,
+            "pred_equal": -0.012990408276088217,
+            "pred_fitted": 0.03874881756038717,
+            "err": {
+              "keep": 0.1864652247576639,
+              "imp": 0.34801632053745,
+              "equal": 0.08077554788989308,
+              "fitted": 0.02903632205341769
+            },
+            "dir_blend": true,
+            "dir_meanrev": true
+          },
+          "PROG": {
+            "family": "In possession: progression & chance creation",
+            "off_ball": false,
+            "coach_prior": 0.10204401470584398,
+            "predecessor": 0.15574349637427604,
+            "actual": 0.34778437210701263,
+            "pred_equal": 0.12889375554006,
+            "pred_fitted": 0.12927984845731263,
+            "err": {
+              "keep": 0.1920408757327366,
+              "imp": 0.24574035740116865,
+              "equal": 0.21889061656695263,
+              "fitted": 0.2185045236497
+            },
+            "dir_blend": false,
+            "dir_meanrev": false
+          }
+        }
+      },
+      {
+        "coach": "Nuno Herlander Simões Espírito Santo",
+        "from_club": "Nottingham Forest",
+        "to_club": "West Ham United",
+        "predecessor": "Graham Potter",
+        "n_prior": 59,
+        "n_pred": 23,
+        "n_new": 2,
+        "first_match": "2025-09-29",
+        "families": {
+          "OUT": {
+            "family": "Out of possession: pressing & defensive line",
+            "off_ball": true,
+            "coach_prior": -0.356922033110404,
+            "predecessor": -0.339635672007901,
+            "actual": -0.5350326135901503,
+            "pred_equal": -0.3482788525591525,
+            "pred_fitted": -0.34876690567726815,
+            "err": {
+              "keep": 0.1953969415822493,
+              "imp": 0.17811058047974632,
+              "equal": 0.18675376103099783,
+              "fitted": 0.18626570791288216
+            },
+            "dir_blend": true,
+            "dir_meanrev": false
+          },
+          "CONCEDED": {
+            "family": "Conceded to the opponent",
+            "off_ball": true,
+            "coach_prior": -0.4573281182661025,
+            "predecessor": -0.14079966798015386,
+            "actual": -0.7162444205688949,
+            "pred_equal": -0.2990638931231282,
+            "pred_fitted": -0.3299824293344225,
+            "err": {
+              "keep": 0.5754447525887411,
+              "imp": 0.25891630230279244,
+              "equal": 0.4171805274457667,
+              "fitted": 0.3862619912344724
+            },
+            "dir_blend": true,
+            "dir_meanrev": false
+          },
+          "POSS": {
+            "family": "In possession: retention & build-up",
+            "off_ball": false,
+            "coach_prior": -0.3199743557698661,
+            "predecessor": 0.13538109437241858,
+            "actual": -0.22610630090153785,
+            "pred_equal": -0.09229663069872376,
+            "pred_fitted": -0.048217019946638656,
+            "err": {
+              "keep": 0.36148739527395646,
+              "imp": 0.09386805486832825,
+              "equal": 0.1338096702028141,
+              "fitted": 0.1778892809548992
+            },
+            "dir_blend": true,
+            "dir_meanrev": true
+          },
+          "PROG": {
+            "family": "In possession: progression & chance creation",
+            "off_ball": false,
+            "coach_prior": -0.08424714186585677,
+            "predecessor": -0.13848844866115662,
+            "actual": -0.22272290468911562,
+            "pred_equal": -0.1113677952635067,
+            "pred_fitted": -0.11175778383929034,
+            "err": {
+              "keep": 0.08423445602795901,
+              "imp": 0.13847576282325885,
+              "equal": 0.11135510942560893,
+              "fitted": 0.11096512084982528
+            },
+            "dir_blend": false,
+            "dir_meanrev": false
+          }
+        }
+      },
+      {
+        "coach": "Angelos Postecoglou",
+        "from_club": "Tottenham Hotspur",
+        "to_club": "Nottingham Forest",
+        "predecessor": "Nuno Espírito Santo",
+        "n_prior": 76,
+        "n_pred": 62,
+        "n_new": 4,
+        "first_match": "2025-09-13",
+        "families": {
+          "OUT": {
+            "family": "Out of possession: pressing & defensive line",
+            "off_ball": true,
+            "coach_prior": 0.1337969614856709,
+            "predecessor": -0.33191756087990526,
+            "actual": 0.18438600420614434,
+            "pred_equal": -0.09906029969711717,
+            "pred_fitted": -0.08591158531793262,
+            "err": {
+              "keep": 0.5163035650860496,
+              "imp": 0.05058904272047343,
+              "equal": 0.28344630390326153,
+              "fitted": 0.27029758952407695
+            },
+            "dir_blend": true,
+            "dir_meanrev": true
+          },
+          "CONCEDED": {
+            "family": "Conceded to the opponent",
+            "off_ball": true,
+            "coach_prior": 0.4512484664447663,
+            "predecessor": -0.40953479815901495,
+            "actual": 0.08660320963139838,
+            "pred_equal": 0.020856834142875674,
+            "pred_fitted": 0.10493824455854356,
+            "err": {
+              "keep": 0.49613800779041334,
+              "imp": 0.3646452568133679,
+              "equal": 0.0657463754885227,
+              "fitted": 0.01833503492714518
+            },
+            "dir_blend": true,
+            "dir_meanrev": true
+          },
+          "POSS": {
+            "family": "In possession: retention & build-up",
+            "off_ball": false,
+            "coach_prior": 0.25425036437146875,
+            "predecessor": -0.2901283788994888,
+            "actual": 0.29483212260805086,
+            "pred_equal": -0.017939007264010015,
+            "pred_fitted": -0.07063630801575256,
+            "err": {
+              "keep": 0.5849605015075396,
+              "imp": 0.04058175823658211,
+              "equal": 0.3127711298720609,
+              "fitted": 0.3654684306238034
+            },
+            "dir_blend": true,
+            "dir_meanrev": true
+          },
+          "PROG": {
+            "family": "In possession: progression & chance creation",
+            "off_ball": false,
+            "coach_prior": 0.15574349637427604,
+            "predecessor": -0.05666394904325154,
+            "actual": -0.1770331050797767,
+            "pred_equal": 0.04953977366551225,
+            "pred_fitted": 0.0480125892737932,
+            "err": {
+              "keep": 0.12036915603652518,
+              "imp": 0.33277660145405275,
+              "equal": 0.22657287874528897,
+              "fitted": 0.22504569435356991
+            },
+            "dir_blend": false,
+            "dir_meanrev": false
+          }
+        }
+      }
+    ]
+  }
+}

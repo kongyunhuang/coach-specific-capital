@@ -1,0 +1,47 @@
+{
+ "note": "Summary of the squad-value build, the numbers printed to results/squad_value_build.log at full precision. A player-season is a player who played for a club in a league-season; its valuation is the last one dated on or before the season's first match.",
+ "generated_by": "code/squad_value_build.py",
+ "competitions": [
+  "GB1",
+  "ES1",
+  "L1",
+  "IT1",
+  "FR1",
+  "RU1"
+ ],
+ "seasons": [
+  2014,
+  2025
+ ],
+ "games": {
+  "n_matches": 24469,
+  "n_league_seasons": 72
+ },
+ "appearances": {
+  "n_rows": 1894350,
+  "n_rows_in_these_matches": 708140,
+  "n_matches_with_appearance_records": 24462,
+  "share_of_matches_with_appearance_records": 0.9997139237402427,
+  "lowest_five_league_season_shares": {
+   "RU1_2019": 0.9833333333333333,
+   "RU1_2020": 0.9916666666666667,
+   "FR1_2025": 0.9967320261437909,
+   "ES1_2014": 1.0,
+   "L1_2015": 1.0
+  }
+ },
+ "player_seasons": {
+  "n": 38721,
+  "share_with_valuation_before_season_start": 0.9524030887632035,
+  "days_from_valuation_to_season_start_median": 60.0,
+  "days_from_valuation_to_season_start_p90": 82.0
+ },
+ "club_seasons": {
+  "n": 1362,
+  "n_coverage_at_least_0_5": 1362,
+  "coverage_median": 0.9996006070591209,
+  "coverage_min": 0.7845959595959596,
+  "n_league_seasons_with_club_count_mismatch_or_gaps": 0,
+  "corr_S_S_alt": 0.9925253612996849
+ }
+}

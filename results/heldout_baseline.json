@@ -1,0 +1,59 @@
+{
+ "Angelos Postecoglou": {
+  "club": "Nottingham Forest",
+  "last5_points": 7,
+  "last5_from": "2025-05-18",
+  "last5_to": "2025-08-31",
+  "baseline_band": [
+   7,
+   9
+  ],
+  "baseline_mean": 1.4,
+  "baseline_p10_p90": [
+   0.7,
+   2.1
+  ],
+  "new_points": 1,
+  "new_matches": 4,
+  "new_ppm": 0.25,
+  "position": "below P10"
+ },
+ "Thomas Frank": {
+  "club": "Tottenham Hotspur",
+  "last5_points": 1,
+  "last5_from": "2025-04-27",
+  "last5_to": "2025-05-25",
+  "baseline_band": [
+   0,
+   2
+  ],
+  "baseline_mean": 1.03,
+  "baseline_p10_p90": [
+   0.5,
+   1.62
+  ],
+  "new_points": 14,
+  "new_matches": 7,
+  "new_ppm": 2.0,
+  "position": "above P90"
+ },
+ "Nuno Herlander Simões Espírito Santo": {
+  "club": "West Ham United",
+  "last5_points": 3,
+  "last5_from": "2025-08-16",
+  "last5_to": "2025-09-20",
+  "baseline_band": [
+   3,
+   4
+  ],
+  "baseline_mean": 1.15,
+  "baseline_p10_p90": [
+   0.5,
+   1.8
+  ],
+  "new_points": 1,
+  "new_matches": 2,
+  "new_ppm": 0.5,
+  "position": "within P10 to P90"
+ }
+}

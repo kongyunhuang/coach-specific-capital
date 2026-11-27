@@ -1,0 +1,635 @@
+{
+  "note": "Mean goalkeeper pass length (yd) in three periods of each of the 21 mid-season coach changes; computed from the event data by code/fig5_style_vs_points.py for the banner of Figure 5 and the choice of the change it shows",
+  "definition": {
+    "passes": "own-team StatsBomb events with type Pass and position Goalkeeper, including goal kicks and free kicks",
+    "base": "the predecessor's spell without its last five matches",
+    "first": "the new coach's first five matches",
+    "late": "the new coach's matches from match 11 on",
+    "mean_yd": "mean length of all goalkeeper passes in the period",
+    "mean_of_match_means_yd": "mean of each match first, then averaged over matches",
+    "panel_mean_yd": "mean over matches of team_match_gk_pass_distance in the panel",
+    "closer_to_late": "mean_yd of the first five matches is closer to late than to base"
+  },
+  "n_changes": 21,
+  "n_first_five_closer_to_late": 10,
+  "n_first_five_closer_to_late_panel": 12,
+  "max_abs_diff_match_means_vs_panel_yd": 0.31560662383683535,
+  "max_abs_diff_pooled_vs_panel_yd": 1.301421699494945,
+  "drawn": {
+    "rule": "the change with the largest difference in mean_yd between base and late, ignoring first",
+    "event": "Valencia / Rubén Baraja",
+    "same_rule_on_panel_values": "Celta Vigo / Claudio Giráldez",
+    "passes_drawn_per_map": 141
+  },
+  "changes": [
+    {
+      "event": "Valencia / Rubén Baraja",
+      "previous_coach": "Gennaro Gattuso",
+      "first_match_shift": 0.6815798939678144,
+      "end_gap_yd": 14.460211225138806,
+      "closer_to_late": true,
+      "closer_to_late_panel": true,
+      "base": {
+        "matches": 13,
+        "passes": 393,
+        "mean_yd": 32.917143502290074,
+        "mean_of_match_means_yd": 33.41661690781009,
+        "panel_mean_yd": 33.16757938461539
+      },
+      "first": {
+        "matches": 5,
+        "passes": 141,
+        "mean_yd": 57.211712482269505,
+        "mean_of_match_means_yd": 56.89928503526012,
+        "panel_mean_yd": 56.891150800000005
+      },
+      "late": {
+        "matches": 62,
+        "passes": 1863,
+        "mean_yd": 47.37735472742888,
+        "mean_of_match_means_yd": 46.81470413330126,
+        "panel_mean_yd": 46.72963372580646
+      }
+    },
+    {
+      "event": "Celta Vigo / Claudio Giráldez",
+      "previous_coach": "Rafael Benítez",
+      "first_match_shift": 1.2857819159406823,
+      "end_gap_yd": -14.112260493190373,
+      "closer_to_late": true,
+      "closer_to_late_panel": true,
+      "base": {
+        "matches": 23,
+        "passes": 650,
+        "mean_yd": 45.033651161076925,
+        "mean_of_match_means_yd": 44.53191714466562,
+        "panel_mean_yd": 44.375721043478265
+      },
+      "first": {
+        "matches": 5,
+        "passes": 159,
+        "mean_yd": 27.575700849685532,
+        "mean_of_match_means_yd": 27.93757179047491,
+        "panel_mean_yd": 27.937572800000005
+      },
+      "late": {
+        "matches": 38,
+        "passes": 1093,
+        "mean_yd": 30.921390667886552,
+        "mean_of_match_means_yd": 30.480491517916,
+        "panel_mean_yd": 30.401301552631576
+      }
+    },
+    {
+      "event": "Sevilla / José Luis Mendilibar",
+      "previous_coach": "Jorge Sampaoli",
+      "first_match_shift": 0.9365581600296765,
+      "end_gap_yd": 11.40492027636185,
+      "closer_to_late": true,
+      "closer_to_late_panel": true,
+      "base": {
+        "matches": 14,
+        "passes": 557,
+        "mean_yd": 36.70011202298026,
+        "mean_of_match_means_yd": 36.8233082047123,
+        "panel_mean_yd": 36.77894228571428
+      },
+      "first": {
+        "matches": 5,
+        "passes": 177,
+        "mean_yd": 60.314522906779665,
+        "mean_of_match_means_yd": 60.74538476334682,
+        "panel_mean_yd": 60.668303200000004
+      },
+      "late": {
+        "matches": 10,
+        "passes": 304,
+        "mean_yd": 48.105032299342106,
+        "mean_of_match_means_yd": 47.55452965886437,
+        "panel_mean_yd": 47.4893867
+      }
+    },
+    {
+      "event": "Deportivo Alavés / Eduardo Germán Coudet",
+      "previous_coach": "Luis García",
+      "first_match_shift": 0.2789301545667272,
+      "end_gap_yd": 10.08560129740544,
+      "closer_to_late": false,
+      "closer_to_late_panel": false,
+      "base": {
+        "matches": 48,
+        "passes": 1515,
+        "mean_yd": 51.13486024105611,
+        "mean_of_match_means_yd": 51.23452011332744,
+        "panel_mean_yd": 51.233041291666666
+      },
+      "first": {
+        "matches": 5,
+        "passes": 188,
+        "mean_yd": 51.52882978723403,
+        "mean_of_match_means_yd": 52.52265663346678,
+        "panel_mean_yd": 52.523327800000004
+      },
+      "late": {
+        "matches": 13,
+        "passes": 390,
+        "mean_yd": 61.22046153846155,
+        "mean_of_match_means_yd": 60.95722910843138,
+        "panel_mean_yd": 61.12197199999999
+      }
+    },
+    {
+      "event": "Valencia / Carlos Corberan",
+      "previous_coach": "Rubén Baraja",
+      "first_match_shift": 0.6849050664197924,
+      "end_gap_yd": -9.73488849467546,
+      "closer_to_late": false,
+      "closer_to_late_panel": false,
+      "base": {
+        "matches": 67,
+        "passes": 1972,
+        "mean_yd": 48.88238849467545,
+        "mean_of_match_means_yd": 48.320040989167445,
+        "panel_mean_yd": 48.24075305970149
+      },
+      "first": {
+        "matches": 5,
+        "passes": 157,
+        "mean_yd": 46.15535031847134,
+        "mean_of_match_means_yd": 46.50899147775821,
+        "panel_mean_yd": 46.487469600000004
+      },
+      "late": {
+        "matches": 11,
+        "passes": 372,
+        "mean_yd": 39.147499999999994,
+        "mean_of_match_means_yd": 39.28001997288403,
+        "panel_mean_yd": 39.23364890909091
+      }
+    },
+    {
+      "event": "Aston Villa / Unai Emery",
+      "previous_coach": "Steven Gerrard",
+      "first_match_shift": 0.18760685886295791,
+      "end_gap_yd": -7.025032697312938,
+      "closer_to_late": false,
+      "closer_to_late_panel": false,
+      "base": {
+        "matches": 6,
+        "passes": 198,
+        "mean_yd": 41.36219669949495,
+        "mean_of_match_means_yd": 40.37638162383684,
+        "panel_mean_yd": 40.06077500000001
+      },
+      "first": {
+        "matches": 5,
+        "passes": 193,
+        "mean_yd": 38.62718289533679,
+        "mean_of_match_means_yd": 38.065241068819056,
+        "panel_mean_yd": 38.065241
+      },
+      "late": {
+        "matches": 91,
+        "passes": 3758,
+        "mean_yd": 34.337164002182014,
+        "mean_of_match_means_yd": 33.805394978246646,
+        "panel_mean_yd": 33.86007813186813
+      }
+    },
+    {
+      "event": "Everton / David Moyes",
+      "previous_coach": "Sean Dyche",
+      "first_match_shift": -0.8289106257226966,
+      "end_gap_yd": -4.463613363918377,
+      "closer_to_late": true,
+      "closer_to_late_panel": true,
+      "base": {
+        "matches": 70,
+        "passes": 2693,
+        "mean_yd": 49.99621390011141,
+        "mean_of_match_means_yd": 50.43395414077393,
+        "panel_mean_yd": 50.33539325714286
+      },
+      "first": {
+        "matches": 5,
+        "passes": 206,
+        "mean_yd": 43.53242718446602,
+        "mean_of_match_means_yd": 43.5031630147523,
+        "panel_mean_yd": 43.5032578
+      },
+      "late": {
+        "matches": 9,
+        "passes": 373,
+        "mean_yd": 45.53260053619303,
+        "mean_of_match_means_yd": 45.68034386184538,
+        "panel_mean_yd": 45.68049777777778
+      }
+    },
+    {
+      "event": "Nottingham Forest / Nuno Espírito Santo",
+      "previous_coach": "Steve Cooper",
+      "first_match_shift": -0.3249539933444797,
+      "end_gap_yd": 4.300488421685017,
+      "closer_to_late": false,
+      "closer_to_late_panel": false,
+      "base": {
+        "matches": 50,
+        "passes": 1699,
+        "mean_yd": 46.07296730688641,
+        "mean_of_match_means_yd": 46.54236508648487,
+        "panel_mean_yd": 46.444059919999994
+      },
+      "first": {
+        "matches": 5,
+        "passes": 180,
+        "mean_yd": 43.930243805555556,
+        "mean_of_match_means_yd": 44.48847201809454,
+        "panel_mean_yd": 44.3297146
+      },
+      "late": {
+        "matches": 49,
+        "passes": 1253,
+        "mean_yd": 50.37345572857143,
+        "mean_of_match_means_yd": 49.957717940040425,
+        "panel_mean_yd": 49.783521551020414
+      }
+    },
+    {
+      "event": "Cádiz / Mauricio Pellegrino",
+      "previous_coach": "Sergio",
+      "first_match_shift": 0.316307482801667,
+      "end_gap_yd": -4.279239145611228,
+      "closer_to_late": true,
+      "closer_to_late_panel": true,
+      "base": {
+        "matches": 54,
+        "passes": 1816,
+        "mean_yd": 55.59898021829846,
+        "mean_of_match_means_yd": 55.4881271687248,
+        "panel_mean_yd": 55.44933937037037
+      },
+      "first": {
+        "matches": 5,
+        "passes": 177,
+        "mean_yd": 50.29470809887006,
+        "mean_of_match_means_yd": 49.03007767773774,
+        "panel_mean_yd": 49.0300778
+      },
+      "late": {
+        "matches": 7,
+        "passes": 227,
+        "mean_yd": 51.31974107268723,
+        "mean_of_match_means_yd": 51.50242925091021,
+        "panel_mean_yd": 51.33856814285714
+      }
+    },
+    {
+      "event": "Sheffield United / Chris Wilder",
+      "previous_coach": "Paul Heckingbottom",
+      "first_match_shift": 1.1315197887929673,
+      "end_gap_yd": 3.4726059652939583,
+      "closer_to_late": true,
+      "closer_to_late_panel": true,
+      "base": {
+        "matches": 9,
+        "passes": 326,
+        "mean_yd": 46.39553928895705,
+        "mean_of_match_means_yd": 46.27138920303567,
+        "panel_mean_yd": 46.15808188888889
+      },
+      "first": {
+        "matches": 5,
+        "passes": 161,
+        "mean_yd": 55.12886037701864,
+        "mean_of_match_means_yd": 55.92664101508858,
+        "panel_mean_yd": 55.871794
+      },
+      "late": {
+        "matches": 14,
+        "passes": 494,
+        "mean_yd": 49.86814525425101,
+        "mean_of_match_means_yd": 50.793471149718926,
+        "panel_mean_yd": 50.791610142857145
+      }
+    },
+    {
+      "event": "Manchester United / Ruben Amorim",
+      "previous_coach": "Erik ten Hag",
+      "first_match_shift": 0.30563403895705754,
+      "end_gap_yd": 3.260486552713772,
+      "closer_to_late": false,
+      "closer_to_late_panel": false,
+      "base": {
+        "matches": 80,
+        "passes": 2886,
+        "mean_yd": 37.36983277501732,
+        "mean_of_match_means_yd": 37.426531676486164,
+        "panel_mean_yd": 37.3131319625
+      },
+      "first": {
+        "matches": 5,
+        "passes": 207,
+        "mean_yd": 28.958550724637682,
+        "mean_of_match_means_yd": 28.939948851587566,
+        "panel_mean_yd": 28.940243
+      },
+      "late": {
+        "matches": 17,
+        "passes": 595,
+        "mean_yd": 40.630319327731094,
+        "mean_of_match_means_yd": 39.71393667352784,
+        "panel_mean_yd": 39.62699752941177
+      }
+    },
+    {
+      "event": "Celta Vigo / Carlos Carvalhal",
+      "previous_coach": "Eduardo Coudet",
+      "first_match_shift": -0.5172134230758322,
+      "end_gap_yd": -2.320927904130791,
+      "closer_to_late": true,
+      "closer_to_late_panel": true,
+      "base": {
+        "matches": 7,
+        "passes": 222,
+        "mean_yd": 41.65436517747748,
+        "mean_of_match_means_yd": 41.497936675962826,
+        "panel_mean_yd": 41.497938142857144
+      },
+      "first": {
+        "matches": 5,
+        "passes": 187,
+        "mean_yd": 39.249825126203206,
+        "mean_of_match_means_yd": 38.895355651998834,
+        "panel_mean_yd": 38.7562202
+      },
+      "late": {
+        "matches": 16,
+        "passes": 499,
+        "mean_yd": 39.33343727334669,
+        "mean_of_match_means_yd": 39.5841351042999,
+        "panel_mean_yd": 39.476834374999996
+      }
+    },
+    {
+      "event": "Crystal Palace / Oliver Glasner",
+      "previous_coach": "Roy Hodgson",
+      "first_match_shift": -0.09968126367681784,
+      "end_gap_yd": -2.171895469591689,
+      "closer_to_late": false,
+      "closer_to_late_panel": false,
+      "base": {
+        "matches": 14,
+        "passes": 428,
+        "mean_yd": 46.571652764018694,
+        "mean_of_match_means_yd": 47.18433152724993,
+        "panel_mean_yd": 47.04100950000001
+      },
+      "first": {
+        "matches": 5,
+        "passes": 140,
+        "mean_yd": 54.12194359857142,
+        "mean_of_match_means_yd": 54.23274809828213,
+        "panel_mean_yd": 54.1515304
+      },
+      "late": {
+        "matches": 41,
+        "passes": 1274,
+        "mean_yd": 44.399757294427005,
+        "mean_of_match_means_yd": 43.97642607785507,
+        "panel_mean_yd": 43.93671341463415
+      }
+    },
+    {
+      "event": "West Ham United / Graham Potter",
+      "previous_coach": "Lopetegui",
+      "first_match_shift": 1.21006519650355,
+      "end_gap_yd": -1.8089549618320504,
+      "closer_to_late": true,
+      "closer_to_late_panel": true,
+      "base": {
+        "matches": 15,
+        "passes": 524,
+        "mean_yd": 40.39135496183206,
+        "mean_of_match_means_yd": 39.93767535031646,
+        "panel_mean_yd": 39.77828873333333
+      },
+      "first": {
+        "matches": 5,
+        "passes": 211,
+        "mean_yd": 38.3032701421801,
+        "mean_of_match_means_yd": 38.60621323050209,
+        "panel_mean_yd": 38.6064108
+      },
+      "late": {
+        "matches": 8,
+        "passes": 300,
+        "mean_yd": 38.58240000000001,
+        "mean_of_match_means_yd": 38.217646467391305,
+        "panel_mean_yd": 38.2280775
+      }
+    },
+    {
+      "event": "Wolverhampton Wanderers / Vítor Pereira",
+      "previous_coach": "Gary O'Neil",
+      "first_match_shift": -0.5028547458689179,
+      "end_gap_yd": -1.165821268180828,
+      "closer_to_late": false,
+      "closer_to_late_panel": true,
+      "base": {
+        "matches": 49,
+        "passes": 1641,
+        "mean_yd": 40.33460657891529,
+        "mean_of_match_means_yd": 40.11104402951432,
+        "panel_mean_yd": 40.06404799999999
+      },
+      "first": {
+        "matches": 5,
+        "passes": 186,
+        "mean_yd": 39.84516129032259,
+        "mean_of_match_means_yd": 39.72283367653368,
+        "panel_mean_yd": 39.722769
+      },
+      "late": {
+        "matches": 12,
+        "passes": 354,
+        "mean_yd": 39.168785310734464,
+        "mean_of_match_means_yd": 39.90364335053754,
+        "panel_mean_yd": 39.6973095
+      }
+    },
+    {
+      "event": "Everton / Sean Dyche",
+      "previous_coach": "Frank Lampard",
+      "first_match_shift": 0.9894827042657667,
+      "end_gap_yd": 1.0174566060021064,
+      "closer_to_late": true,
+      "closer_to_late_panel": true,
+      "base": {
+        "matches": 15,
+        "passes": 539,
+        "mean_yd": 48.16025313376623,
+        "mean_of_match_means_yd": 48.03921427485339,
+        "panel_mean_yd": 47.99662226666667
+      },
+      "first": {
+        "matches": 5,
+        "passes": 173,
+        "mean_yd": 54.89380937572255,
+        "mean_of_match_means_yd": 55.45316521950999,
+        "panel_mean_yd": 55.453167400000005
+      },
+      "late": {
+        "matches": 65,
+        "passes": 2590,
+        "mean_yd": 49.17770973976834,
+        "mean_of_match_means_yd": 49.45931456417183,
+        "panel_mean_yd": 49.35359755384616
+      }
+    },
+    {
+      "event": "Villarreal / Quique Setién",
+      "previous_coach": "Unai Emery",
+      "first_match_shift": 0.8497386379370111,
+      "end_gap_yd": 0.9403131411095416,
+      "closer_to_late": false,
+      "closer_to_late_panel": false,
+      "base": {
+        "matches": 6,
+        "passes": 234,
+        "mean_yd": 33.099118219230775,
+        "mean_of_match_means_yd": 33.03987157898874,
+        "panel_mean_yd": 33.039871500000004
+      },
+      "first": {
+        "matches": 5,
+        "passes": 177,
+        "mean_yd": 32.196303959887004,
+        "mean_of_match_means_yd": 31.153222661586085,
+        "panel_mean_yd": 31.153222399999997
+      },
+      "late": {
+        "matches": 21,
+        "passes": 764,
+        "mean_yd": 34.039431360340316,
+        "mean_of_match_means_yd": 33.97233801056783,
+        "panel_mean_yd": 33.950037476190474
+      }
+    },
+    {
+      "event": "Real Valladolid / Paulo Pezzolano",
+      "previous_coach": "Pacheta",
+      "first_match_shift": -0.11181496123703752,
+      "end_gap_yd": -0.5244968138486712,
+      "closer_to_late": false,
+      "closer_to_late_panel": false,
+      "base": {
+        "matches": 22,
+        "passes": 798,
+        "mean_yd": 40.24976096591479,
+        "mean_of_match_means_yd": 39.873976153745176,
+        "panel_mean_yd": 39.85232445454546
+      },
+      "first": {
+        "matches": 5,
+        "passes": 149,
+        "mean_yd": 43.96464229865772,
+        "mean_of_match_means_yd": 43.05046889887956,
+        "panel_mean_yd": 42.9392898
+      },
+      "late": {
+        "matches": 16,
+        "passes": 605,
+        "mean_yd": 39.72526415206612,
+        "mean_of_match_means_yd": 39.7436221483277,
+        "panel_mean_yd": 39.718200187499995
+      }
+    },
+    {
+      "event": "Rayo Vallecano / Iñigo Pérez",
+      "previous_coach": "Francisco ",
+      "first_match_shift": -0.7477420089027207,
+      "end_gap_yd": 0.5029861581244788,
+      "closer_to_late": false,
+      "closer_to_late_panel": false,
+      "base": {
+        "matches": 19,
+        "passes": 632,
+        "mean_yd": 45.729173682120255,
+        "mean_of_match_means_yd": 45.653602301932644,
+        "panel_mean_yd": 45.49875984210526
+      },
+      "first": {
+        "matches": 5,
+        "passes": 184,
+        "mean_yd": 42.80440800054348,
+        "mean_of_match_means_yd": 43.89889445481107,
+        "panel_mean_yd": 43.8988976
+      },
+      "late": {
+        "matches": 42,
+        "passes": 1471,
+        "mean_yd": 46.232159840244734,
+        "mean_of_match_means_yd": 46.86097080385467,
+        "panel_mean_yd": 46.79757564285715
+      }
+    },
+    {
+      "event": "Getafe / Pepe Bordalás",
+      "previous_coach": "Quique Sánchez Flores",
+      "first_match_shift": 0.9816903658945855,
+      "end_gap_yd": -0.4860652797609575,
+      "closer_to_late": false,
+      "closer_to_late_panel": true,
+      "base": {
+        "matches": 26,
+        "passes": 747,
+        "mean_yd": 55.768496148460514,
+        "mean_of_match_means_yd": 55.311490483221505,
+        "panel_mean_yd": 55.26978419230769
+      },
+      "first": {
+        "matches": 5,
+        "passes": 141,
+        "mean_yd": 64.92620625531914,
+        "mean_of_match_means_yd": 65.01605494936491,
+        "panel_mean_yd": 65.0160524
+      },
+      "late": {
+        "matches": 73,
+        "passes": 2230,
+        "mean_yd": 55.28243086869956,
+        "mean_of_match_means_yd": 55.4417474098304,
+        "panel_mean_yd": 55.406863657534245
+      }
+    },
+    {
+      "event": "Leicester City / Ruud van Nistelrooy",
+      "previous_coach": "Steve Cooper",
+      "first_match_shift": -0.13262048214327793,
+      "end_gap_yd": -0.15190333458223648,
+      "closer_to_late": true,
+      "closer_to_late_panel": true,
+      "base": {
+        "matches": 7,
+        "passes": 255,
+        "mean_yd": 41.974705882352936,
+        "mean_of_match_means_yd": 41.80698436128419,
+        "panel_mean_yd": 41.54128671428572
+      },
+      "first": {
+        "matches": 5,
+        "passes": 208,
+        "mean_yd": 41.33360576923077,
+        "mean_of_match_means_yd": 40.978307383720924,
+        "panel_mean_yd": 40.97851899999999
+      },
+      "late": {
+        "matches": 15,
+        "passes": 628,
+        "mean_yd": 41.8228025477707,
+        "mean_of_match_means_yd": 41.30733486929172,
+        "panel_mean_yd": 41.30209320000001
+      }
+    }
+  ]
+}

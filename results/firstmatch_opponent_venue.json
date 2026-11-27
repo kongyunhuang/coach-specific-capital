@@ -1,0 +1,476 @@
+{
+  "note": "Analysis plan in plans/first_match_opponent_venue.md",
+  "generated_by": "firstmatch_opponent_venue.py",
+  "generated_on": "2026-11-18 13:30",
+  "verification_unadjusted": {
+    "result": {
+      "n_events": 21,
+      "n_dims": 33,
+      "jump": 0.48974196617663035,
+      "ceiling": 0.48688686106540235,
+      "jump_over_ceiling": 1.0058640011459345,
+      "n_event_jump_positive": 13,
+      "placebo": {
+        "n": 1000,
+        "mean": 0.0545479941845896,
+        "sd": 0.1351369191352051,
+        "ci95": [
+          -0.19342226025371081,
+          0.3288551257525971
+        ],
+        "max": 0.6159391942620158,
+        "p_greater": 0.002997002997002997
+      },
+      "matched_pre5_points": {
+        "n": 1000,
+        "mean": 0.07874100852086602,
+        "sd": 0.15767646907024332,
+        "ci95": [
+          -0.23046660132523275,
+          0.40143309756246515
+        ],
+        "max": 0.5652323544774165,
+        "p_greater": 0.006993006993006993
+      }
+    },
+    "draws_identical_to_main": true
+  },
+  "adjusted": {
+    "n_events": 21,
+    "n_dims": 33,
+    "jump": 0.506596913640033,
+    "ceiling": 0.5724659166590869,
+    "jump_over_ceiling": 0.8849381227733774,
+    "n_event_jump_positive": 14,
+    "placebo": {
+      "n": 1000,
+      "mean": 0.08617841920472213,
+      "sd": 0.12460901512735939,
+      "ci95": [
+        -0.1553455361672026,
+        0.3432082549099651
+      ],
+      "max": 0.4422824770995805,
+      "p_greater": 0.000999000999000999
+    },
+    "matched_pre5_points": {
+      "n": 1000,
+      "mean": 0.09305289342675468,
+      "sd": 0.13976210164963426,
+      "ci95": [
+        -0.18745225140901442,
+        0.3667705182020736
+      ],
+      "max": 0.5931714379870949,
+      "p_greater": 0.002997002997002997
+    }
+  },
+  "reading": "the first-match shift remains after adjusting for opponent and venue",
+  "sensitivity_per_league_season_fit": {
+    "n_events": 21,
+    "n_dims": 33,
+    "jump": 0.5043348614567571,
+    "ceiling": 0.572518467150216,
+    "jump_over_ceiling": 0.8809058404127091,
+    "n_event_jump_positive": 14,
+    "placebo": {
+      "n": 1000,
+      "mean": 0.0855509097119122,
+      "sd": 0.1241071043193194,
+      "ci95": [
+        -0.15586404593927616,
+        0.33729918859938046
+      ],
+      "max": 0.4467750042517822,
+      "p_greater": 0.000999000999000999
+    },
+    "matched_pre5_points": {
+      "n": 1000,
+      "mean": 0.09382084133569593,
+      "sd": 0.13950869761679194,
+      "ci95": [
+        -0.18342594710384708,
+        0.3664582166753842
+      ],
+      "max": 0.5928481696801411,
+      "p_greater": 0.002997002997002997
+    }
+  },
+  "coefficients": {
+    "team_match_gk_pass_distance": {
+      "b_opp_loo": 0.7280622425130878,
+      "b_home": -0.13746324591354522,
+      "n": 4560
+    },
+    "pass_completion": {
+      "b_opp_loo": 0.782168372249342,
+      "b_home": 0.1331318201401399,
+      "n": 4560
+    },
+    "team_match_op_passes": {
+      "b_opp_loo": 0.8878414084739968,
+      "b_home": 0.2322935543681659,
+      "n": 4560
+    },
+    "team_match_passes": {
+      "b_opp_loo": 0.8927523847414771,
+      "b_home": 0.23407685096613162,
+      "n": 4560
+    },
+    "team_match_possession": {
+      "b_opp_loo": 0.940271840210515,
+      "b_home": 0.2532961078582089,
+      "n": 4560
+    },
+    "team_match_passes_inside_box": {
+      "b_opp_loo": 0.7052212866478542,
+      "b_home": 0.3090027463533487,
+      "n": 4560
+    },
+    "team_match_deep_progressions": {
+      "b_opp_loo": 0.8852666905205078,
+      "b_home": 0.36974347600807367,
+      "n": 4560
+    },
+    "team_match_deep_completions": {
+      "b_opp_loo": 0.7334789379658117,
+      "b_home": 0.3504928582684119,
+      "n": 4560
+    },
+    "team_match_fhalf_pressures_ratio": {
+      "b_opp_loo": 0.850732728788661,
+      "b_home": 0.48325949618566794,
+      "n": 4560
+    },
+    "team_match_aggression": {
+      "b_opp_loo": 0.6609453223306618,
+      "b_home": 0.22837049279025468,
+      "n": 4560
+    },
+    "team_match_aggressive_actions": {
+      "b_opp_loo": 0.9232069826102671,
+      "b_home": -0.013731145024880487,
+      "n": 4560
+    },
+    "team_match_pressures": {
+      "b_opp_loo": 0.8865401558151372,
+      "b_home": -0.04692787396217276,
+      "n": 4560
+    },
+    "team_match_op_passes_conceded": {
+      "b_opp_loo": 0.9627078728526308,
+      "b_home": -0.23275256698189628,
+      "n": 4560
+    },
+    "team_match_total_dribbles": {
+      "b_opp_loo": 0.7575944264486617,
+      "b_home": 0.14084988169152945,
+      "n": 4560
+    },
+    "team_match_possessions": {
+      "b_opp_loo": 0.8522954676239686,
+      "b_home": -0.0008468712013933238,
+      "n": 4560
+    },
+    "team_match_defensive_distance": {
+      "b_opp_loo": 0.8645818777730535,
+      "b_home": 0.4955677273438205,
+      "n": 4560
+    },
+    "team_match_gk_long_pass_ratio": {
+      "b_opp_loo": 0.5126230338462753,
+      "b_home": 0.17903062124450853,
+      "n": 4556
+    },
+    "team_match_np_shot_distance": {
+      "b_opp_loo": 0.5281307549219741,
+      "b_home": -0.10605670978615399,
+      "n": 4560
+    },
+    "team_match_box_cross_ratio": {
+      "b_opp_loo": 0.29636442855130124,
+      "b_home": 0.13711639164897413,
+      "n": 4560
+    },
+    "team_match_deep_progressions_conceded": {
+      "b_opp_loo": 0.9379284251247962,
+      "b_home": -0.37025743128689825,
+      "n": 4560
+    },
+    "team_match_opp_passing_ratio": {
+      "b_opp_loo": 0.9684525843361351,
+      "b_home": -0.13378822386938438,
+      "n": 4560
+    },
+    "team_match_counterpressures": {
+      "b_opp_loo": 0.6420078258082458,
+      "b_home": 0.08092999433286496,
+      "n": 4560
+    },
+    "team_match_ppda": {
+      "b_opp_loo": 0.9155317948106538,
+      "b_home": -0.22031421721216554,
+      "n": 4560
+    },
+    "team_match_crosses_into_box": {
+      "b_opp_loo": 0.7795923072011643,
+      "b_home": 0.4530988900445398,
+      "n": 4560
+    },
+    "team_match_defensive_action_regains": {
+      "b_opp_loo": 0.6737059495187109,
+      "b_home": -0.05188422186867947,
+      "n": 4560
+    },
+    "team_match_high_press_shots": {
+      "b_opp_loo": 0.6655833000469112,
+      "b_home": 0.32564095068615206,
+      "n": 4560
+    },
+    "team_match_pace_towards_goal": {
+      "b_opp_loo": 0.5311398656655595,
+      "b_home": -0.11425292496632666,
+      "n": 4556
+    },
+    "team_match_np_xg_per_shot": {
+      "b_opp_loo": 0.5403661146260433,
+      "b_home": 0.01428171200284667,
+      "n": 4560
+    },
+    "team_match_fhalf_counterpressures_ratio": {
+      "b_opp_loo": 0.751623495922981,
+      "b_home": 0.36963481983590635,
+      "n": 4560
+    },
+    "team_match_pressure_regains": {
+      "b_opp_loo": 0.6731468918288634,
+      "b_home": 0.14440872937613936,
+      "n": 4560
+    },
+    "team_match_counter_attacking_shots": {
+      "b_opp_loo": 0.49518715066291713,
+      "b_home": 0.15423895394001375,
+      "n": 4560
+    },
+    "team_match_directness": {
+      "b_opp_loo": 0.10236177384711337,
+      "b_home": -0.04894267389933264,
+      "n": 4556
+    },
+    "team_match_counterpressure_regains": {
+      "b_opp_loo": 0.5010159888739764,
+      "b_home": 0.10409916373401717,
+      "n": 4560
+    }
+  },
+  "descriptives": {
+    "n_first_match_home": 13,
+    "n_events": 21,
+    "mean_first_opp_ppg": 1.426065162907268,
+    "mean_pred_last5_opp_ppg": 1.3476190476190475,
+    "mean_diff_first_minus_last5": 0.0784461152882206,
+    "sd_diff": 0.6076654950802238,
+    "n_first_opp_weaker": 13,
+    "pred_last5_home_share": 0.4380952380952381,
+    "per_event": [
+      {
+        "club": "Leicester City",
+        "new_coach": "Ruud van Nistelrooy",
+        "first_match_home": 1,
+        "first_opp_ppg": 1.131578947368421,
+        "pred_last5_opp_ppg": 1.1052631578947367,
+        "diff": 0.026315789473684292,
+        "pred_last5_home": 2
+      },
+      {
+        "club": "Everton",
+        "new_coach": "Sean Dyche",
+        "first_match_home": 1,
+        "first_opp_ppg": 2.210526315789474,
+        "pred_last5_opp_ppg": 1.3526315789473684,
+        "diff": 0.8578947368421055,
+        "pred_last5_home": 3
+      },
+      {
+        "club": "Everton",
+        "new_coach": "David Moyes",
+        "first_match_home": 1,
+        "first_opp_ppg": 1.736842105263158,
+        "pred_last5_opp_ppg": 1.763157894736842,
+        "diff": -0.02631578947368407,
+        "pred_last5_home": 2
+      },
+      {
+        "club": "Crystal Palace",
+        "new_coach": "Oliver Glasner",
+        "first_match_home": 1,
+        "first_opp_ppg": 0.631578947368421,
+        "pred_last5_opp_ppg": 1.3421052631578947,
+        "diff": -0.7105263157894737,
+        "pred_last5_home": 3
+      },
+      {
+        "club": "Manchester United",
+        "new_coach": "Ruben Amorim",
+        "first_match_home": 0,
+        "first_opp_ppg": 0.5789473684210527,
+        "pred_last5_opp_ppg": 1.3473684210526318,
+        "diff": -0.7684210526315791,
+        "pred_last5_home": 2
+      },
+      {
+        "club": "West Ham United",
+        "new_coach": "Graham Potter",
+        "first_match_home": 1,
+        "first_opp_ppg": 1.4210526315789473,
+        "pred_last5_opp_ppg": 1.4947368421052631,
+        "diff": -0.0736842105263158,
+        "pred_last5_home": 2
+      },
+      {
+        "club": "Nottingham Forest",
+        "new_coach": "Nuno Espírito Santo",
+        "first_match_home": 1,
+        "first_opp_ppg": 1.263157894736842,
+        "pred_last5_opp_ppg": 1.342105263157895,
+        "diff": -0.07894736842105288,
+        "pred_last5_home": 3
+      },
+      {
+        "club": "Wolverhampton Wanderers",
+        "new_coach": "Vítor Pereira",
+        "first_match_home": 0,
+        "first_opp_ppg": 0.6578947368421053,
+        "pred_last5_opp_ppg": 1.1736842105263157,
+        "diff": -0.5157894736842104,
+        "pred_last5_home": 2
+      },
+      {
+        "club": "Sheffield United",
+        "new_coach": "Chris Wilder",
+        "first_match_home": 1,
+        "first_opp_ppg": 2.1578947368421053,
+        "pred_last5_opp_ppg": 1.342105263157895,
+        "diff": 0.8157894736842104,
+        "pred_last5_home": 2
+      },
+      {
+        "club": "Aston Villa",
+        "new_coach": "Unai Emery",
+        "first_match_home": 1,
+        "first_opp_ppg": 1.9736842105263157,
+        "pred_last5_opp_ppg": 1.0,
+        "diff": 0.9736842105263157,
+        "pred_last5_home": 2
+      },
+      {
+        "club": "Deportivo Alavés",
+        "new_coach": "Eduardo Germán Coudet",
+        "first_match_home": 0,
+        "first_opp_ppg": 1.368421052631579,
+        "pred_last5_opp_ppg": 1.5052631578947369,
+        "diff": -0.13684210526315788,
+        "pred_last5_home": 2
+      },
+      {
+        "club": "Valencia",
+        "new_coach": "Rubén Baraja",
+        "first_match_home": 0,
+        "first_opp_ppg": 1.105263157894737,
+        "pred_last5_opp_ppg": 1.3,
+        "diff": -0.1947368421052631,
+        "pred_last5_home": 3
+      },
+      {
+        "club": "Valencia",
+        "new_coach": "Carlos Corberan",
+        "first_match_home": 1,
+        "first_opp_ppg": 2.210526315789474,
+        "pred_last5_opp_ppg": 1.0526315789473686,
+        "diff": 1.1578947368421053,
+        "pred_last5_home": 2
+      },
+      {
+        "club": "Celta Vigo",
+        "new_coach": "Carlos Carvalhal",
+        "first_match_home": 1,
+        "first_opp_ppg": 1.394736842105263,
+        "pred_last5_opp_ppg": 1.4842105263157894,
+        "diff": -0.08947368421052637,
+        "pred_last5_home": 2
+      },
+      {
+        "club": "Celta Vigo",
+        "new_coach": "Claudio Giráldez",
+        "first_match_home": 0,
+        "first_opp_ppg": 1.0789473684210527,
+        "pred_last5_opp_ppg": 1.4578947368421051,
+        "diff": -0.3789473684210525,
+        "pred_last5_home": 2
+      },
+      {
+        "club": "Sevilla",
+        "new_coach": "José Luis Mendilibar",
+        "first_match_home": 0,
+        "first_opp_ppg": 1.105263157894737,
+        "pred_last5_opp_ppg": 1.3789473684210525,
+        "diff": -0.27368421052631553,
+        "pred_last5_home": 2
+      },
+      {
+        "club": "Getafe",
+        "new_coach": "Pepe Bordalás",
+        "first_match_home": 0,
+        "first_opp_ppg": 0.9736842105263158,
+        "pred_last5_opp_ppg": 1.5842105263157893,
+        "diff": -0.6105263157894735,
+        "pred_last5_home": 2
+      },
+      {
+        "club": "Villarreal",
+        "new_coach": "Quique Setién",
+        "first_match_home": 0,
+        "first_opp_ppg": 1.3421052631578947,
+        "pred_last5_opp_ppg": 1.5526315789473686,
+        "diff": -0.2105263157894739,
+        "pred_last5_home": 2
+      },
+      {
+        "club": "Rayo Vallecano",
+        "new_coach": "Iñigo Pérez",
+        "first_match_home": 1,
+        "first_opp_ppg": 2.5,
+        "pred_last5_opp_ppg": 1.3526315789473684,
+        "diff": 1.1473684210526316,
+        "pred_last5_home": 2
+      },
+      {
+        "club": "Cádiz",
+        "new_coach": "Mauricio Pellegrino",
+        "first_match_home": 1,
+        "first_opp_ppg": 1.7894736842105263,
+        "pred_last5_opp_ppg": 1.1368421052631579,
+        "diff": 0.6526315789473685,
+        "pred_last5_home": 2
+      },
+      {
+        "club": "Real Valladolid",
+        "new_coach": "Paulo Pezzolano",
+        "first_match_home": 1,
+        "first_opp_ppg": 1.3157894736842106,
+        "pred_last5_opp_ppg": 1.2315789473684209,
+        "diff": 0.08421052631578974,
+        "pred_last5_home": 2
+      }
+    ]
+  },
+  "deviations": [
+    "Item 2 of the plan first says to regress within league-season and then that the regression is fitted once over all team-matches with coefficients shared across league-seasons; the more specific second wording is followed and the regression is fitted once over all team-matches. The opponent's leave-one-out mean and the standardization are computed within league-season. Fits per league-season are reported separately as a sensitivity check and do not enter the reading.",
+    "The earlier residualized columns had one regressor with coefficients from np.cov and np.var; here there are two regressors, so ordinary least squares with an intercept is used and the constant is added back to the residuals to keep the original level. A constant shift does not affect the shift at the change.",
+    "The placebo and the form-matched pseudo-changes use the adjusted columns as well, changing only the input columns; the points over the previous five matches used for matching are not adjusted.",
+    "The ceiling is recomputed on the adjusted columns with the same estimator as for the main result.",
+    "The functions are copied from the shape analysis script rather than imported, because importing would rerun that whole analysis and rewrite its result file.",
+    "Opponent strength is the opponent's points per match over the whole league-season, including the match itself."
+  ],
+  "draws_file": "results/firstmatch_opponent_venue.npz"
+}

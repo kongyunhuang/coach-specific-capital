@@ -1,0 +1,161 @@
+league,understat,tm_club_id,tm_name,n_understat,n_cooccur,n_second,similarity
+Bundesliga,Augsburg,167,FC Augsburg,170,170,53,0.84
+Bundesliga,Bayer Leverkusen,15,Bayer 04 Leverkusen,170,170,59,0.91
+Bundesliga,Bayern Munich,27,Bayern Munich,170,170,55,1.0
+Bundesliga,Borussia Dortmund,16,Borussia Dortmund,170,170,57,1.0
+Bundesliga,Borussia M.Gladbach,18,Borussia Mönchengladbach,170,170,48,0.84
+Bundesliga,Darmstadt,105,SV Darmstadt 98,68,68,30,0.75
+Bundesliga,Eintracht Frankfurt,24,Eintracht Frankfurt,170,170,54,1.0
+Bundesliga,FC Cologne,3,1.FC Köln,136,136,45,0.53
+Bundesliga,Fortuna Duesseldorf,38,Fortuna Düsseldorf,34,34,13,0.92
+Bundesliga,Freiburg,60,SC Freiburg,136,136,49,0.84
+Bundesliga,Hamburger SV,41,Hamburger SV,136,136,52,1.0
+Bundesliga,Hannover 96,42,Hannover 96,136,136,47,1.0
+Bundesliga,Hertha Berlin,44,Hertha BSC,170,170,54,0.7
+Bundesliga,Hoffenheim,533,TSG 1899 Hoffenheim,170,170,59,0.69
+Bundesliga,Ingolstadt,4795,FC Ingolstadt 04,68,68,35,0.77
+Bundesliga,Mainz 05,39,1.FSV Mainz 05,170,170,49,0.73
+Bundesliga,Nuernberg,4,1.FC Nuremberg,34,34,15,0.61
+Bundesliga,Paderborn,127,SC Paderborn 07,34,34,20,0.75
+Bundesliga,RasenBallsport Leipzig,23826,RB Leipzig,102,102,35,0.62
+Bundesliga,Schalke 04,33,FC Schalke 04,170,170,54,0.87
+Bundesliga,VfB Stuttgart,79,VfB Stuttgart,136,136,48,1.0
+Bundesliga,Werder Bremen,86,SV Werder Bremen,170,170,54,0.9
+Bundesliga,Wolfsburg,82,VfL Wolfsburg,170,170,54,0.82
+EPL,Arsenal,11,Arsenal FC,190,188,55,0.82
+EPL,Aston Villa,405,Aston Villa,76,75,32,1.0
+EPL,Bournemouth,989,AFC Bournemouth,152,151,50,0.85
+EPL,Brighton,1237,Brighton & Hove Albion,76,76,38,0.53
+EPL,Burnley,1132,Burnley FC,152,150,69,0.82
+EPL,Cardiff,603,Cardiff City,38,38,17,0.74
+EPL,Chelsea,631,Chelsea FC,190,188,56,0.82
+EPL,Crystal Palace,873,Crystal Palace,190,185,65,1.0
+EPL,Everton,29,Everton FC,190,187,56,0.82
+EPL,Fulham,931,Fulham FC,38,37,19,0.8
+EPL,Huddersfield,1110,Huddersfield Town,76,76,45,0.83
+EPL,Hull,3008,Hull City,76,73,34,0.62
+EPL,Leicester,1003,Leicester City,190,188,68,0.78
+EPL,Liverpool,31,Liverpool FC,190,187,60,0.86
+EPL,Manchester City,281,Manchester City,190,187,54,1.0
+EPL,Manchester United,985,Manchester United,190,187,54,1.0
+EPL,Middlesbrough,641,Middlesbrough FC,38,37,17,0.9
+EPL,Newcastle United,762,Newcastle United,152,152,49,1.0
+EPL,Norwich,1123,Norwich City,38,38,23,0.74
+EPL,Queens Park Rangers,1039,Queens Park Rangers,38,38,20,1.0
+EPL,Southampton,180,Southampton FC,190,189,60,0.88
+EPL,Stoke,512,Stoke City,152,148,48,0.67
+EPL,Sunderland,289,Sunderland AFC,114,113,51,0.83
+EPL,Swansea,2288,Swansea City,152,147,57,0.74
+EPL,Tottenham,148,Tottenham Hotspur,190,186,54,0.69
+EPL,Watford,1010,Watford FC,152,148,58,0.82
+EPL,West Bromwich Albion,984,West Bromwich Albion,152,149,65,1.0
+EPL,West Ham,379,West Ham United,190,190,50,0.7
+EPL,Wolverhampton Wanderers,543,Wolverhampton Wanderers,38,38,21,1.0
+La liga,Alaves,1108,Deportivo Alavés,114,112,24,0.45
+La liga,Almeria,3302,UD Almería,38,38,18,0.71
+La liga,Athletic Club,621,Athletic Bilbao,190,189,52,0.79
+La liga,Atletico Madrid,13,Atlético de Madrid,190,185,52,0.85
+La liga,Barcelona,131,FC Barcelona,190,187,52,0.86
+La liga,Celta Vigo,940,Celta de Vigo,190,177,51,0.87
+La liga,Cordoba,993,Córdoba CF,38,38,10,0.71
+La liga,Deportivo La Coruna,897,Deportivo de La Coruña,152,139,44,0.88
+La liga,Eibar,1533,SD Eibar,190,182,47,0.77
+La liga,Elche,1531,Elche CF,38,38,16,0.77
+La liga,Espanyol,714,RCD Espanyol Barcelona,190,186,40,0.53
+La liga,Getafe,3709,Getafe CF,152,150,33,0.8
+La liga,Girona,12321,Girona FC,76,76,18,0.8
+La liga,Granada,16795,Granada CF,114,109,25,0.82
+La liga,Las Palmas,472,UD Las Palmas,114,103,26,0.87
+La liga,Leganes,1244,CD Leganés,114,112,29,0.71
+La liga,Levante,3368,Levante UD,152,147,35,0.82
+La liga,Malaga,1084,Málaga CF,152,142,40,0.67
+La liga,Osasuna,331,CA Osasuna,38,38,9,0.82
+La liga,Rayo Vallecano,367,Rayo Vallecano,114,108,32,1.0
+La liga,Real Betis,150,Real Betis Balompié,152,138,33,0.69
+La liga,Real Madrid,418,Real Madrid,190,187,51,1.0
+La liga,Real Sociedad,681,Real Sociedad,190,180,51,1.0
+La liga,Real Valladolid,366,Real Valladolid CF,38,38,13,0.91
+La liga,SD Huesca,5358,SD Huesca,38,38,11,1.0
+La liga,Sevilla,368,Sevilla FC,190,184,46,0.82
+La liga,Sporting Gijon,2448,Sporting Gijón,76,74,20,0.93
+La liga,Valencia,1049,Valencia CF,190,185,45,0.84
+La liga,Villarreal,1050,Villarreal CF,190,186,48,0.87
+Ligue 1,Amiens,1416,Amiens SC,76,76,24,0.8
+Ligue 1,Angers,1420,Angers SCO,152,151,45,0.75
+Ligue 1,Bordeaux,40,FC Girondins Bordeaux,190,188,47,0.55
+Ligue 1,Caen,1162,SM Caen,190,189,51,0.73
+Ligue 1,Dijon,2969,Dijon FCO,114,113,47,0.71
+Ligue 1,Evian Thonon Gaillard,14171,Thonon Évian Grand Genève FC,38,38,19,0.41
+Ligue 1,GFC Ajaccio,3558,GFC Ajaccio,38,38,19,1.0
+Ligue 1,Guingamp,855,EA Guingamp,190,187,57,0.84
+Ligue 1,Lens,826,RC Lens,38,38,19,0.73
+Ligue 1,Lille,1082,LOSC Lille,190,188,51,0.67
+Ligue 1,Lorient,1158,FC Lorient,114,113,41,0.82
+Ligue 1,Lyon,1041,Olympique Lyon,189,179,43,0.44
+Ligue 1,Marseille,244,Olympique Marseille,190,178,45,0.64
+Ligue 1,Metz,347,FC Metz,114,114,33,0.73
+Ligue 1,Monaco,162,AS Monaco,190,185,43,0.8
+Ligue 1,Montpellier,969,Montpellier HSC,190,189,62,0.85
+Ligue 1,Nancy,1159,AS Nancy-Lorraine,38,38,20,0.45
+Ligue 1,Nantes,995,FC Nantes,190,187,51,0.8
+Ligue 1,Nice,417,OGC Nice,190,189,61,0.67
+Ligue 1,Nimes,1160,Nîmes Olympique,38,38,15,0.4
+Ligue 1,Paris Saint Germain,583,Paris Saint-Germain,190,182,49,0.95
+Ligue 1,Reims,1421,Stade Reims,114,114,35,0.62
+Ligue 1,Rennes,273,Stade Rennais FC,190,186,50,0.45
+Ligue 1,SC Bastia,595,SC Bastia,113,113,40,1.0
+Ligue 1,Saint-Etienne,618,AS Saint-Étienne,190,182,43,0.83
+Ligue 1,Strasbourg,667,RC Strasbourg Alsace,76,76,22,0.67
+Ligue 1,Toulouse,415,FC Toulouse,190,189,59,0.84
+Ligue 1,Troyes,1095,ESTAC Troyes,76,76,30,0.67
+RFPL,Amkar,4128,Amkar Perm,120,120,30,0.67
+RFPL,Anzhi Makhachkala,2700,Anzhi Makhachkala ( -2022),120,120,24,0.79
+RFPL,Arsenal Tula,3729,Arsenal Tula,120,120,27,1.0
+RFPL,CSKA Moscow,2410,PFK CSKA Moskva,150,150,29,0.62
+RFPL,Dinamo Moscow,121,FK Dinamo Moskva,120,120,33,0.69
+RFPL,FC Krasnodar,16704,FK Krasnodar,150,150,36,0.92
+RFPL,FC Orenburg,14589,FC Orenburg,60,60,16,1.0
+RFPL,FC Rostov,1083,FK Rostov,150,150,40,0.89
+RFPL,FC Ufa,28095,FK Ufa,150,149,32,0.83
+RFPL,FC Yenisey Krasnoyarsk,3714,Enisey Krasnoyarsk,30,30,9,0.9
+RFPL,FK Akhmat,3725,RFK Akhmat Grozny,150,150,29,0.69
+RFPL,Krylya Sovetov Samara,2696,PFK Krylya Sovetov Samara,90,90,18,0.91
+RFPL,Kuban Krasnodar,2439,Kuban Krasnodar (-2018),60,60,14,0.79
+RFPL,Lokomotiv Moscow,932,"Футбольный клуб ""Локомотив"" Москва",150,150,31,0.04
+RFPL,Mordovya,11126,Mordovia Saransk (-2020),60,60,15,0.44
+RFPL,Rubin Kazan,2698,FC Rubin Kazan,150,149,34,0.88
+RFPL,SKA-Khabarovsk,3690,SKA Khabarovsk,30,30,10,0.93
+RFPL,Spartak Moscow,232,FK Spartak Moskva,150,150,40,0.71
+RFPL,Tom Tomsk,3691,Tom Tomsk,30,30,9,1.0
+RFPL,Torpedo Moscow,1186,Torpedo Moscow,30,30,8,1.0
+RFPL,Tosno,40426,FC Tosno (-2018),30,30,10,0.48
+RFPL,Ural,11127,Ural Yekaterinburg,150,150,35,0.36
+RFPL,Zenit St. Petersburg,964,AO FK Zenit Sankt-Peterburg,150,150,36,0.72
+Serie A,AC Milan,5,AC Milan,190,188,69,1.0
+Serie A,Atalanta,800,Atalanta BC,190,189,78,0.84
+Serie A,Benevento,4171,Benevento Calcio,38,38,19,0.72
+Serie A,Bologna,1025,Bologna Football Club 1909,152,151,59,0.42
+Serie A,Cagliari,1390,Cagliari Calcio,152,151,58,0.7
+Serie A,Carpi,4102,AC Carpi,38,38,18,0.77
+Serie A,Cesena,1429,Cesena FC,38,38,22,0.8
+Serie A,Chievo,862,Chievo Verona,190,189,71,0.63
+Serie A,Crotone,4083,FC Crotone,76,76,40,0.82
+Serie A,Empoli,749,FC Empoli,152,151,49,0.8
+Serie A,Fiorentina,430,ACF Fiorentina,190,188,78,0.83
+Serie A,Frosinone,8970,Frosinone Calcio,76,76,31,0.72
+Serie A,Genoa,252,Genoa CFC,190,190,73,0.71
+Serie A,Inter,46,Inter Milan,190,188,75,0.62
+Serie A,Juventus,506,Juventus FC,190,189,61,0.84
+Serie A,Lazio,398,Società Sportiva Lazio S.p.A.,190,190,79,0.29
+Serie A,Napoli,6195,SSC Napoli,190,187,59,0.75
+Serie A,Palermo,458,Palermo FC,114,112,45,0.82
+Serie A,Parma,130,Parma Calcio 1913,38,38,18,0.45
+Serie A,Parma Calcio 1913,130,Parma Calcio 1913,38,38,17,1.0
+Serie A,Pescara,2921,Delfino Pescara 1936,38,38,22,0.52
+Serie A,Roma,12,Associazione Sportiva Roma,190,189,68,0.27
+Serie A,SPAL 2013,2722,SPAL,76,76,34,0.62
+Serie A,Sampdoria,1038,UC Sampdoria,190,190,78,0.86
+Serie A,Sassuolo,6574,US Sassuolo,190,189,71,0.84
+Serie A,Torino,416,Torino FC,190,190,78,0.8
+Serie A,Udinese,410,Udinese Calcio,190,189,79,0.67
+Serie A,Verona,276,Hellas Verona,114,114,47,0.63

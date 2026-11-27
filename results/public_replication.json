@@ -1,0 +1,192 @@
+{
+  "note": "Analysis plan in plans/public_replication.md.",
+  "data": {
+    "understat_matches": 10329,
+    "matched": 10329,
+    "unmatched": 0,
+    "score_agreement": 0.9999031852066996,
+    "team_matches": 20658,
+    "missing_manager": 0,
+    "missing_style": 0,
+    "spells": 621,
+    "coaches": 404,
+    "clubs": 159,
+    "in_season_changes": 261,
+    "dim_corr": {
+      "press": {
+        "press": 1.0,
+        "conceded": 0.411,
+        "retention": 0.205,
+        "progression": 0.294
+      },
+      "conceded": {
+        "press": 0.411,
+        "conceded": 1.0,
+        "retention": 0.294,
+        "progression": 0.28
+      },
+      "retention": {
+        "press": 0.205,
+        "conceded": 0.294,
+        "retention": 1.0,
+        "progression": 0.411
+      },
+      "progression": {
+        "press": 0.294,
+        "conceded": 0.28,
+        "retention": 0.411,
+        "progression": 1.0
+      }
+    }
+  },
+  "portability": {
+    "n_pairs": 128,
+    "n_coaches": 95,
+    "n_pairs_with_alternatives": 126,
+    "obs_l1": 0.32572107547104734,
+    "null_l1": 0.35664227965151063,
+    "p_l1": 0.0007499625018749063,
+    "dims": {
+      "press": {
+        "obs": 0.2895387209776644,
+        "null": 0.3410120363606833,
+        "ratio": 0.8490571889123106,
+        "p": 0.0012499375031248437
+      },
+      "conceded": {
+        "obs": 0.2512646888232666,
+        "null": 0.27756321992553373,
+        "ratio": 0.9052521039735644,
+        "p": 0.019099045047747613
+      },
+      "retention": {
+        "obs": 0.38291312345974793,
+        "null": 0.4059724517145893,
+        "ratio": 0.9431997709266915,
+        "p": 0.11874406279686016
+      },
+      "progression": {
+        "obs": 0.37916776862351054,
+        "null": 0.4020214106052363,
+        "ratio": 0.9431531719981779,
+        "p": 0.07429628518574072
+      }
+    },
+    "two_by_two": {
+      "same_coach_diff_club": 0.32572107547104734,
+      "consecutive_coaches_same_club": 0.2525066099416827,
+      "n_consecutive": 253,
+      "diff_coach_diff_club_null": 0.35664227965151063
+    }
+  },
+  "results_after_change": {
+    "itt": {
+      "n_treated": 208,
+      "n_events_skipped": 0,
+      "n_candidates": 11620,
+      "treated_pre5_ppg": 0.7221153846153846,
+      "treated": 0.5235576923076923,
+      "control_mean": 0.44999567307692306,
+      "control_ci95": [
+        0.3918269230769231,
+        0.509639423076923
+      ],
+      "p_treated_greater": 0.008991008991008992,
+      "diff": 0.07356201923076927,
+      "diff_ci95": [
+        -0.014423076923076983,
+        0.15673076923076917
+      ],
+      "control_changed_within10": 0.23869230769230768
+    },
+    "survivor": {
+      "n_treated": 140,
+      "n_pool_spells": 294,
+      "n_candidates": 9834,
+      "treated": 0.6049999999999999,
+      "control_mean": 0.5425442857142857,
+      "control_ci95": [
+        0.4785357142857143,
+        0.6143214285714286
+      ],
+      "p_treated_greater": 0.053946053946053944,
+      "diff": 0.06245571428571417,
+      "diff_ci95": [
+        -0.03787500000000006,
+        0.16001785714285718
+      ]
+    }
+  },
+  "hiring_card": {
+    "n_appointments": 121,
+    "n_coaches": 90,
+    "mae": {
+      "keep": 0.31158207596841175,
+      "import_coach": 0.3885169181157164,
+      "shrink_half": 0.300697415342669,
+      "equal_blend": 0.29939244981536267
+    },
+    "mae_by_dim": {
+      "press": {
+        "keep": 0.37381177500798085,
+        "import_coach": 0.368958751541621,
+        "shrink_half": 0.323195185816574,
+        "equal_blend": 0.3266900413221993
+      },
+      "conceded": {
+        "keep": 0.2935859246483506,
+        "import_coach": 0.30902834052169603,
+        "shrink_half": 0.26299259971230865,
+        "equal_blend": 0.2615720006253271
+      },
+      "retention": {
+        "keep": 0.3121936044473262,
+        "import_coach": 0.43641096204468627,
+        "shrink_half": 0.3150115689299113,
+        "equal_blend": 0.30810655958397604
+      },
+      "progression": {
+        "keep": 0.26673699976998927,
+        "import_coach": 0.43966961835486235,
+        "shrink_half": 0.3015903069118821,
+        "equal_blend": 0.3012011977299483
+      }
+    },
+    "placebo": {
+      "n": 10000,
+      "mean": 0.33770986966981087,
+      "p2_5": 0.3209216718728859,
+      "min": 0.29997098268101124,
+      "share_le_real": 0.0
+    },
+    "direction": {
+      "blend": 300,
+      "mean_reversion": 308,
+      "cells": 484
+    },
+    "blend_beats_shrink_share_appointments": 0.512396694214876
+  },
+  "installation": {
+    "n_events": 140,
+    "jump": -0.009919167569073573,
+    "jump_ci95": [
+      -0.19805722724484,
+      0.1961136429331219
+    ],
+    "ceiling": 0.3052455801382138,
+    "ratio_to_ceiling": -0.03249569597234535,
+    "mean_1_5_minus_pre": 0.12889765655528002,
+    "mean_1_10_minus_pre": 0.14831671388200135,
+    "slope_1_10": 0.012932004650702334,
+    "placebo": {
+      "n": 1000,
+      "pseudo_per_draw": 140,
+      "mean": 0.01020926204235436,
+      "ci95": [
+        -0.20853926102489578,
+        0.21404863013701866
+      ],
+      "p_greater": 0.5894105894105894
+    }
+  }
+}

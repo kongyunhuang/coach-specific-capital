@@ -1,0 +1,42 @@
+{
+  "note": "Analysis plan in plans/reassignments_without_degenerate_pairs.md",
+  "generated_by": "derangement_exclusion.py",
+  "n_derangements": 1854,
+  "n_with_same_spell_pair": 768,
+  "n_with_any_degenerate_pair": 974,
+  "n_kept": 880,
+  "degenerate_pairs": [
+    "West Ham United gets Julen Lopetegui",
+    "AFC Bournemouth gets Gary O'Neil",
+    "West Ham United gets David Moyes",
+    "Wolverhampton Wanderers gets Julen Lopetegui"
+  ],
+  "lam": {
+    "3": {
+      "own": 0.528831880703828,
+      "all_mean": 0.3009133893262731,
+      "all_max": 0.6016055898709154,
+      "kept_mean": 0.30279804139251726,
+      "kept_max": 0.6016055898709154,
+      "kept_share_at_or_above_own": 0.007954545454545454
+    },
+    "10": {
+      "own": 0.4699634683708881,
+      "all_mean": 0.29475293669785735,
+      "all_max": 0.43404194033725835,
+      "kept_mean": 0.29384689093269645,
+      "kept_max": 0.405344796470686,
+      "kept_share_at_or_above_own": 0.0
+    }
+  },
+  "card": {
+    "own": 0.12115698206310092,
+    "all_mean": 0.19357198552639157,
+    "all_min": 0.12808657242999014,
+    "kept_mean": 0.19425216067228948,
+    "kept_min": 0.1396336936009021,
+    "kept_n_at_or_below_own": 0,
+    "keep_predecessor": 0.19315143268000606,
+    "shrink_half": 0.15737849183277222
+  }
+}

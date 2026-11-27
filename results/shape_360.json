@@ -1,0 +1,936 @@
+{
+  "note": "Analysis plan in plans/shape_360.md; readings and departures from the plan are under readings and deviations.",
+  "generated_by": "shape_360_analysis.py",
+  "generated_on": "2026-11-18 12:42",
+  "coord_check": {
+    "n_frames": 3007,
+    "n_unmatched": 0,
+    "shot_frames_opp_keeper_x_median": 117.4,
+    "shot_frames_opp_keeper_x_min": 112.0,
+    "n_shot_keeper": 6,
+    "onball_frames_defending_keeper_x_median": 114.6,
+    "onball_frames_defending_keeper_share_x_gt_60": 0.9955156950672646,
+    "onball_frames_attacking_keeper_x_median": 8.55,
+    "actor_vs_event_location_median_dist": 0.0,
+    "actor_vs_event_location_share_lt_0_5": 1.0,
+    "n_actor": 3007,
+    "pressure_vs_rotated180_median_dist": 2.899999999999996,
+    "pressure_vs_xflip_only_median_dist": 43.841190677261494,
+    "n_pressure_pairs": 359,
+    "verdict": "coordinate convention confirmed"
+  },
+  "features": {
+    "n_matches_in_parquet": 2280,
+    "n_panel_matches": 2280,
+    "matches_missing": [],
+    "extraction_minutes": 8.72997141679128,
+    "skipped_after_retries": [],
+    "unmatched_frames": 0,
+    "onball_frames_actor_not_possession_team": 201140,
+    "off_frames_kept_share": 0.9574512601534847,
+    "on_frames_kept_share": 0.9757560719022167,
+    "coverage": {
+      "shp_def_line_height": {
+        "n_team_matches": 4560,
+        "median_frames": 1113.0,
+        "p05_frames": 633.0
+      },
+      "shp_def_depth": {
+        "n_team_matches": 4560,
+        "median_frames": 1113.0,
+        "p05_frames": 633.0
+      },
+      "shp_def_width": {
+        "n_team_matches": 4560,
+        "median_frames": 1113.0,
+        "p05_frames": 633.0
+      },
+      "shp_def_goal_side": {
+        "n_team_matches": 4560,
+        "median_frames": 1113.0,
+        "p05_frames": 633.0
+      },
+      "shp_def_tightness": {
+        "n_team_matches": 4560,
+        "median_frames": 1113.0,
+        "p05_frames": 633.0
+      },
+      "shp_def_not_broken": {
+        "n_team_matches": 4560,
+        "median_frames": 400.0,
+        "p05_frames": 232.0
+      },
+      "shp_def_no_space_receipt": {
+        "n_team_matches": 4560,
+        "median_frames": 383.0,
+        "p05_frames": 218.0
+      },
+      "shp_att_height": {
+        "n_team_matches": 4560,
+        "median_frames": 1138.0,
+        "p05_frames": 643.95
+      },
+      "shp_att_width": {
+        "n_team_matches": 4560,
+        "median_frames": 1138.0,
+        "p05_frames": 643.95
+      },
+      "shp_att_line_breaking": {
+        "n_team_matches": 4560,
+        "median_frames": 408.0,
+        "p05_frames": 237.0
+      },
+      "shp_att_space_receipt": {
+        "n_team_matches": 4560,
+        "median_frames": 391.0,
+        "p05_frames": 222.0
+      },
+      "shp_att_receipt_distance": {
+        "n_team_matches": 4560,
+        "median_frames": 391.0,
+        "p05_frames": 222.0
+      }
+    }
+  },
+  "descriptive_validity_corr_team_match": {
+    "shp_def_line_height~team_match_defensive_distance": 0.7032023212208801,
+    "shp_att_height~team_match_possession": 0.5683565001127758,
+    "shp_def_tightness~team_match_ppda": -0.5355707928122478
+  },
+  "reliability": {
+    "rule": "odd-even split over spells of at least ten matches, above 0.4 after the Spearman-Brown correction",
+    "n_spells_ge10": 102,
+    "metrics": {
+      "shp_def_line_height": {
+        "r_half": 0.7787386766293823,
+        "r_SB": 0.8756077403174836,
+        "n_spells": 102,
+        "family": "OFF",
+        "kept": true
+      },
+      "shp_def_depth": {
+        "r_half": 0.6300968095250116,
+        "r_SB": 0.77307900468637,
+        "n_spells": 102,
+        "family": "OFF",
+        "kept": true
+      },
+      "shp_def_width": {
+        "r_half": 0.7526309492098833,
+        "r_SB": 0.8588584488356577,
+        "n_spells": 102,
+        "family": "OFF",
+        "kept": true
+      },
+      "shp_def_goal_side": {
+        "r_half": 0.6609634329952944,
+        "r_SB": 0.7958795718980369,
+        "n_spells": 102,
+        "family": "OFF",
+        "kept": true
+      },
+      "shp_def_tightness": {
+        "r_half": 0.7510137373239686,
+        "r_SB": 0.8578045064017882,
+        "n_spells": 102,
+        "family": "OFF",
+        "kept": true
+      },
+      "shp_def_not_broken": {
+        "r_half": 0.6000923898277105,
+        "r_SB": 0.7500721753852292,
+        "n_spells": 102,
+        "family": "OFF",
+        "kept": true
+      },
+      "shp_def_no_space_receipt": {
+        "r_half": 0.5909006327194732,
+        "r_SB": 0.7428504591256492,
+        "n_spells": 102,
+        "family": "OFF",
+        "kept": true
+      },
+      "shp_att_height": {
+        "r_half": 0.6476304475655369,
+        "r_SB": 0.7861355664098656,
+        "n_spells": 102,
+        "family": "ON",
+        "kept": true
+      },
+      "shp_att_width": {
+        "r_half": 0.822538318896233,
+        "r_SB": 0.9026293827329559,
+        "n_spells": 102,
+        "family": "ON",
+        "kept": true
+      },
+      "shp_att_line_breaking": {
+        "r_half": 0.8378525086498545,
+        "r_SB": 0.9117733928119922,
+        "n_spells": 102,
+        "family": "ON",
+        "kept": true
+      },
+      "shp_att_space_receipt": {
+        "r_half": 0.8338699811858511,
+        "r_SB": 0.9094101432934069,
+        "n_spells": 102,
+        "family": "ON",
+        "kept": true
+      },
+      "shp_att_receipt_distance": {
+        "r_half": 0.7417768027278854,
+        "r_SB": 0.8517472520774774,
+        "n_spells": 102,
+        "family": "ON",
+        "kept": true
+      }
+    },
+    "kept": [
+      "shp_def_line_height",
+      "shp_def_depth",
+      "shp_def_width",
+      "shp_def_goal_side",
+      "shp_def_tightness",
+      "shp_def_not_broken",
+      "shp_def_no_space_receipt",
+      "shp_att_height",
+      "shp_att_width",
+      "shp_att_line_breaking",
+      "shp_att_space_receipt",
+      "shp_att_receipt_distance"
+    ],
+    "dropped": [],
+    "kept_off": [
+      "shp_def_line_height",
+      "shp_def_depth",
+      "shp_def_width",
+      "shp_def_goal_side",
+      "shp_def_tightness",
+      "shp_def_not_broken",
+      "shp_def_no_space_receipt"
+    ],
+    "kept_on": [
+      "shp_att_height",
+      "shp_att_width",
+      "shp_att_line_breaking",
+      "shp_att_space_receipt",
+      "shp_att_receipt_distance"
+    ]
+  },
+  "verification_33": {
+    "portability": {
+      "n_pairs": 9,
+      "n_dims": 33,
+      "n_perm": 20000,
+      "seed": 20260831,
+      "obs_l1": 0.30682501852830274,
+      "null_l1": 0.391329136960106,
+      "p_l1": 0.0010499475026248687,
+      "obs_r": 0.39067295415739123,
+      "null_r": 0.12749796201504632,
+      "p_r": 0.0095995200239988
+    },
+    "families": {
+      "OUT": {
+        "ratio": 0.7689556752792237,
+        "p_one_sided": 0.0016999150042497876,
+        "n_dims": 12
+      },
+      "CONCEDED": {
+        "ratio": 0.606860773026976,
+        "p_one_sided": 4.999750012499375e-05,
+        "n_dims": 3
+      },
+      "POSS": {
+        "ratio": 0.8077567688464484,
+        "p_one_sided": 0.04954752262386881,
+        "n_dims": 8
+      },
+      "PROG": {
+        "ratio": 0.8874036959233866,
+        "p_one_sided": 0.10464476776161193,
+        "n_dims": 10
+      }
+    },
+    "first_match": {
+      "n_events": 21,
+      "n_dims": 33,
+      "jump": 0.48974196617663035,
+      "placebo": {
+        "n_draws": 1000,
+        "null_mean": 0.0545479941845896,
+        "null_sd": 0.1351369191352051,
+        "null_ci95": [
+          -0.19342226025371081,
+          0.3288551257525971
+        ],
+        "null_max": 0.6159391942620158,
+        "p_greater": 0.002997002997002997
+      },
+      "matched_pre5_points": {
+        "n_rep": 1000,
+        "caliper_widened": 0,
+        "null_mean": 0.07874100852086602,
+        "null_sd": 0.15767646907024332,
+        "null_ci95": [
+          -0.23046660132523275,
+          0.40143309756246515
+        ],
+        "null_max": 0.5652323544774165,
+        "p_greater": 0.006993006993006993
+      }
+    },
+    "card": {
+      "keep": 0.19315143268000606,
+      "import_coach": 0.20135877700204374,
+      "equal_blend": 0.12115698206310092,
+      "shrink_half": 0.15737849183277222,
+      "G": 0.23015540019381853,
+      "direction_correct": 25,
+      "direction_mean_reversion": 20,
+      "placebo_mean": 0.19357198552639157,
+      "placebo_min": 0.12808657242999014,
+      "n_placebo_le_real": 0,
+      "n_placebo_lt_real": 0
+    },
+    "all_match_main_analysis": true
+  },
+  "portability": {
+    "per_metric": {
+      "shp_def_line_height": {
+        "obs": 0.26865302243452727,
+        "null": 0.42557253697577024,
+        "ratio": 0.631274340077595,
+        "p": 0.03399830008499575
+      },
+      "shp_def_depth": {
+        "obs": 0.5879277352847265,
+        "null": 0.6948232573478926,
+        "ratio": 0.8461543695713624,
+        "p": 0.07019649017549122
+      },
+      "shp_def_width": {
+        "obs": 0.45391096955827354,
+        "null": 0.5100228870057776,
+        "ratio": 0.8899815696959725,
+        "p": 0.24473776311184442
+      },
+      "shp_def_goal_side": {
+        "obs": 0.24594399555189106,
+        "null": 0.3963420864855029,
+        "ratio": 0.6205346440312667,
+        "p": 0.00014999250037498125
+      },
+      "shp_def_tightness": {
+        "obs": 0.2826837414685471,
+        "null": 0.456189210443521,
+        "ratio": 0.6196633655445585,
+        "p": 0.020998950052497377
+      },
+      "shp_def_not_broken": {
+        "obs": 0.35194062543870225,
+        "null": 0.4596033623352123,
+        "ratio": 0.7657485873265085,
+        "p": 0.11854407279636019
+      },
+      "shp_def_no_space_receipt": {
+        "obs": 0.2527934971612178,
+        "null": 0.4083393625694478,
+        "ratio": 0.6190769745305273,
+        "p": 0.004199790010499475
+      },
+      "shp_att_height": {
+        "obs": 0.2267080904130302,
+        "null": 0.4535707797439135,
+        "ratio": 0.49982957575227793,
+        "p": 4.999750012499375e-05
+      },
+      "shp_att_width": {
+        "obs": 0.5932919093647958,
+        "null": 0.5909317673280486,
+        "ratio": 1.0039939332546273,
+        "p": 0.5162741862906854
+      },
+      "shp_att_line_breaking": {
+        "obs": 0.5417889945940537,
+        "null": 0.6672568708949718,
+        "ratio": 0.8119646544326599,
+        "p": 0.08989550522473877
+      },
+      "shp_att_space_receipt": {
+        "obs": 0.5870178756739116,
+        "null": 0.6326714385704535,
+        "ratio": 0.9278400128197696,
+        "p": 0.35003249837508127
+      },
+      "shp_att_receipt_distance": {
+        "obs": 0.437561376654803,
+        "null": 0.4488660991578757,
+        "ratio": 0.9748149336198888,
+        "p": 0.45497725113744314
+      }
+    },
+    "families": {
+      "OFF": {
+        "ratio": 0.7132048358253986,
+        "p_one_sided": 9.99950002499875e-05,
+        "n_dims": 7
+      },
+      "ON": {
+        "ratio": 0.8436886219758446,
+        "p_one_sided": 0.07234638268086596,
+        "n_dims": 5
+      }
+    },
+    "vector": {
+      "n_pairs": 9,
+      "n_dims": 12,
+      "n_perm": 20000,
+      "seed": 20260831,
+      "obs_l1": 0.4025184861332067,
+      "null_l1": 0.5120158049048665,
+      "p_l1": 4.999750012499375e-05,
+      "obs_r": 0.25272578352356767,
+      "null_r": -0.054934443480427045,
+      "p_r": 4.999750012499375e-05
+    },
+    "coaches": [
+      "David Moyes",
+      "Quique Sánchez Flores",
+      "Graham Potter",
+      "Andoni Iraola",
+      "Julen Lopetegui",
+      "Jagoba Arrasate",
+      "Diego Martínez Penas",
+      "García Pimienta",
+      "Gary O'Neil"
+    ]
+  },
+  "first_match": {
+    "shape": {
+      "n_events": 21,
+      "n_dims": 12,
+      "jump": 0.45332260650510253,
+      "placebo": {
+        "n_draws": 1000,
+        "null_mean": 0.06681860263515182,
+        "null_sd": 0.1908455126557516,
+        "null_ci95": [
+          -0.30647965425628976,
+          0.4469095330360754
+        ],
+        "null_max": 0.7172396493078833,
+        "p_greater": 0.02197802197802198
+      },
+      "matched_pre5_points": {
+        "n_rep": 1000,
+        "caliper_widened": 0,
+        "null_mean": 0.10182920751377296,
+        "null_sd": 0.21449189248922151,
+        "null_ci95": [
+          -0.2872675399314858,
+          0.531488570169355
+        ],
+        "null_max": 0.8739898137158909,
+        "p_greater": 0.058941058941058944
+      }
+    },
+    "combined_33_plus_shape": {
+      "n_events": 21,
+      "n_dims": 45,
+      "jump": 0.4783221279266552
+    },
+    "events_33_only": {
+      "jump": 0.48974196617663035
+    }
+  },
+  "card": {
+    "shape_families": {
+      "keep": 0.1383767390071909,
+      "import_coach": 0.22455565504770436,
+      "equal_blend": 0.1151137969352781,
+      "shrink_half": 0.11946031584176553,
+      "G": 0.03638462593925118,
+      "direction_correct": 10,
+      "direction_mean_reversion": 9,
+      "placebo_mean": 0.13451621681271542,
+      "placebo_min": 0.090793364049341,
+      "n_placebo_le_real": 262,
+      "n_placebo_lt_real": 262
+    },
+    "families_used": [
+      "OFF",
+      "ON"
+    ],
+    "appointments": [
+      "David Moyes to Everton",
+      "Graham Potter to West Ham United",
+      "Andoni Iraola to AFC Bournemouth",
+      "Julen Lopetegui to West Ham United",
+      "Jagoba Arrasate to Mallorca",
+      "García Pimienta to Sevilla",
+      "Gary O'Neil to Wolverhampton Wanderers"
+    ],
+    "beats_all_three": true,
+    "derangement_share_le_real": 0.1413160733549083
+  },
+  "readings": {
+    "1_portability": "the defensive shape travels with the coach",
+    "2_first_match": "the shape also changes in the first match",
+    "3_card": "the card does not hold for shape; at least 5 percent of the reassignments are no worse than the true assignment"
+  },
+  "supplement": {
+    "note": "Descriptive additions to the reported results; they do not change the readings.",
+    "drop_line_height": {
+      "off_family_6": {
+        "ratio": 0.7268599184500326,
+        "p_one_sided": 0.00034998250087495624,
+        "n_dims": 6
+      },
+      "vector_11": {
+        "n_pairs": 9,
+        "n_dims": 11,
+        "n_perm": 20000,
+        "seed": 20260831,
+        "obs_l1": 0.4146880737421775,
+        "null_l1": 0.5198742838075116,
+        "p_l1": 4.999750012499375e-05,
+        "obs_r": 0.23431102860907915,
+        "null_r": -0.06751833442320211,
+        "p_r": 9.99950002499875e-05
+      },
+      "item1_alone": {
+        "obs": 0.26865302243452727,
+        "null": 0.42557253697577024,
+        "ratio": 0.631274340077595,
+        "p": 0.03399830008499575
+      },
+      "corr_item8_item1": {
+        "team_match": 0.5963746293166033,
+        "spell_ge10": 0.7572969737508951,
+        "n_spells_ge10": 102
+      }
+    },
+    "nine_coaches": {
+      "rows": [
+        {
+          "coach": "David Moyes",
+          "obs": 0.454491196963617,
+          "n_alts": 4,
+          "mean_alt": 0.46173353144523993,
+          "closer_than_all": false,
+          "closer_than_mean": true,
+          "rank": 2
+        },
+        {
+          "coach": "Quique Sánchez Flores",
+          "obs": 0.4976482399655344,
+          "n_alts": 4,
+          "mean_alt": 0.7073766331157288,
+          "closer_than_all": true,
+          "closer_than_mean": true,
+          "rank": 1
+        },
+        {
+          "coach": "Graham Potter",
+          "obs": 0.5006793223492825,
+          "n_alts": 4,
+          "mean_alt": 0.6167831237158384,
+          "closer_than_all": false,
+          "closer_than_mean": true,
+          "rank": 2
+        },
+        {
+          "coach": "Andoni Iraola",
+          "obs": 0.2794966963876125,
+          "n_alts": 3,
+          "mean_alt": 0.4730300094368447,
+          "closer_than_all": true,
+          "closer_than_mean": true,
+          "rank": 1
+        },
+        {
+          "coach": "Julen Lopetegui",
+          "obs": 0.4710729684243747,
+          "n_alts": 4,
+          "mean_alt": 0.4039231983586024,
+          "closer_than_all": false,
+          "closer_than_mean": false,
+          "rank": 4
+        },
+        {
+          "coach": "Jagoba Arrasate",
+          "obs": 0.35714393735582717,
+          "n_alts": 2,
+          "mean_alt": 0.4421066537489825,
+          "closer_than_all": false,
+          "closer_than_mean": true,
+          "rank": 2
+        },
+        {
+          "coach": "Diego Martínez Penas",
+          "obs": 0.2548864130513432,
+          "n_alts": 2,
+          "mean_alt": 0.45106219648267815,
+          "closer_than_all": true,
+          "closer_than_mean": true,
+          "rank": 1
+        },
+        {
+          "coach": "García Pimienta",
+          "obs": 0.3476286367252992,
+          "n_alts": 4,
+          "mean_alt": 0.4172639080798368,
+          "closer_than_all": false,
+          "closer_than_mean": true,
+          "rank": 2
+        },
+        {
+          "coach": "Gary O'Neil",
+          "obs": 0.4596189639759691,
+          "n_alts": 3,
+          "mean_alt": 0.6360880983503675,
+          "closer_than_all": true,
+          "closer_than_mean": true,
+          "rank": 1
+        }
+      ],
+      "n_closer_than_all": 4,
+      "closer_than_all": [
+        "Quique Sánchez Flores",
+        "Andoni Iraola",
+        "Diego Martínez Penas",
+        "Gary O'Neil"
+      ],
+      "n_closer_than_mean": 8,
+      "closer_than_mean": [
+        "David Moyes",
+        "Quique Sánchez Flores",
+        "Graham Potter",
+        "Andoni Iraola",
+        "Jagoba Arrasate",
+        "Diego Martínez Penas",
+        "García Pimienta",
+        "Gary O'Neil"
+      ],
+      "nulls_file": "results/shape_360_nulls.npz"
+    },
+    "first_match_ceiling": {
+      "shape": {
+        "n_events": 21,
+        "jump": 0.45332260650510253,
+        "ceiling": 0.5887879777668144,
+        "jump_over_ceiling": 0.7699250385928192,
+        "D": 62.61675175320666,
+        "EB": 12.997320866575954,
+        "ET": 12.751440247533523,
+        "n_event_jump_positive": 14,
+        "event_jumps": [
+          -0.5785451500550356,
+          1.0108627924598437,
+          -0.0028569629227729876,
+          0.38718796220118706,
+          2.3541554806985467,
+          0.10964460915322827,
+          -0.7867181845854939,
+          -0.9167003282001166,
+          0.2505281799587576,
+          1.5454839464523684,
+          0.021556850236679304,
+          -0.19059135578229336,
+          2.9556899300923902,
+          0.3604127629171217,
+          1.5645167310232277,
+          1.2188564601216714,
+          0.7329699799168578,
+          0.361780159380639,
+          -0.32122066162491536,
+          -0.3614243480500938,
+          0.01060082216758687
+        ]
+      },
+      "events_33": {
+        "n_events": 21,
+        "jump": 0.48974196617663035,
+        "ceiling": 0.48688686106540235,
+        "jump_over_ceiling": 1.0058640011459345,
+        "D": 137.0762696052777,
+        "EB": 35.01397390585641,
+        "ET": 35.32166106475282,
+        "n_event_jump_positive": 13,
+        "event_jumps": [
+          -0.13262048214327787,
+          0.9894827042657667,
+          -0.8289106257226966,
+          -0.09968126367681779,
+          0.30563403895705754,
+          1.21006519650355,
+          -0.32495399334447955,
+          -0.5028547458689179,
+          1.1315197887929673,
+          0.18760685886295786,
+          0.2789301545667272,
+          0.6815798939678144,
+          0.6849050664197923,
+          -0.5172134230758322,
+          1.285781915940682,
+          0.9365581600296765,
+          0.9816903658945854,
+          0.8497386379370111,
+          -0.7477420089027207,
+          0.31630748280166693,
+          -0.11181496123703755
+        ]
+      }
+    },
+    "density_maps": {
+      "method": "Each map is the per-match count over the corresponding matches in the window (24 by 16 cells of 5 yd), minus the league-season average weighted by matches, smoothed with a Gaussian of 5 yd standard deviation (reflecting boundary); the same-club map pools all other coaches of that club in the window. The main version is per_match, as for the pressing maps; share_per_match first normalizes each match to shares and is a sensitivity check only.",
+      "per_match": {
+        "rows": [
+          {
+            "coach": "Graham Potter",
+            "r_same_coach": -0.2338811527,
+            "r_same_club_old": 0.9338880118,
+            "r_same_club_new": 0.7062595809,
+            "gap": -1.0539549491,
+            "n_coach_old": 22,
+            "n_coach_new": 18,
+            "n_others_old": 92,
+            "n_others_new": 96,
+            "rank_by_gap": 1
+          },
+          {
+            "coach": "Jagoba Arrasate",
+            "r_same_coach": -0.0907607891,
+            "r_same_club_old": -0.0018809855,
+            "r_same_club_new": 0.5825873583,
+            "gap": -0.3811139755,
+            "n_coach_old": 76,
+            "n_coach_new": 38,
+            "n_others_old": 38,
+            "n_others_new": 76,
+            "rank_by_gap": 2
+          },
+          {
+            "coach": "David Moyes",
+            "r_same_coach": 0.8464172177,
+            "r_same_club_old": 0.7677893029,
+            "r_same_club_new": 0.8458113271,
+            "gap": 0.0396169027,
+            "n_coach_old": 76,
+            "n_coach_new": 19,
+            "n_others_old": 38,
+            "n_others_new": 95,
+            "rank_by_gap": 3
+          },
+          {
+            "coach": "Julen Lopetegui",
+            "r_same_coach": 0.8580088499,
+            "r_same_club_old": 0.6760191012,
+            "r_same_club_new": 0.8538266316,
+            "gap": 0.0930859835,
+            "n_coach_old": 23,
+            "n_coach_new": 20,
+            "n_others_old": 91,
+            "n_others_new": 94,
+            "rank_by_gap": 4
+          },
+          {
+            "coach": "García Pimienta",
+            "r_same_coach": 0.7055753516,
+            "r_same_club_old": 0.3517266199,
+            "r_same_club_new": 0.5223644545,
+            "gap": 0.2685298143,
+            "n_coach_old": 38,
+            "n_coach_new": 31,
+            "n_others_old": 38,
+            "n_others_new": 83,
+            "rank_by_gap": 5
+          },
+          {
+            "coach": "Diego Martínez Penas",
+            "r_same_coach": 0.523256332,
+            "r_same_club_old": 0.7242551465,
+            "r_same_club_new": -0.2171057231,
+            "gap": 0.2696816203,
+            "n_coach_old": 27,
+            "n_coach_new": 29,
+            "n_others_old": 49,
+            "n_others_new": 47,
+            "rank_by_gap": 6
+          },
+          {
+            "coach": "Andoni Iraola",
+            "r_same_coach": 0.8750298304,
+            "r_same_club_old": 0.8171880541,
+            "r_same_club_new": -0.6245243916,
+            "gap": 0.7786979991,
+            "n_coach_old": 38,
+            "n_coach_new": 76,
+            "n_others_old": 76,
+            "n_others_new": 38,
+            "rank_by_gap": 7
+          },
+          {
+            "coach": "Gary O'Neil",
+            "r_same_coach": 0.9185813095,
+            "r_same_club_old": -0.40114572,
+            "r_same_club_new": 0.5208717235,
+            "gap": 0.8587183077,
+            "n_coach_old": 34,
+            "n_coach_new": 54,
+            "n_others_old": 80,
+            "n_others_new": 60,
+            "rank_by_gap": 8
+          },
+          {
+            "coach": "Quique Sánchez Flores",
+            "r_same_coach": 0.9122117003,
+            "r_same_club_old": 0.0087152112,
+            "r_same_club_new": -0.6646433563,
+            "gap": 1.2401757729,
+            "n_coach_old": 31,
+            "n_coach_new": 22,
+            "n_others_old": 83,
+            "n_others_new": 92,
+            "rank_by_gap": 9
+          }
+        ],
+        "largest_gap": "Quique Sánchez Flores",
+        "median_gap": "García Pimienta",
+        "n_gap_positive": 7,
+        "mean_r_same_coach": 0.590493183286056,
+        "mean_r_same_club": 0.3556667970618194
+      },
+      "share_per_match": {
+        "rows": [
+          {
+            "coach": "Graham Potter",
+            "r_same_coach": 0.1826258163,
+            "r_same_club_old": 0.4974950474,
+            "r_same_club_new": 0.8036931828,
+            "gap": -0.4679682988,
+            "n_coach_old": 22,
+            "n_coach_new": 18,
+            "n_others_old": 92,
+            "n_others_new": 96,
+            "rank_by_gap": 1
+          },
+          {
+            "coach": "Jagoba Arrasate",
+            "r_same_coach": -0.2231090985,
+            "r_same_club_old": -0.2587776931,
+            "r_same_club_new": 0.5343426185,
+            "gap": -0.3608915612,
+            "n_coach_old": 76,
+            "n_coach_new": 38,
+            "n_others_old": 38,
+            "n_others_new": 76,
+            "rank_by_gap": 2
+          },
+          {
+            "coach": "David Moyes",
+            "r_same_coach": 0.6951358358,
+            "r_same_club_old": 0.780701021,
+            "r_same_club_new": 0.3317415199,
+            "gap": 0.1389145653,
+            "n_coach_old": 76,
+            "n_coach_new": 19,
+            "n_others_old": 38,
+            "n_others_new": 95,
+            "rank_by_gap": 3
+          },
+          {
+            "coach": "Julen Lopetegui",
+            "r_same_coach": 0.8725511454,
+            "r_same_club_old": 0.6651540825,
+            "r_same_club_new": 0.7966744094,
+            "gap": 0.1416368995,
+            "n_coach_old": 23,
+            "n_coach_new": 20,
+            "n_others_old": 91,
+            "n_others_new": 94,
+            "rank_by_gap": 4
+          },
+          {
+            "coach": "García Pimienta",
+            "r_same_coach": 0.5725395886,
+            "r_same_club_old": 0.0376756168,
+            "r_same_club_new": 0.5959487658,
+            "gap": 0.2557273973,
+            "n_coach_old": 38,
+            "n_coach_new": 31,
+            "n_others_old": 38,
+            "n_others_new": 83,
+            "rank_by_gap": 5
+          },
+          {
+            "coach": "Diego Martínez Penas",
+            "r_same_coach": 0.5515497247,
+            "r_same_club_old": 0.0691727123,
+            "r_same_club_new": 0.1973485764,
+            "gap": 0.4182890804,
+            "n_coach_old": 27,
+            "n_coach_new": 29,
+            "n_others_old": 49,
+            "n_others_new": 47,
+            "rank_by_gap": 6
+          },
+          {
+            "coach": "Gary O'Neil",
+            "r_same_coach": 0.8742665031,
+            "r_same_club_old": 0.1044260691,
+            "r_same_club_new": 0.7200716176,
+            "gap": 0.4620176598,
+            "n_coach_old": 34,
+            "n_coach_new": 54,
+            "n_others_old": 80,
+            "n_others_new": 60,
+            "rank_by_gap": 7
+          },
+          {
+            "coach": "Andoni Iraola",
+            "r_same_coach": 0.6333843091,
+            "r_same_club_old": 0.5174030778,
+            "r_same_club_new": -0.1879670634,
+            "gap": 0.4686663019,
+            "n_coach_old": 38,
+            "n_coach_new": 76,
+            "n_others_old": 76,
+            "n_others_new": 38,
+            "rank_by_gap": 8
+          },
+          {
+            "coach": "Quique Sánchez Flores",
+            "r_same_coach": 0.7960705127,
+            "r_same_club_old": 0.0766900012,
+            "r_same_club_new": -0.2053824995,
+            "gap": 0.8604167619,
+            "n_coach_old": 31,
+            "n_coach_new": 22,
+            "n_others_old": 83,
+            "n_others_new": 92,
+            "rank_by_gap": 9
+          }
+        ],
+        "largest_gap": "Quique Sánchez Flores",
+        "median_gap": "García Pimienta",
+        "n_gap_positive": 7,
+        "mean_r_same_coach": 0.5505571485883656,
+        "mean_r_same_club": 0.33757839234906756
+      }
+    }
+  },
+  "deviations": [
+    "Measures 1, 2, 3, 8 and 9 are statistics within a frame (median or interquartile range) and the plan did not say how frames are combined; one value is computed per frame and then averaged over all counted frames of the team in the match.",
+    "The plan states the threshold of at least four visible outfield players per frame at the head of the family, so it applies to every measure of the family; measures 4 to 7 and 10 to 12 also use only the frames that pass it.",
+    "For measures 2, 3 and 4 the plan did not say to reverse the sign, so they keep their raw direction (more depth, more width and more players goal side give larger values); the direction affects only the card's family means, not the permutation or the first-match shift.",
+    "Passing and receiving frames of set pieces (corners, free kicks, throw-ins, goal kicks) were not removed, as the plan did not say to remove them; receptions include unsuccessful ones; frames of on-ball events whose actor is not the team in possession are kept and only counted.",
+    "Players flagged as keeper in a frame are never counted as outfield players; the few cases in which the provider marks a goalkeeper with the wrong team do not affect outfield counts.",
+    "Measures that fail the reliability screen enter no analysis; the plan's vector test over all 12 measures and the first-match shift over 33 plus 12 measures use the measures kept (identical to the plan's wording when all are kept).",
+    "Family ratios and p values follow the family test of the inference addenda, the mean over the family's measures of observed distance divided by the permutation mean, with p from the same 20,000 permutations; the vector test is the mean L1 distance over all measures, as in the main portability test.",
+    "The reassignment comparison of the card follows the coarse-measure card analysis and counts an error no larger than the true one (ties included) as better, which is more conservative than strictly better; the number strictly better is also reported.",
+    "In the two-dimensional histograms both x and y are rotated (180 degrees) to the team's direction of attack, only frames without the ball that pass the threshold are used, and positions outside the pitch are clipped to the edge cell."
+  ]
+}

@@ -1,0 +1,22 @@
+# Analysis plan, the overlap between the out-of-time test and the main data
+
+Written 2026-11-21 15:55, before any of the numbers below (as stated in the plan).
+File last modified 2026-11-21 15:55:54. The plan is unchanged since it was saved. The script was first saved at 15:56:46 and last saved at 15:57:10, and the result was written at 15:57:13.
+
+When this plan was written, none of the numbers below had been computed. The script is `code/understat_out_of_time_overlap.py`, and the result is written to `results/understat_out_of_time_overlap.json`. No existing script or result file is changed. This check was added after the results of `understat_later_appointments.md` had been seen, and it is to be described as such in the paper.
+
+**Why.** Of the 196 later appointments of `understat_later_appointments.md`, some fall in the leagues and seasons of the main data (the Premier League and LaLiga from 2022/23 to 2024/25, and the opening weeks of 2025/26 used only to score the three held-out appointments), and the seven appointments of the main analysis are probably among them as well. The Understat data of these matches had not been read before, but the same matches and the same appointments had been looked at in the licensed data, and the card was developed on those seven appointments. In addition, checking the spells showed that one appointment is in fact the same coach with his name spelled two ways in Transfermarkt (Dynamo Moscow, Marcel Licka and Marcel Lička). Two questions are to be answered, how large the overlap is and whether the results change without it.
+
+**What was known before this plan was written.** All results of `results/understat_out_of_time.json` (λ, the coach term, the errors of the six forecasts and the four comparisons over the 196 appointments). λ and the coach term had not been computed by league-season. With a separate implementation, the mean errors of the card and of shrinking halfway by league had been looked at roughly (in all six leagues the card is no higher than shrinking), and no test had been recomputed with any league-season removed.
+
+## What is done
+
+1. **Rebuild and reproduce.** The appointments are rebuilt from `results/understat_out_of_time_panel.csv.gz` and the Transfermarkt fixtures by the original rules (including the rule that an appointment is not used if one match is missing within the time spanned by its three spells). This must give 196 appointments, with λ at ten matches and the error of the midpoint card within 1e-9 of the original results. Otherwise the analysis stops.
+2. **Counting the overlap.** How many of the 196 have the first match of the new spell in the Premier League or LaLiga from 2022/23 to 2025/26, and how many of the seven appointments of the main analysis (Iraola to Bournemouth, O'Neil to Wolves, Lopetegui to West Ham, Potter to West Ham, Moyes to Everton, García Pimienta to Sevilla, Arrasate to Mallorca) and of the three held-out appointments are among them.
+3. **Recomputed without the overlap.** Sample A removes the appointments whose new spell has its first match in the Premier League or LaLiga from 2022/23 to 2025/26. Sample B further removes from sample A the appointment whose name is spelled two ways. For each sample the following are computed. λ at ten and at three matches (10,000 reassignments of other coaches' last teams, 10,000 resamples by coach), the coach term at ten matches, the mean absolute errors of the six forecasts (coefficients still taken from `two_term_forecast.json`, not estimated again), and the four comparisons of the original plan (10,000 sign flips, one-sided, and intervals of the difference from resampling coaches). Random numbers use `numpy.random.default_rng(20261125)`.
+
+## Reading, written in advance
+
+- The criteria are those of the original plan. Which items hold on sample A and which do not is stated as it is.
+- If the midpoint card against shrinking halfway does not hold on sample A (p of 0.05 or more, or an interval that includes 0), the paper states that this advantage has not been shown separately outside the leagues and seasons of the main data, and it can no longer say that the advantage was obtained on appointments unrelated to the main analysis.
+- Whatever the result, the paper must state how many of the 196 overlap with the leagues and seasons of the main data, and replace "matches that none of these analyses had read" with an accurate wording.

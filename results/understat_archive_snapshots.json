@@ -1,0 +1,306 @@
+{
+ "note": "Internet Archive snapshots of Understat read by code/understat_archive_fetch.py, one per league-season, in the order the script fetches them. league is the league name in the Understat page path, season the starting year of the season, kind the archived page (page for the league page with its embedded team data, api for the getLeagueData interface), timestamp the archive timestamp and n_team_matches the number of team-matches the snapshot held when it was fetched on 2026-11-21. A null timestamp means that no usable archive was found. The list holds no match data.",
+ "snapshots": [
+  {
+   "league": "EPL",
+   "season": 2018,
+   "kind": "page",
+   "timestamp": "20190808125940",
+   "n_team_matches": 760
+  },
+  {
+   "league": "EPL",
+   "season": 2019,
+   "kind": "page",
+   "timestamp": "20200912004634",
+   "n_team_matches": 760
+  },
+  {
+   "league": "La_liga",
+   "season": 2019,
+   "kind": "page",
+   "timestamp": "20201111165648",
+   "n_team_matches": 760
+  },
+  {
+   "league": "Bundesliga",
+   "season": 2019,
+   "kind": "page",
+   "timestamp": "20201105183604",
+   "n_team_matches": 612
+  },
+  {
+   "league": "Serie_A",
+   "season": 2019,
+   "kind": "page",
+   "timestamp": "20201117135817",
+   "n_team_matches": 760
+  },
+  {
+   "league": "Ligue_1",
+   "season": 2019,
+   "kind": "page",
+   "timestamp": "20220704124629",
+   "n_team_matches": 558
+  },
+  {
+   "league": "RFPL",
+   "season": 2019,
+   "kind": "page",
+   "timestamp": "20220817082005",
+   "n_team_matches": 480
+  },
+  {
+   "league": "EPL",
+   "season": 2020,
+   "kind": "page",
+   "timestamp": "20210817083508",
+   "n_team_matches": 760
+  },
+  {
+   "league": "La_liga",
+   "season": 2020,
+   "kind": "page",
+   "timestamp": "20210924034214",
+   "n_team_matches": 760
+  },
+  {
+   "league": "Bundesliga",
+   "season": 2020,
+   "kind": "page",
+   "timestamp": "20210803012327",
+   "n_team_matches": 612
+  },
+  {
+   "league": "Serie_A",
+   "season": 2020,
+   "kind": "page",
+   "timestamp": "20240803203841",
+   "n_team_matches": 760
+  },
+  {
+   "league": "Ligue_1",
+   "season": 2020,
+   "kind": "page",
+   "timestamp": "20210619174309",
+   "n_team_matches": 760
+  },
+  {
+   "league": "RFPL",
+   "season": 2020,
+   "kind": "page",
+   "timestamp": "20221207001716",
+   "n_team_matches": 480
+  },
+  {
+   "league": "EPL",
+   "season": 2021,
+   "kind": "page",
+   "timestamp": "20220622010756",
+   "n_team_matches": 760
+  },
+  {
+   "league": "La_liga",
+   "season": 2021,
+   "kind": "page",
+   "timestamp": "20241005212821",
+   "n_team_matches": 760
+  },
+  {
+   "league": "Bundesliga",
+   "season": 2021,
+   "kind": "page",
+   "timestamp": "20220814184843",
+   "n_team_matches": 612
+  },
+  {
+   "league": "Serie_A",
+   "season": 2021,
+   "kind": "page",
+   "timestamp": "20240908063837",
+   "n_team_matches": 760
+  },
+  {
+   "league": "Ligue_1",
+   "season": 2021,
+   "kind": "page",
+   "timestamp": "20240624232603",
+   "n_team_matches": 760
+  },
+  {
+   "league": "RFPL",
+   "season": 2021,
+   "kind": "page",
+   "timestamp": "20220827213707",
+   "n_team_matches": 480
+  },
+  {
+   "league": "EPL",
+   "season": 2022,
+   "kind": "page",
+   "timestamp": "20231001211524",
+   "n_team_matches": 760
+  },
+  {
+   "league": "La_liga",
+   "season": 2022,
+   "kind": "page",
+   "timestamp": "20251107162219",
+   "n_team_matches": 760
+  },
+  {
+   "league": "Bundesliga",
+   "season": 2022,
+   "kind": "page",
+   "timestamp": "20250617131432",
+   "n_team_matches": 612
+  },
+  {
+   "league": "Serie_A",
+   "season": 2022,
+   "kind": "page",
+   "timestamp": "20230324114639",
+   "n_team_matches": 540
+  },
+  {
+   "league": "Ligue_1",
+   "season": 2022,
+   "kind": "page",
+   "timestamp": "20230803133432",
+   "n_team_matches": 760
+  },
+  {
+   "league": "RFPL",
+   "season": 2022,
+   "kind": "page",
+   "timestamp": "20230804193620",
+   "n_team_matches": 480
+  },
+  {
+   "league": "EPL",
+   "season": 2023,
+   "kind": "page",
+   "timestamp": "20240803185933",
+   "n_team_matches": 760
+  },
+  {
+   "league": "La_liga",
+   "season": 2023,
+   "kind": "page",
+   "timestamp": "20240804234915",
+   "n_team_matches": 760
+  },
+  {
+   "league": "Bundesliga",
+   "season": 2023,
+   "kind": "page",
+   "timestamp": "20240714053939",
+   "n_team_matches": 612
+  },
+  {
+   "league": "Serie_A",
+   "season": 2023,
+   "kind": "page",
+   "timestamp": "20240908070353",
+   "n_team_matches": 760
+  },
+  {
+   "league": "Ligue_1",
+   "season": 2023,
+   "kind": "page",
+   "timestamp": "20240818144514",
+   "n_team_matches": 612
+  },
+  {
+   "league": "RFPL",
+   "season": 2023,
+   "kind": "page",
+   "timestamp": "20251007143757",
+   "n_team_matches": 480
+  },
+  {
+   "league": "EPL",
+   "season": 2024,
+   "kind": "page",
+   "timestamp": "20250717152222",
+   "n_team_matches": 760
+  },
+  {
+   "league": "La_liga",
+   "season": 2024,
+   "kind": "page",
+   "timestamp": "20250525232349",
+   "n_team_matches": 760
+  },
+  {
+   "league": "Bundesliga",
+   "season": 2024,
+   "kind": "page",
+   "timestamp": "20250717161210",
+   "n_team_matches": 612
+  },
+  {
+   "league": "Serie_A",
+   "season": 2024,
+   "kind": "page",
+   "timestamp": "20250717150543",
+   "n_team_matches": 760
+  },
+  {
+   "league": "Ligue_1",
+   "season": 2024,
+   "kind": "page",
+   "timestamp": "20250131173528",
+   "n_team_matches": 342
+  },
+  {
+   "league": "RFPL",
+   "season": 2024,
+   "kind": "page",
+   "timestamp": "20250802222423",
+   "n_team_matches": 480
+  },
+  {
+   "league": "EPL",
+   "season": 2025,
+   "kind": "api",
+   "timestamp": "20260807140724",
+   "n_team_matches": 760
+  },
+  {
+   "league": "La_liga",
+   "season": 2025,
+   "kind": "api",
+   "timestamp": "20260807132623",
+   "n_team_matches": 760
+  },
+  {
+   "league": "Bundesliga",
+   "season": 2025,
+   "kind": "page",
+   "timestamp": "20250824081246",
+   "n_team_matches": 14
+  },
+  {
+   "league": "Serie_A",
+   "season": 2025,
+   "kind": "api",
+   "timestamp": "20260808002316",
+   "n_team_matches": 760
+  },
+  {
+   "league": "Ligue_1",
+   "season": 2025,
+   "kind": null,
+   "timestamp": null,
+   "n_team_matches": null
+  },
+  {
+   "league": "RFPL",
+   "season": 2025,
+   "kind": "page",
+   "timestamp": "20251107153757",
+   "n_team_matches": 224
+  }
+ ]
+}

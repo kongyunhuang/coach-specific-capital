@@ -1,0 +1,68 @@
+{
+  "note": "Analysis plan in plans/share_of_way_by_match.md",
+  "generated_by": "halfway_by_match.py",
+  "by_k": {
+    "1": {
+      "own": 0.6609759314342125,
+      "null_mean": 0.5618884946132467,
+      "null_max": 1.1421721545571144,
+      "share_at_or_above_own": 0.3220064724919094,
+      "own_ci95": [
+        0.2152495858059008,
+        1.1324923625469476
+      ],
+      "null_q025_q975": [
+        0.23285050981841768,
+        0.944068753657671
+      ]
+    },
+    "3": {
+      "own": 0.528831880703828,
+      "null_mean": 0.3009133893262731,
+      "null_max": 0.6016055898709154,
+      "share_at_or_above_own": 0.011326860841423949,
+      "own_ci95": [
+        0.2293018592777385,
+        0.7220403011778647
+      ],
+      "null_q025_q975": [
+        0.13822066399580568,
+        0.5028940459856793
+      ]
+    },
+    "5": {
+      "own": 0.45275998386192057,
+      "null_mean": 0.2933564150566793,
+      "null_max": 0.4996889635274403,
+      "share_at_or_above_own": 0.003236245954692557,
+      "own_ci95": [
+        0.2648072762372651,
+        0.5975149050028411
+      ],
+      "null_q025_q975": [
+        0.19955323241959233,
+        0.41751602009853783
+      ]
+    },
+    "10": {
+      "own": 0.4699634683708881,
+      "null_mean": 0.29475293669785735,
+      "null_max": 0.43404194033725835,
+      "share_at_or_above_own": 0.0,
+      "own_ci95": [
+        0.36191968741402547,
+        0.5547359091596378
+      ],
+      "null_q025_q975": [
+        0.21443347402701507,
+        0.3798924249032115
+      ]
+    }
+  },
+  "boot": {
+    "n_boot": 20000,
+    "seed": 20261117,
+    "resample_unit": "appointment"
+  },
+  "deviation": "Reading one of the plan required the true share of the way to exceed the largest reassignment at every k. At k = 3 and 5 the true share (0.53, 0.45) is below the largest reassignment (0.60, 0.50) and above 98.9 and 99.7 percent of them, so reading one does not hold. The text reports share_at_or_above_own, as being above about 99 percent of the reassignments after three matches, not above every reassignment."
+}

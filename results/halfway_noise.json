@@ -1,0 +1,33 @@
+{
+  "note": "Analysis plan in plans/halfway_noise_correction.md",
+  "generated_by": "halfway_noise.py",
+  "raw": {
+    "lam": 0.4699634683708881,
+    "ci95": [
+      0.36263629116898316,
+      0.5541620010162147
+    ]
+  },
+  "corrected": {
+    "lam": 0.4619812556333443,
+    "ci95": [
+      0.34700244764043997,
+      0.5492414394685526
+    ]
+  },
+  "noise_share_of_denominator": 0.16368559906404825,
+  "sum_VP": 5.250815724234122,
+  "sum_VA": 5.029847832565731,
+  "denominator": 62.807379608130034,
+  "derangements": {
+    "n": 1854,
+    "raw_mean": 0.29475293669785735,
+    "raw_max": 0.43404194033725835,
+    "corrected_mean": 0.24893393895577248,
+    "corrected_max": 0.41449196969373603,
+    "corrected_share_at_or_above_own": 0.0
+  },
+  "n_boot": 10000,
+  "seed": 20261118,
+  "reading": "still about half once the noise in the signatures is removed"
+}

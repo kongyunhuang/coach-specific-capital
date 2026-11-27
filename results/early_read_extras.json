@@ -1,0 +1,50 @@
+{
+  "note": "Analysis plan in plans/early_reading_extras.md",
+  "generated_by": "early_read_extras.py",
+  "generated_on": "2026-11-18 16:45",
+  "multi_look": {
+    "David Moyes": {
+      "any_of_3_5_10": 0.17927927927927928,
+      "at_10_only": 0.09954954954954955
+    },
+    "Graham Potter": {
+      "any_of_3_5_10": 0.1752252252252252,
+      "at_10_only": 0.09954954954954955
+    },
+    "Andoni Iraola": {
+      "any_of_3_5_10": 0.17432432432432432,
+      "at_10_only": 0.09954954954954955
+    },
+    "Julen Lopetegui": {
+      "any_of_3_5_10": 0.17612612612612613,
+      "at_10_only": 0.09954954954954955
+    },
+    "Jagoba Arrasate": {
+      "any_of_3_5_10": 0.17612612612612613,
+      "at_10_only": 0.09954954954954955
+    },
+    "García Pimienta": {
+      "any_of_3_5_10": 0.18063063063063062,
+      "at_10_only": 0.09954954954954955
+    },
+    "Gary O'Neil": {
+      "any_of_3_5_10": 0.18513513513513513,
+      "at_10_only": 0.09954954954954955
+    }
+  },
+  "deviations": [
+    "In the summer reference, cuts with fewer than seven matches in the new season do not enter Tottenham's reference; passing the 90th percentile means strictly above 0.90, as in the round of checks on the summer reference."
+  ],
+  "multi_look_summary": {
+    "mean_any": 0.1781209781209781,
+    "min_any": 0.17432432432432432,
+    "max_any": 0.18513513513513513,
+    "mean_single_10": 0.09954954954954955
+  },
+  "tottenham_7": {
+    "S": 0.10128931302976603,
+    "pct_in_season": 0.5698198198198198,
+    "pct_summer": 0.42857142857142855,
+    "n_summer_ref": 49
+  }
+}

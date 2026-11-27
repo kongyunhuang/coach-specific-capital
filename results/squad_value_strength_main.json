@@ -1,0 +1,1373 @@
+{
+ "note": "Analysis plan in plans/squad_value_strength.md, Part 1 and item 3 of Part 4 (written on 2026-11-21 at 18:50 and saved at 18:51:41, after the valuation tables were downloaded and before any squad value was computed)",
+ "generated_by": "squad_value_strength_main.py",
+ "settings": {
+  "n_perm": 20000,
+  "seed_perm": 20260831,
+  "n_boot": 20000,
+  "seed_boot": 20261117,
+  "lam_matches": 10,
+  "n_metrics": 33,
+  "min_coverage": 0.5,
+  "strength_unit": "club x league season, S from data/squad_value_club_season.csv (not shipped, built by code/squad_value_build.py); OLS of the per-match z-score on S within each league season with intercept; residuals not re-standardized; own team's S only"
+ },
+ "team_map": {
+  "n_rows": 120,
+  "n_panel_team_names": 48,
+  "n_tm_clubs": 48,
+  "per_league_season": {
+   "2_235": 20,
+   "2_281": 20,
+   "2_317": 20,
+   "11_235": 20,
+   "11_281": 20,
+   "11_317": 20
+  },
+  "n_club_seasons_unmatched": 0,
+  "n_club_seasons_coverage_below_0_5": 0,
+  "coverage_min": 0.8895042334522605,
+  "coverage_median": 0.9991877391107232,
+  "fuzzy_top_candidate_agrees": 120,
+  "fuzzy_disagreements": [],
+  "fixture_check": {
+   "note": "each panel team-match looked up in the public Transfermarkt games table by mapped home and away club ids within the league season, then compared on date (within one day) and final score",
+   "n_team_matches": 4560,
+   "n_found": 4560,
+   "n_same_date_and_score": 4560,
+   "min_per_club_season": 38
+  }
+ },
+ "score_check": {
+  "share_points_equal_panel_gd": 1.0,
+  "share_gd_equal": 1.0
+ },
+ "reproduction": {
+  "passed": true,
+  "portability": {
+   "n_pairs": 9,
+   "n_dims": 33,
+   "obs_l1": 0.3068250185283027,
+   "null_l1": 0.3913291369601059,
+   "ratio": 0.7840587105569448,
+   "p_l1": 0.0010499475026248687,
+   "families": {
+    "OUT": {
+     "name": "pressing",
+     "n_dims": 12,
+     "ratio": 0.7689560116193318,
+     "p_one_sided": 0.0016999150042497876
+    },
+    "CONCEDED": {
+     "name": "restricting the opponent",
+     "n_dims": 3,
+     "ratio": 0.6068606199487275,
+     "p_one_sided": 4.999750012499375e-05
+    },
+    "POSS": {
+     "name": "build-up",
+     "n_dims": 8,
+     "ratio": 0.8077568939110797,
+     "p_one_sided": 0.04954752262386881
+    },
+    "PROG": {
+     "name": "chance creation",
+     "n_dims": 10,
+     "ratio": 0.8874035808245161,
+     "p_one_sided": 0.10464476776161193
+    }
+   },
+   "n_dims_p_lt_0_05": 11,
+   "n_dims_bh_lt_0_05": 6,
+   "per_dim": {
+    "team_match_gk_pass_distance": {
+     "ratio": 0.7943408357653949,
+     "p": 0.2262886855657217
+    },
+    "pass_completion": {
+     "ratio": 0.8337021416766996,
+     "p": 0.17024148792560373
+    },
+    "team_match_op_passes": {
+     "ratio": 0.7388214455758942,
+     "p": 0.08229588520573972
+    },
+    "team_match_passes": {
+     "ratio": 0.7362375228088673,
+     "p": 0.07634618269086546
+    },
+    "team_match_possession": {
+     "ratio": 0.7209314440782432,
+     "p": 0.05084745762711865
+    },
+    "team_match_passes_inside_box": {
+     "ratio": 0.7766093992484702,
+     "p": 0.08349582520873956
+    },
+    "team_match_deep_progressions": {
+     "ratio": 0.8128117944950991,
+     "p": 0.15149242537873106
+    },
+    "team_match_deep_completions": {
+     "ratio": 0.6863627291449403,
+     "p": 0.004099795010249488
+    },
+    "team_match_fhalf_pressures_ratio": {
+     "ratio": 0.824536483008987,
+     "p": 0.2832358382080896
+    },
+    "team_match_aggression": {
+     "ratio": 0.634453493371907,
+     "p": 0.02014899255037248
+    },
+    "team_match_aggressive_actions": {
+     "ratio": 0.517133477027187,
+     "p": 0.000199990000499975
+    },
+    "team_match_pressures": {
+     "ratio": 0.6784156856163729,
+     "p": 0.04809759512024399
+    },
+    "team_match_op_passes_conceded": {
+     "ratio": 0.6350996191267186,
+     "p": 0.004999750012499375
+    },
+    "team_match_total_dribbles": {
+     "ratio": 0.8285198388542229,
+     "p": 0.2440377981100945
+    },
+    "team_match_possessions": {
+     "ratio": 0.5485235091006453,
+     "p": 0.0006499675016249188
+    },
+    "team_match_defensive_distance": {
+     "ratio": 0.771788632837553,
+     "p": 0.1791410429478526
+    },
+    "team_match_gk_long_pass_ratio": {
+     "ratio": 1.2609784134286703,
+     "p": 0.9627518624068797
+    },
+    "team_match_np_shot_distance": {
+     "ratio": 0.9138683905377908,
+     "p": 0.3230838458077096
+    },
+    "team_match_box_cross_ratio": {
+     "ratio": 0.8039330628800508,
+     "p": 0.15089245537723114
+    },
+    "team_match_deep_progressions_conceded": {
+     "ratio": 0.5799095354445933,
+     "p": 9.99950002499875e-05
+    },
+    "team_match_opp_passing_ratio": {
+     "ratio": 0.6055727052748707,
+     "p": 0.012749362531873407
+    },
+    "team_match_counterpressures": {
+     "ratio": 0.5652951342892483,
+     "p": 0.003799810009499525
+    },
+    "team_match_ppda": {
+     "ratio": 0.635391447978875,
+     "p": 0.01134943252837358
+    },
+    "team_match_crosses_into_box": {
+     "ratio": 0.621048924967171,
+     "p": 0.05374731263436828
+    },
+    "team_match_defensive_action_regains": {
+     "ratio": 1.1385772532544953,
+     "p": 0.7631618419079046
+    },
+    "team_match_high_press_shots": {
+     "ratio": 0.7880315391788443,
+     "p": 0.11524423778811059
+    },
+    "team_match_pace_towards_goal": {
+     "ratio": 0.6792771052685981,
+     "p": 0.031948402579871006
+    },
+    "team_match_np_xg_per_shot": {
+     "ratio": 1.069257823943123,
+     "p": 0.6279186040697965
+    },
+    "team_match_fhalf_counterpressures_ratio": {
+     "ratio": 0.814164104381131,
+     "p": 0.18959052047397632
+    },
+    "team_match_pressure_regains": {
+     "ratio": 1.0437719653162025,
+     "p": 0.5974701264936754
+    },
+    "team_match_counter_attacking_shots": {
+     "ratio": 1.4071220216717213,
+     "p": 0.9879006049697515
+    },
+    "team_match_directness": {
+     "ratio": 1.1037445560881962,
+     "p": 0.7316634168291586
+    },
+    "team_match_counterpressure_regains": {
+     "ratio": 0.8159129231711776,
+     "p": 0.17904104794760262
+    }
+   }
+  },
+  "family_check_vs_inference_addenda": {
+   "OUT": {
+    "ratio_diff": 3.3634010809802106e-07,
+    "p_diff": 0.0
+   },
+   "CONCEDED": {
+    "ratio_diff": 1.5307824852150986e-07,
+    "p_diff": 0.0
+   },
+   "POSS": {
+    "ratio_diff": 1.250646313177839e-07,
+    "p_diff": 0.0
+   },
+   "PROG": {
+    "ratio_diff": 1.1509887054561574e-07,
+    "p_diff": 0.0
+   }
+  },
+  "appointments": {
+   "n_appointments": 7,
+   "n_dims": 33,
+   "lam": 0.4699634683708881,
+   "lam_ci95": [
+    0.36191968741402547,
+    0.5547359091596378
+   ],
+   "n_derangements": 1854,
+   "lam_null_mean": 0.29475293669785735,
+   "lam_null_max": 0.43404194033725835,
+   "lam_share_null_at_or_above_own": 0.0,
+   "per_appointment_lam": {
+    "David Moyes (West Ham United to Everton)": 0.4401784623746827,
+    "Graham Potter (Chelsea to West Ham United)": 0.32890332396202365,
+    "Andoni Iraola (Rayo Vallecano to AFC Bournemouth)": 0.5330117626092752,
+    "Julen Lopetegui (Wolverhampton Wanderers to West Ham United)": 0.2625326044224022,
+    "Jagoba Arrasate (Osasuna to Mallorca)": 0.6321032240390326,
+    "García Pimienta (Las Palmas to Sevilla)": 0.5808973961118578,
+    "Gary O'Neil (AFC Bournemouth to Wolverhampton Wanderers)": 0.4298414731978656
+   },
+   "card_error": 0.12115698206310092,
+   "card_null_mean": 0.19357198552639157,
+   "card_null_min": 0.12808657242999014,
+   "card_share_null_at_or_below_own": 0.0,
+   "keep_predecessor": 0.19315143268000606,
+   "import_coach": 0.20135877700204374,
+   "shrink_half": 0.15737849183277217
+  },
+  "residual_path_check_vs_team_strength_json": {
+   "points": {
+    "ratio": 0.8168508534492975,
+    "p_l1": 0.024748762561871907,
+    "lam": 0.48157853274495105,
+    "card_error": 0.1184773179832216,
+    "ratio_diff_vs_team_strength_json": 0.0,
+    "p_diff": 0.0,
+    "lam_diff": 0.0,
+    "card_error_diff": 0.0
+   },
+   "npxgd": {
+    "ratio": 0.8720104757939413,
+    "p_l1": 0.09244537773111344,
+    "lam": 0.4504150794474413,
+    "card_error": 0.12347091812269809,
+    "ratio_diff_vs_team_strength_json": 0.0,
+    "p_diff": 0.0,
+    "lam_diff": 0.0,
+    "card_error_diff": 0.0
+   }
+  }
+ },
+ "residualized": {
+  "main": {
+   "strength_column": "S",
+   "n_dims": 33,
+   "portability": {
+    "n_pairs": 9,
+    "n_dims": 33,
+    "obs_l1": 0.324737347316305,
+    "null_l1": 0.3863163846148854,
+    "ratio": 0.8405994678171161,
+    "p_l1": 0.0920453977301135,
+    "families": {
+     "OUT": {
+      "name": "pressing",
+      "n_dims": 12,
+      "ratio": 0.8166803783698035,
+      "p_one_sided": 0.039098045097745115,
+      "reading": "ratio_below_1_and_p_below_0_05"
+     },
+     "CONCEDED": {
+      "name": "restricting the opponent",
+      "n_dims": 3,
+      "ratio": 0.6420706212937674,
+      "p_one_sided": 0.008999550022498875,
+      "reading": "ratio_below_1_and_p_below_0_05"
+     },
+     "POSS": {
+      "name": "build-up",
+      "n_dims": 8,
+      "ratio": 0.8720718921567403,
+      "p_one_sided": 0.2199890005499725,
+      "reading": "ratio_below_1_but_p_not_below_0_05"
+     },
+     "PROG": {
+      "name": "chance creation",
+      "n_dims": 10,
+      "ratio": 0.9378610624132049,
+      "p_one_sided": 0.2893355332233388,
+      "reading": "ratio_below_1_but_p_not_below_0_05"
+     }
+    },
+    "n_dims_p_lt_0_05": 9,
+    "n_dims_bh_lt_0_05": 1,
+    "per_dim": {
+     "team_match_gk_pass_distance": {
+      "ratio": 0.9588791687304818,
+      "p": 0.4432778361081946
+     },
+     "pass_completion": {
+      "ratio": 0.8517800571339575,
+      "p": 0.28948552572371383
+     },
+     "team_match_op_passes": {
+      "ratio": 0.8270038915885339,
+      "p": 0.2679366031698415
+     },
+     "team_match_passes": {
+      "ratio": 0.8124771506115638,
+      "p": 0.24583770811459427
+     },
+     "team_match_possession": {
+      "ratio": 0.7851429941186242,
+      "p": 0.1767911604419779
+     },
+     "team_match_passes_inside_box": {
+      "ratio": 0.8934656780476918,
+      "p": 0.2952352382380881
+     },
+     "team_match_deep_progressions": {
+      "ratio": 0.9405098644492316,
+      "p": 0.4026298685065747
+     },
+     "team_match_deep_completions": {
+      "ratio": 0.7580599248918285,
+      "p": 0.02614869256537173
+     },
+     "team_match_fhalf_pressures_ratio": {
+      "ratio": 1.0840482528266628,
+      "p": 0.623868806559672
+     },
+     "team_match_aggression": {
+      "ratio": 0.6755651516717754,
+      "p": 0.047647617619119044
+     },
+     "team_match_aggressive_actions": {
+      "ratio": 0.5114319278534148,
+      "p": 0.0007999600019999
+     },
+     "team_match_pressures": {
+      "ratio": 0.5690087803494334,
+      "p": 0.013549322533873306
+     },
+     "team_match_op_passes_conceded": {
+      "ratio": 0.6834651004151981,
+      "p": 0.026298685065746712
+     },
+     "team_match_total_dribbles": {
+      "ratio": 0.6175234521090669,
+      "p": 0.05709714514274286
+     },
+     "team_match_possessions": {
+      "ratio": 0.795473983165127,
+      "p": 0.12764361781910905
+     },
+     "team_match_defensive_distance": {
+      "ratio": 1.043272466005181,
+      "p": 0.5942702864856757
+     },
+     "team_match_gk_long_pass_ratio": {
+      "ratio": 1.3282944397965675,
+      "p": 0.9698015099245038
+     },
+     "team_match_np_shot_distance": {
+      "ratio": 0.9212125743958013,
+      "p": 0.3210839458027099
+     },
+     "team_match_box_cross_ratio": {
+      "ratio": 0.8959355570683487,
+      "p": 0.28923553822308884
+     },
+     "team_match_deep_progressions_conceded": {
+      "ratio": 0.6144501338415348,
+      "p": 0.0063996800159992
+     },
+     "team_match_opp_passing_ratio": {
+      "ratio": 0.6282966296245691,
+      "p": 0.036098195090245484
+     },
+     "team_match_counterpressures": {
+      "ratio": 0.6170423106572499,
+      "p": 0.003949802509874506
+     },
+     "team_match_ppda": {
+      "ratio": 0.6577239090485294,
+      "p": 0.0311984400779961
+     },
+     "team_match_crosses_into_box": {
+      "ratio": 0.61692503384185,
+      "p": 0.0607969601519924
+     },
+     "team_match_defensive_action_regains": {
+      "ratio": 1.174567383593723,
+      "p": 0.808359582020899
+     },
+     "team_match_high_press_shots": {
+      "ratio": 0.7373505762663898,
+      "p": 0.06429678516074196
+     },
+     "team_match_pace_towards_goal": {
+      "ratio": 0.7888184961305574,
+      "p": 0.17854107294635269
+     },
+     "team_match_np_xg_per_shot": {
+      "ratio": 1.2090821285301403,
+      "p": 0.864606769661517
+     },
+     "team_match_fhalf_counterpressures_ratio": {
+      "ratio": 0.8645982515635551,
+      "p": 0.27053647317634116
+     },
+     "team_match_pressure_regains": {
+      "ratio": 1.020525203703443,
+      "p": 0.552522373881306
+     },
+     "team_match_counter_attacking_shots": {
+      "ratio": 1.2669412690908832,
+      "p": 0.9303534823258837
+     },
+     "team_match_directness": {
+      "ratio": 1.0876600976857158,
+      "p": 0.67991600419979
+     },
+     "team_match_counterpressure_regains": {
+      "ratio": 0.8450303268982836,
+      "p": 0.22653867306634667
+     }
+    },
+    "reading": "ratio_below_1_but_p_not_below_0_05"
+   },
+   "portability_vs_original": {
+    "ratio_change": 0.05654075726017138,
+    "share_of_original_gap_below_1_remaining": 0.7381660663136799,
+    "families": {
+     "OUT": {
+      "ratio_change": 0.04772436675047165,
+      "share_of_original_gap_remaining": 0.7934403440446113
+     },
+     "CONCEDED": {
+      "ratio_change": 0.03521000134503982,
+      "share_of_original_gap_remaining": 0.9104388847017875
+     },
+     "POSS": {
+      "ratio_change": 0.06431499824566056,
+      "share_of_original_gap_remaining": 0.6654496509439862
+     },
+     "PROG": {
+      "ratio_change": 0.05045748158868879,
+      "share_of_original_gap_remaining": 0.551873123868622
+     }
+    }
+   },
+   "appointments": {
+    "n_appointments": 7,
+    "n_dims": 33,
+    "lam": 0.42093492293472334,
+    "lam_ci95": [
+     0.3805869733093579,
+     0.49675892765256113
+    ],
+    "n_derangements": 1854,
+    "lam_null_mean": 0.28161353763536146,
+    "lam_null_max": 0.39950722263373395,
+    "lam_share_null_at_or_above_own": 0.0,
+    "per_appointment_lam": {
+     "David Moyes (West Ham United to Everton)": 0.3308943442296823,
+     "Graham Potter (Chelsea to West Ham United)": 0.4531789763513369,
+     "Andoni Iraola (Rayo Vallecano to AFC Bournemouth)": 0.4992497583867508,
+     "Julen Lopetegui (Wolverhampton Wanderers to West Ham United)": 0.3218041662331133,
+     "Jagoba Arrasate (Osasuna to Mallorca)": 0.6473676143034095,
+     "García Pimienta (Las Palmas to Sevilla)": 0.3914736354348047,
+     "Gary O'Neil (AFC Bournemouth to Wolverhampton Wanderers)": 0.4728819390515679
+    },
+    "card_error": 0.122119525932085,
+    "card_null_mean": 0.193072504603041,
+    "card_null_min": 0.13685612304665007,
+    "card_share_null_at_or_below_own": 0.0,
+    "keep_predecessor": 0.18253170526766582,
+    "import_coach": 0.20453755033075516,
+    "shrink_half": 0.15592534428367852
+   },
+   "appointments_vs_original": {
+    "lam_change": -0.04902854543616475,
+    "lam_within_original_ci": true,
+    "card_error_change": 0.0009625438689840754
+   }
+  },
+  "alt": {
+   "strength_column": "S_alt",
+   "obs_l1": 0.31232575830015846,
+   "null_l1": 0.38196287636190285,
+   "ratio": 0.8176861617416336,
+   "p_l1": 0.058697065146742666,
+   "reading": "ratio_below_1_but_p_not_below_0_05",
+   "share_of_original_gap_below_1_remaining": 0.8442750283124686
+  }
+ },
+ "side_by_side": {
+  "original": {
+   "obs_l1": 0.3068250185283027,
+   "null_l1": 0.3913291369601059,
+   "ratio": 0.7840587105569448,
+   "p_l1": 0.0010499475026248687,
+   "families": {
+    "OUT": {
+     "ratio": 0.7689560116193318,
+     "p_one_sided": 0.0016999150042497876
+    },
+    "CONCEDED": {
+     "ratio": 0.6068606199487275,
+     "p_one_sided": 4.999750012499375e-05
+    },
+    "POSS": {
+     "ratio": 0.8077568939110797,
+     "p_one_sided": 0.04954752262386881
+    },
+    "PROG": {
+     "ratio": 0.8874035808245161,
+     "p_one_sided": 0.10464476776161193
+    }
+   },
+   "n_dims_p_lt_0_05": 11,
+   "n_dims_bh_lt_0_05": 6,
+   "lam": 0.4699634683708881,
+   "lam_ci95": [
+    0.36191968741402547,
+    0.5547359091596378
+   ],
+   "card_error": 0.12115698206310092
+  },
+  "squad_value_S": {
+   "obs_l1": 0.324737347316305,
+   "null_l1": 0.3863163846148854,
+   "ratio": 0.8405994678171161,
+   "p_l1": 0.0920453977301135,
+   "families": {
+    "OUT": {
+     "ratio": 0.8166803783698035,
+     "p_one_sided": 0.039098045097745115
+    },
+    "CONCEDED": {
+     "ratio": 0.6420706212937674,
+     "p_one_sided": 0.008999550022498875
+    },
+    "POSS": {
+     "ratio": 0.8720718921567403,
+     "p_one_sided": 0.2199890005499725
+    },
+    "PROG": {
+     "ratio": 0.9378610624132049,
+     "p_one_sided": 0.2893355332233388
+    }
+   },
+   "n_dims_p_lt_0_05": 9,
+   "n_dims_bh_lt_0_05": 1,
+   "lam": 0.42093492293472334,
+   "lam_ci95": [
+    0.3805869733093579,
+    0.49675892765256113
+   ],
+   "card_error": 0.122119525932085
+  },
+  "term_points_per_match": {
+   "obs_l1": 0.30969694415438526,
+   "null_l1": 0.3791352397400762,
+   "ratio": 0.8168508534492975,
+   "p_l1": 0.024748762561871907,
+   "families": {
+    "OUT": {
+     "ratio": 0.8402686508628413,
+     "p_one_sided": 0.046747662616869155
+    },
+    "CONCEDED": {
+     "ratio": 0.5866914580321955,
+     "p_one_sided": 0.000199990000499975
+    },
+    "POSS": {
+     "ratio": 0.8129330211017979,
+     "p_one_sided": 0.08504574771261438
+    },
+    "PROG": {
+     "ratio": 0.9404312328915397,
+     "p_one_sided": 0.27348632568371584
+    }
+   },
+   "n_dims_p_lt_0_05": 6,
+   "n_dims_bh_lt_0_05": 4,
+   "lam": 0.48157853274495105,
+   "lam_ci95": [
+    0.36455848218706866,
+    0.5622143647864465
+   ],
+   "card_error": 0.1184773179832216
+  },
+  "term_npxgd_per_match": {
+   "obs_l1": 0.3435302758407692,
+   "null_l1": 0.393952005597174,
+   "ratio": 0.8720104757939413,
+   "p_l1": 0.09244537773111344,
+   "families": {
+    "OUT": {
+     "ratio": 0.8333056059951938,
+     "p_one_sided": 0.029498525073746312
+    },
+    "CONCEDED": {
+     "ratio": 0.706811259657111,
+     "p_one_sided": 0.04449777511124444
+    },
+    "POSS": {
+     "ratio": 0.9194255571991253,
+     "p_one_sided": 0.27473626318684063
+    },
+    "PROG": {
+     "ratio": 0.9765370326714329,
+     "p_one_sided": 0.41072946352682366
+    }
+   },
+   "n_dims_p_lt_0_05": 5,
+   "n_dims_bh_lt_0_05": 1,
+   "lam": 0.4504150794474413,
+   "lam_ci95": [
+    0.3841955661254559,
+    0.5348189967987099
+   ],
+   "card_error": 0.12347091812269809
+  },
+  "squad_value_S_alt": {
+   "obs_l1": 0.31232575830015846,
+   "null_l1": 0.38196287636190285,
+   "ratio": 0.8176861617416336,
+   "p_l1": 0.058697065146742666
+  },
+  "note": "term_points_per_match and term_npxgd_per_match are read from results/team_strength.json, not recomputed here"
+ },
+ "descriptives": {
+  "r2": {
+   "definition": "pooled over the six league seasons, 1 minus the sum of residual sums of squares over the sum of total sums of squares; regressor is the club-season S",
+   "median": 0.03255246119765687,
+   "mean": 0.06242062007465978,
+   "top5": [
+    [
+     "team_match_op_passes",
+     0.233170967846143
+    ],
+    [
+     "team_match_passes",
+     0.22785043094624347
+    ],
+    [
+     "pass_completion",
+     0.21740425770143013
+    ],
+    [
+     "team_match_deep_progressions",
+     0.1747789158562285
+    ],
+    [
+     "team_match_possession",
+     0.1614202869179383
+    ]
+   ],
+   "family_median": {
+    "OUT": {
+     "name": "pressing",
+     "n_dims": 12,
+     "median": 0.019905162618616246
+    },
+    "CONCEDED": {
+     "name": "restricting the opponent",
+     "n_dims": 3,
+     "median": 0.06706480852913133
+    },
+    "POSS": {
+     "name": "build-up",
+     "n_dims": 8,
+     "median": 0.1454570260806698
+    },
+    "PROG": {
+     "name": "chance creation",
+     "n_dims": 10,
+     "median": 0.02407422817645627
+    }
+   },
+   "all": {
+    "team_match_op_passes": 0.233170967846143,
+    "team_match_passes": 0.22785043094624347,
+    "pass_completion": 0.21740425770143013,
+    "team_match_deep_progressions": 0.1747789158562285,
+    "team_match_possession": 0.1614202869179383,
+    "team_match_gk_pass_distance": 0.12949376524340128,
+    "team_match_deep_completions": 0.1149394477644412,
+    "team_match_passes_inside_box": 0.10879072673222812,
+    "team_match_fhalf_pressures_ratio": 0.07986315621122941,
+    "team_match_op_passes_conceded": 0.07307515286336252,
+    "team_match_deep_progressions_conceded": 0.06706480852913133,
+    "team_match_defensive_distance": 0.05219700113714243,
+    "team_match_box_cross_ratio": 0.05172469973294891,
+    "team_match_gk_long_pass_ratio": 0.040358455356585776,
+    "team_match_total_dribbles": 0.03899353722672205,
+    "team_match_pressures": 0.03563201002593319,
+    "team_match_aggressive_actions": 0.03255246119765687,
+    "team_match_high_press_shots": 0.03235890519002815,
+    "team_match_np_xg_per_shot": 0.026513127234020772,
+    "team_match_ppda": 0.023122058928054523,
+    "team_match_pace_towards_goal": 0.021635329118891766,
+    "team_match_possessions": 0.021186084902142244,
+    "team_match_fhalf_counterpressures_ratio": 0.016688266309177968,
+    "team_match_np_shot_distance": 0.015832317132460583,
+    "team_match_opp_passing_ratio": 0.0144628420475158,
+    "team_match_aggression": 0.012599713137422697,
+    "team_match_defensive_action_regains": 0.009913909051007086,
+    "team_match_counterpressure_regains": 0.007553244101881518,
+    "team_match_counter_attacking_shots": 0.00705331828389999,
+    "team_match_counterpressures": 0.0050973161045265725,
+    "team_match_crosses_into_box": 0.0027704939889937608,
+    "team_match_directness": 0.00226326297633217,
+    "team_match_pressure_regains": 0.0015201926686512213
+   },
+   "slopes": {
+    "team_match_gk_pass_distance": {
+     "11_235": -0.34127426766794955,
+     "11_281": -0.3712802748600084,
+     "11_317": -0.45051298565376774,
+     "2_235": -0.2740082867577721,
+     "2_281": -0.4145814898052208,
+     "2_317": -0.3354724467716167
+    },
+    "pass_completion": {
+     "11_235": 0.5095701862992116,
+     "11_281": 0.43809579544443233,
+     "11_317": 0.4935460846708358,
+     "2_235": 0.45257960249004914,
+     "2_281": 0.543030131366256,
+     "2_317": 0.41998259503947727
+    },
+    "team_match_op_passes": {
+     "11_235": 0.5730777292491095,
+     "11_281": 0.4328829744562134,
+     "11_317": 0.5355021035651877,
+     "2_235": 0.4787712931855394,
+     "2_281": 0.497086415812716,
+     "2_317": 0.43799077980610557
+    },
+    "team_match_passes": {
+     "11_235": 0.5657270994282938,
+     "11_281": 0.4244411639414561,
+     "11_317": 0.5344853081998815,
+     "2_235": 0.4691716265727543,
+     "2_281": 0.48948732642617443,
+     "2_317": 0.4376871076338622
+    },
+    "team_match_possession": {
+     "11_235": 0.42096313453158946,
+     "11_281": 0.3239217308690438,
+     "11_317": 0.4359739448699187,
+     "2_235": 0.3937879626716835,
+     "2_281": 0.44266740780295116,
+     "2_317": 0.44150105739672846
+    },
+    "team_match_passes_inside_box": {
+     "11_235": 0.3484579801732649,
+     "11_281": 0.2803361257148324,
+     "11_317": 0.3601525987670128,
+     "2_235": 0.2973492565098804,
+     "2_281": 0.3840389990389401,
+     "2_317": 0.3472340907985531
+    },
+    "team_match_deep_progressions": {
+     "11_235": 0.46924606938679897,
+     "11_281": 0.3931539229378732,
+     "11_317": 0.4899852189091143,
+     "2_235": 0.3856467115700082,
+     "2_281": 0.4199699452536616,
+     "2_317": 0.4030742413691469
+    },
+    "team_match_deep_completions": {
+     "11_235": 0.3599281379353467,
+     "11_281": 0.27654558901109866,
+     "11_317": 0.3462566672881008,
+     "2_235": 0.2940918787492193,
+     "2_281": 0.4018970723525268,
+     "2_317": 0.38864827544092784
+    },
+    "team_match_fhalf_pressures_ratio": {
+     "11_235": 0.2846231436417918,
+     "11_281": 0.24564119320550765,
+     "11_317": 0.2715620443575735,
+     "2_235": 0.26738113317235457,
+     "2_281": 0.3038054357785794,
+     "2_317": 0.3533396549762163
+    },
+    "team_match_aggression": {
+     "11_235": 0.14608874335247593,
+     "11_281": 0.07165712641338952,
+     "11_317": 0.0417258926056324,
+     "2_235": 0.06937587633730685,
+     "2_281": 0.19572309223557052,
+     "2_317": 0.09018965008087051
+    },
+    "team_match_aggressive_actions": {
+     "11_235": -0.07251723202068423,
+     "11_281": -0.0848075319806353,
+     "11_317": -0.22021262396462868,
+     "2_235": -0.19258896717712487,
+     "2_281": -0.19197564405374068,
+     "2_317": -0.26539432613447667
+    },
+    "team_match_pressures": {
+     "11_235": -0.10483396570996859,
+     "11_281": -0.1733064124373867,
+     "11_317": -0.2500062455160333,
+     "2_235": -0.17017010845375669,
+     "2_281": -0.1849349103072647,
+     "2_317": -0.24095846186514808
+    },
+    "team_match_op_passes_conceded": {
+     "11_235": -0.2051627887455381,
+     "11_281": -0.15084618732617242,
+     "11_317": -0.2369700687382178,
+     "2_235": -0.2723895486193777,
+     "2_281": -0.33392790340213724,
+     "2_317": -0.39270210343428535
+    },
+    "team_match_total_dribbles": {
+     "11_235": 0.23260711819932922,
+     "11_281": 0.2398711692210096,
+     "11_317": 0.3467036465128858,
+     "2_235": 0.03379189096131771,
+     "2_281": 0.07884239709166378,
+     "2_317": 0.08212942653413748
+    },
+    "team_match_possessions": {
+     "11_235": -0.07799326294187309,
+     "11_281": -0.1766565444643881,
+     "11_317": -0.13856484972139524,
+     "2_235": -0.1574999267872801,
+     "2_281": -0.16428129943342254,
+     "2_317": -0.1592027535562073
+    },
+    "team_match_defensive_distance": {
+     "11_235": 0.2023110858295861,
+     "11_281": 0.17733754222114842,
+     "11_317": 0.20465514161260137,
+     "2_235": 0.22816784463916684,
+     "2_281": 0.27652946065047107,
+     "2_317": 0.29400728901391787
+    },
+    "team_match_gk_long_pass_ratio": {
+     "11_235": 0.23418643410283033,
+     "11_281": 0.26778969044432627,
+     "11_317": 0.1984527047987444,
+     "2_235": 0.23149100882135504,
+     "2_281": 0.17046195065542835,
+     "2_317": 0.07747830789697599
+    },
+    "team_match_np_shot_distance": {
+     "11_235": -0.12227193606475034,
+     "11_281": -0.20367241532290867,
+     "11_317": -0.15620909906001879,
+     "2_235": 0.005359662181890051,
+     "2_281": -0.03066661643249435,
+     "2_317": -0.13438259672660557
+    },
+    "team_match_box_cross_ratio": {
+     "11_235": -0.2480868493653344,
+     "11_281": -0.17471850678849835,
+     "11_317": -0.19854665695755128,
+     "2_235": -0.16356080082902774,
+     "2_281": -0.3266392087053267,
+     "2_317": -0.24761410357607777
+    },
+    "team_match_deep_progressions_conceded": {
+     "11_235": -0.26313683414293104,
+     "11_281": -0.21668182438509162,
+     "11_317": -0.22030159128251853,
+     "2_235": -0.2711494749451552,
+     "2_281": -0.2814248019144097,
+     "2_317": -0.3249048044665927
+    },
+    "team_match_opp_passing_ratio": {
+     "11_235": -0.05685637035237796,
+     "11_281": 0.006568896446393135,
+     "11_317": -0.08156283727231352,
+     "2_235": -0.1370595500661624,
+     "2_281": -0.16460602710988834,
+     "2_317": -0.18818957899104632
+    },
+    "team_match_counterpressures": {
+     "11_235": 0.1074466484530065,
+     "11_281": -0.021923162403312074,
+     "11_317": 0.03470861767333939,
+     "2_235": 0.06784846987656984,
+     "2_281": 0.11930312897714805,
+     "2_317": -0.00919067607480281
+    },
+    "team_match_ppda": {
+     "11_235": -0.0955027339922334,
+     "11_281": -0.05291043201652125,
+     "11_317": -0.05767326726505731,
+     "2_235": -0.19032581040284602,
+     "2_281": -0.204175924227702,
+     "2_317": -0.2295292844074337
+    },
+    "team_match_crosses_into_box": {
+     "11_235": -0.08383106254093439,
+     "11_281": -0.054903093344758604,
+     "11_317": -0.030767886579469717,
+     "2_235": 0.02298937443387746,
+     "2_281": -0.07637322507933414,
+     "2_317": -0.011171073396282547
+    },
+    "team_match_defensive_action_regains": {
+     "11_235": -0.057803411875940604,
+     "11_281": -0.0560980511782434,
+     "11_317": -0.04846887434515333,
+     "2_235": -0.12990790194941076,
+     "2_281": -0.098191133322315,
+     "2_317": -0.16485374174942896
+    },
+    "team_match_high_press_shots": {
+     "11_235": 0.1841698627469719,
+     "11_281": 0.15562209377364047,
+     "11_317": 0.1890861341712214,
+     "2_235": 0.15442582013471676,
+     "2_281": 0.22785956524962578,
+     "2_317": 0.1855948982572105
+    },
+    "team_match_pace_towards_goal": {
+     "11_235": -0.16509855323507752,
+     "11_281": -0.17052940254914925,
+     "11_317": -0.11565241187034975,
+     "2_235": -0.13284853292413337,
+     "2_281": -0.16290691659219658,
+     "2_317": -0.1498709108243665
+    },
+    "team_match_np_xg_per_shot": {
+     "11_235": 0.22612604826050461,
+     "11_281": 0.2253902736577972,
+     "11_317": 0.16824897408442688,
+     "2_235": 0.09596042031134562,
+     "2_281": 0.11981185447376681,
+     "2_317": 0.1158716273345575
+    },
+    "team_match_fhalf_counterpressures_ratio": {
+     "11_235": 0.09205298916275462,
+     "11_281": 0.04589003001585782,
+     "11_317": 0.0796611115222603,
+     "2_235": 0.11138622430482009,
+     "2_281": 0.16381049699968336,
+     "2_317": 0.22157297395265182
+    },
+    "team_match_pressure_regains": {
+     "11_235": 0.05925803897048059,
+     "11_281": -0.02083142059254797,
+     "11_317": 0.014848310055967375,
+     "2_235": -0.033932757748022686,
+     "2_281": 0.030838888204623393,
+     "2_317": -0.05762099463246835
+    },
+    "team_match_counter_attacking_shots": {
+     "11_235": 0.06135715619206329,
+     "11_281": -0.04987035021032246,
+     "11_317": 0.10037382676566217,
+     "2_235": 0.11142089189860928,
+     "2_281": 0.048768710565576336,
+     "2_317": 0.11562438631726683
+    },
+    "team_match_directness": {
+     "11_235": 0.05371669201499735,
+     "11_281": 0.058983201831658415,
+     "11_317": 0.015007085320745241,
+     "2_235": 0.07814073253619937,
+     "2_281": 0.039520658894449834,
+     "2_317": -0.0024446843533992724
+    },
+    "team_match_counterpressure_regains": {
+     "11_235": 0.12327589933307287,
+     "11_281": 0.05084687274584165,
+     "11_317": 0.13058579688198813,
+     "2_235": 0.05973323104249521,
+     "2_281": 0.09409760960508776,
+     "2_317": 0.019608902401271236
+    }
+   },
+   "alt_median": 0.033348576047669165
+  },
+  "spell_level_strength_vs_results_ge15": {
+   "n_spells": 85,
+   "min_matches": 15,
+   "strength": "spell S is the by-match mean of the club-season S over the spell's matches",
+   "pearson_S_vs_points_per_match": 0.7898925360186371,
+   "pearson_S_vs_npxgd_per_match": 0.7894237829207357,
+   "points_corr_below_0_3": false
+  },
+  "strength_gap_nine_pairs": {
+   "units": "S, standard deviations of log squad value within a league season; spell S is the by-match mean of the club-season S",
+   "per_pair": {
+    "David Moyes": {
+     "clubA": "West Ham United",
+     "clubB": "Everton",
+     "S_A": 0.3301994514437896,
+     "S_B": -0.5940368488791444,
+     "gap": 0.924236300322934,
+     "expected_gap_within_club_replacement": 0.7131368786354534,
+     "n_candidates": 4
+    },
+    "Quique Sánchez Flores": {
+     "clubA": "Getafe",
+     "clubB": "Sevilla",
+     "S_A": -0.0059159393794373,
+     "S_B": 0.0949043298416097,
+     "gap": 0.10082026922104699,
+     "expected_gap_within_club_replacement": 0.2991005512749325,
+     "n_candidates": 4
+    },
+    "Graham Potter": {
+     "clubA": "Chelsea",
+     "clubB": "West Ham United",
+     "S_A": 0.9268014134349588,
+     "S_B": 0.2178616393392511,
+     "gap": 0.7089397740957077,
+     "expected_gap_within_club_replacement": 0.6824096364330774,
+     "n_candidates": 4
+    },
+    "Andoni Iraola": {
+     "clubA": "Rayo Vallecano",
+     "clubB": "AFC Bournemouth",
+     "S_A": -0.8568471911353321,
+     "S_B": -0.5994440320970803,
+     "gap": 0.25740315903825184,
+     "expected_gap_within_club_replacement": 0.32564406840292326,
+     "n_candidates": 3
+    },
+    "Julen Lopetegui": {
+     "clubA": "Wolverhampton Wanderers",
+     "clubB": "West Ham United",
+     "S_A": -0.1439797550262304,
+     "S_B": 0.2178616393392511,
+     "gap": 0.36184139436548146,
+     "expected_gap_within_club_replacement": 0.5137158161658117,
+     "n_candidates": 4
+    },
+    "Jagoba Arrasate": {
+     "clubA": "Osasuna",
+     "clubB": "Mallorca",
+     "S_A": -0.28022988178581404,
+     "S_B": -0.608318453672998,
+     "gap": 0.32808857188718393,
+     "expected_gap_within_club_replacement": 0.34713643296362046,
+     "n_candidates": 2
+    },
+    "Diego Martínez Penas": {
+     "clubA": "Espanyol",
+     "clubB": "Las Palmas",
+     "S_A": -0.5232133609479158,
+     "S_B": -0.29086075149126456,
+     "gap": 0.23235260945665126,
+     "expected_gap_within_club_replacement": 0.8616288492188132,
+     "n_candidates": 2
+    },
+    "García Pimienta": {
+     "clubA": "Las Palmas",
+     "clubB": "Sevilla",
+     "S_A": -1.5750539978287117,
+     "S_B": 0.0433524661903228,
+     "gap": 1.6184064640190345,
+     "expected_gap_within_club_replacement": 1.4588705085423288,
+     "n_candidates": 4
+    },
+    "Gary O'Neil": {
+     "clubA": "AFC Bournemouth",
+     "clubB": "Wolverhampton Wanderers",
+     "S_A": -1.57903983985301,
+     "S_B": -0.38885444988491263,
+     "gap": 1.1901853899680974,
+     "expected_gap_within_club_replacement": 0.943474857209209,
+     "n_candidates": 3
+    }
+   },
+   "obs_mean_gap": 0.6358082147082655,
+   "within_club_replacement": {
+    "expected_mean_gap": 0.682790844316241,
+    "perm_mean_gap": 0.6830488295777241,
+    "ratio_obs_to_expected": 0.9311903052024303,
+    "p_one_sided": 0.32773361331933404,
+    "pairs_with_gap_below_expected": 5
+   }
+  }
+ },
+ "relaxed_min_new_term_matches": {
+  "note": "descriptive only, no test; indicators not residualized; early signature is the mean over the first min(10, n) matches of the new term; coach's prior term at least 15 matches, predecessor at least 10 matches",
+  "primary_rule": "latest_ge15",
+  "two_readings_of_prior_term_give_same_appointments": true,
+  "by_rule": {
+   "latest_ge15": {
+    "min_15": {
+     "n_appointments": 7,
+     "n_coaches": 7,
+     "pooled_lam": 0.46996346837088815,
+     "n_added_vs_min_15": 0,
+     "added": [],
+     "pooled_lam_added_only": null,
+     "moves_meeting_coach_side_rules_but_dropped_by_predecessor_rule": [
+      {
+       "coach": "Quique Sánchez Flores",
+       "to_club": "Sevilla",
+       "new_term_matches": 22,
+       "reason": "immediate predecessor term has 8 matches, fewer than 10"
+      },
+      {
+       "coach": "Diego Martínez Penas",
+       "to_club": "Las Palmas",
+       "new_term_matches": 29,
+       "reason": "immediate predecessor term has 9 matches, fewer than 10"
+      }
+     ]
+    },
+    "min_5": {
+     "n_appointments": 8,
+     "n_coaches": 8,
+     "pooled_lam": 0.4559973387266018,
+     "n_added_vs_min_15": 1,
+     "added": [
+      {
+       "coach": "Pacheta",
+       "from_club": "Real Valladolid",
+       "to_club": "Villarreal",
+       "new_term_matches": 8,
+       "matches_in_early_window": 8,
+       "coach_prior_term_matches": 27,
+       "predecessor": "Quique Setién",
+       "predecessor_matches": 31,
+       "lam": 0.3874771737016734
+      }
+     ],
+     "pooled_lam_added_only": 0.3874771737016734,
+     "moves_meeting_coach_side_rules_but_dropped_by_predecessor_rule": [
+      {
+       "coach": "Quique Sánchez Flores",
+       "to_club": "Sevilla",
+       "new_term_matches": 22,
+       "reason": "immediate predecessor term has 8 matches, fewer than 10"
+      },
+      {
+       "coach": "Frank Lampard",
+       "to_club": "Chelsea",
+       "new_term_matches": 9,
+       "reason": "immediate predecessor term has 1 matches, fewer than 10"
+      },
+      {
+       "coach": "Diego Martínez Penas",
+       "to_club": "Las Palmas",
+       "new_term_matches": 29,
+       "reason": "immediate predecessor term has 9 matches, fewer than 10"
+      },
+      {
+       "coach": "Steve Cooper",
+       "to_club": "Leicester City",
+       "new_term_matches": 12,
+       "reason": "immediate predecessor term has 8 matches, fewer than 10"
+      }
+     ]
+    },
+    "min_3": {
+     "n_appointments": 8,
+     "n_coaches": 8,
+     "pooled_lam": 0.4559973387266018,
+     "n_added_vs_min_15": 1,
+     "added": [
+      {
+       "coach": "Pacheta",
+       "from_club": "Real Valladolid",
+       "to_club": "Villarreal",
+       "new_term_matches": 8,
+       "matches_in_early_window": 8,
+       "coach_prior_term_matches": 27,
+       "predecessor": "Quique Setién",
+       "predecessor_matches": 31,
+       "lam": 0.3874771737016734
+      }
+     ],
+     "pooled_lam_added_only": 0.3874771737016734,
+     "moves_meeting_coach_side_rules_but_dropped_by_predecessor_rule": [
+      {
+       "coach": "Quique Sánchez Flores",
+       "to_club": "Sevilla",
+       "new_term_matches": 22,
+       "reason": "immediate predecessor term has 8 matches, fewer than 10"
+      },
+      {
+       "coach": "Frank Lampard",
+       "to_club": "Chelsea",
+       "new_term_matches": 9,
+       "reason": "immediate predecessor term has 1 matches, fewer than 10"
+      },
+      {
+       "coach": "Diego Martínez Penas",
+       "to_club": "Las Palmas",
+       "new_term_matches": 29,
+       "reason": "immediate predecessor term has 9 matches, fewer than 10"
+      },
+      {
+       "coach": "Steve Cooper",
+       "to_club": "Leicester City",
+       "new_term_matches": 12,
+       "reason": "immediate predecessor term has 8 matches, fewer than 10"
+      }
+     ]
+    }
+   },
+   "latest_ge15_other_club": {
+    "min_15": {
+     "n_appointments": 7,
+     "n_coaches": 7,
+     "pooled_lam": 0.46996346837088815,
+     "n_added_vs_min_15": 0,
+     "added": [],
+     "pooled_lam_added_only": null,
+     "moves_meeting_coach_side_rules_but_dropped_by_predecessor_rule": [
+      {
+       "coach": "Quique Sánchez Flores",
+       "to_club": "Sevilla",
+       "new_term_matches": 22,
+       "reason": "immediate predecessor term has 8 matches, fewer than 10"
+      },
+      {
+       "coach": "Diego Martínez Penas",
+       "to_club": "Las Palmas",
+       "new_term_matches": 29,
+       "reason": "immediate predecessor term has 9 matches, fewer than 10"
+      }
+     ]
+    },
+    "min_5": {
+     "n_appointments": 8,
+     "n_coaches": 8,
+     "pooled_lam": 0.4559973387266018,
+     "n_added_vs_min_15": 1,
+     "added": [
+      {
+       "coach": "Pacheta",
+       "from_club": "Real Valladolid",
+       "to_club": "Villarreal",
+       "new_term_matches": 8,
+       "matches_in_early_window": 8,
+       "coach_prior_term_matches": 27,
+       "predecessor": "Quique Setién",
+       "predecessor_matches": 31,
+       "lam": 0.3874771737016734
+      }
+     ],
+     "pooled_lam_added_only": 0.3874771737016734,
+     "moves_meeting_coach_side_rules_but_dropped_by_predecessor_rule": [
+      {
+       "coach": "Quique Sánchez Flores",
+       "to_club": "Sevilla",
+       "new_term_matches": 22,
+       "reason": "immediate predecessor term has 8 matches, fewer than 10"
+      },
+      {
+       "coach": "Frank Lampard",
+       "to_club": "Chelsea",
+       "new_term_matches": 9,
+       "reason": "immediate predecessor term has 1 matches, fewer than 10"
+      },
+      {
+       "coach": "Diego Martínez Penas",
+       "to_club": "Las Palmas",
+       "new_term_matches": 29,
+       "reason": "immediate predecessor term has 9 matches, fewer than 10"
+      },
+      {
+       "coach": "Steve Cooper",
+       "to_club": "Leicester City",
+       "new_term_matches": 12,
+       "reason": "immediate predecessor term has 8 matches, fewer than 10"
+      }
+     ]
+    },
+    "min_3": {
+     "n_appointments": 8,
+     "n_coaches": 8,
+     "pooled_lam": 0.4559973387266018,
+     "n_added_vs_min_15": 1,
+     "added": [
+      {
+       "coach": "Pacheta",
+       "from_club": "Real Valladolid",
+       "to_club": "Villarreal",
+       "new_term_matches": 8,
+       "matches_in_early_window": 8,
+       "coach_prior_term_matches": 27,
+       "predecessor": "Quique Setién",
+       "predecessor_matches": 31,
+       "lam": 0.3874771737016734
+      }
+     ],
+     "pooled_lam_added_only": 0.3874771737016734,
+     "moves_meeting_coach_side_rules_but_dropped_by_predecessor_rule": [
+      {
+       "coach": "Quique Sánchez Flores",
+       "to_club": "Sevilla",
+       "new_term_matches": 22,
+       "reason": "immediate predecessor term has 8 matches, fewer than 10"
+      },
+      {
+       "coach": "Frank Lampard",
+       "to_club": "Chelsea",
+       "new_term_matches": 9,
+       "reason": "immediate predecessor term has 1 matches, fewer than 10"
+      },
+      {
+       "coach": "Diego Martínez Penas",
+       "to_club": "Las Palmas",
+       "new_term_matches": 29,
+       "reason": "immediate predecessor term has 9 matches, fewer than 10"
+      },
+      {
+       "coach": "Steve Cooper",
+       "to_club": "Leicester City",
+       "new_term_matches": 12,
+       "reason": "immediate predecessor term has 8 matches, fewer than 10"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "deviations": [
+  "Team names are matched by an explicit table in the script (48 clubs, every row checked by eye). String similarity serves only as a check, and its results are in three columns of the matching table, name_similarity and the fuzzy columns. A further check not written in the plan looks up every match of the main data in the public Transfermarkt games table by the matched home and away clubs and compares the date (at most one day apart) and the score; it is only a check and enters no computation.",
+  "All 120 club-seasons of the six league-seasons were matched, with a lowest coverage of 0.890 and none below 0.5, so item 6 of \"How squad value is computed\" in the plan (S set to missing, appointments left with fewer than 5 matches not used) never applied, and neither the nine pairs nor the seven appointments were reduced.",
+  "The R² of item 5 of Part 1 of the plan follows the algorithm of team_strength.py and pools the six league-seasons, that is, 1 minus the sum over seasons of the residual sums of squares divided by the sum over seasons of the total sums of squares. The medians within each of the four families are a description added beyond the plan.",
+  "The spell-level S is the match-weighted mean of the S of the club-seasons in which the spell's matches fall (for a spell spanning seasons, a weighted mean of several club-season values). The S differences of the nine pairs and of the candidate replacements both use this spell-level S, so two spells at the same club in the same season have the same S and a difference of 0.",
+  "Item 3 of Part 1 of the plan asks only for the number of single measures with p < 0.05; following team_strength.py the number after the BH correction is also reported, as a description only.",
+  "When the minimum length of the new spell is relaxed, the coach's previous spell can be read in two ways. The main reading takes his most recent earlier spell of at least 15 matches, which does not count as an appointment if it was at the new club, and at the threshold of 15 matches it gives the original seven appointments one for one (asserted). The other reading takes his most recent earlier spell of at least 15 matches at another club. The two readings give exactly the same appointments at all three thresholds. For the added appointments their single values of λ and their pooled λ are reported, together with the list of appointments that met the condition on the coach but were stopped by the condition on the predecessor; the plan asks only for the number and the pooled λ, so these are added descriptions.",
+  "The reproduction adds a check not written in the plan. With the regressor switched back for the moment to the spell results of team_strength.py, the ratio, p, λ and card error that this script's residualizing and testing code produce must equal results/team_strength.json number for number (asserted). This confirms that the copied code is faithful and produces no new result.",
+  "The two rows of side_by_side with the spell's points per match and its non-penalty xG difference per match taken out are copied, read only, from results/team_strength.json and are not recomputed by this script."
+ ]
+}

@@ -1,0 +1,131 @@
+{
+  "note": "Analysis plan in plans/candidate_ranking.md",
+  "generated_by": "card_candidate_ranking.py",
+  "blend_error_check": 0.12115698206310092,
+  "main": {
+    "rows": [
+      {
+        "coach": "David Moyes",
+        "club": "Everton",
+        "n_candidates": 42,
+        "rank": 9,
+        "percentile": 0.1951219512195122,
+        "hired_error": 0.1072580462601205,
+        "best_error": 0.06311432025480812,
+        "top3": [
+          "Javier Aguirre",
+          "Diego Martínez Penas",
+          "Quique Sánchez Flores"
+        ]
+      },
+      {
+        "coach": "Graham Potter",
+        "club": "West Ham United",
+        "n_candidates": 43,
+        "rank": 29,
+        "percentile": 0.6666666666666666,
+        "hired_error": 0.13129488998765393,
+        "best_error": 0.041685835741938015,
+        "top3": [
+          "Gary O'Neil",
+          "Brendan Rodgers",
+          "Julen Lopetegui"
+        ]
+      },
+      {
+        "coach": "Andoni Iraola",
+        "club": "AFC Bournemouth",
+        "n_candidates": 16,
+        "rank": 2,
+        "percentile": 0.06666666666666667,
+        "hired_error": 0.06729553022359144,
+        "best_error": 0.061049649421834315,
+        "top3": [
+          "Jesse Marsch",
+          "Andoni Iraola",
+          "Graham Potter"
+        ]
+      },
+      {
+        "coach": "Julen Lopetegui",
+        "club": "West Ham United",
+        "n_candidates": 37,
+        "rank": 10,
+        "percentile": 0.25,
+        "hired_error": 0.0895010330510972,
+        "best_error": 0.03363373954954377,
+        "top3": [
+          "Rubí",
+          "Rob Edwards",
+          "Gaizka Garitano"
+        ]
+      },
+      {
+        "coach": "Jagoba Arrasate",
+        "club": "Mallorca",
+        "n_candidates": 37,
+        "rank": 4,
+        "percentile": 0.08333333333333333,
+        "hired_error": 0.07321168963182306,
+        "best_error": 0.03662356407862106,
+        "top3": [
+          "José Luis Mendilibar",
+          "Carlos Carvalhal",
+          "Graham Potter"
+        ]
+      },
+      {
+        "coach": "García Pimienta",
+        "club": "Sevilla",
+        "n_candidates": 36,
+        "rank": 1,
+        "percentile": 0.0,
+        "hired_error": 0.17698487191255696,
+        "best_error": 0.17698487191255696,
+        "top3": [
+          "García Pimienta",
+          "Gennaro Gattuso",
+          "Xavi"
+        ]
+      },
+      {
+        "coach": "Gary O'Neil",
+        "club": "Wolverhampton Wanderers",
+        "n_candidates": 16,
+        "rank": 6,
+        "percentile": 0.3333333333333333,
+        "hired_error": 0.20255281337486342,
+        "best_error": 0.1329140161634796,
+        "top3": [
+          "Antonio Conte",
+          "Rubí",
+          "Brendan Rodgers"
+        ]
+      }
+    ],
+    "mean_percentile": 0.2278745644599303,
+    "p_one_sided": 0.00693,
+    "n_sim": 100000,
+    "seed": 20261118,
+    "n_top10": 3,
+    "median_rank": 6.0,
+    "median_candidates": 37.0
+  },
+  "secondary_7": {
+    "ranks": [
+      1,
+      4,
+      1,
+      2,
+      2,
+      1,
+      3
+    ],
+    "n_first": 3,
+    "mean_rank": 2.0,
+    "p_exact": 0.006944444444444444,
+    "n_perm": 5040
+  },
+  "reading": "taking the style actually played as the target, the card ranks the coach the club hired near the top of the candidates",
+  "deviations": []
+}

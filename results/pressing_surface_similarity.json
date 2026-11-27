@@ -1,0 +1,617 @@
+{
+ "description": "Pressing surface similarity for nine mover coaches. Surfaces are pressures per match per 10 yd square on a 1 yd grid, Gaussian smoothed, minus the league season mean surface. r_same_coach is the Pearson correlation of the coach's two deviation maps, r_same_club is the mean correlation of the new club under him with the new club under each other coach with at least 15 matches (the longest spell if none).",
+ "sigma_yd": 5.0,
+ "grid": "120 by 80 cells of 1 yd",
+ "unit": "pressures per match per 10 yd square, deviation from league season mean",
+ "selection_rule": "rank nine movers by gap = r_same_coach minus r_same_club, take rank 5 as the exemplar, also draw rank 9",
+ "direction_check": {
+  "team_halves_with_3_shots": 8119,
+  "share_mean_shot_x_above_60": 1.0
+ },
+ "summary": {
+  "n_movers": 9,
+  "n_gap_positive": 5,
+  "median_r_same_coach": 0.32479048896065127,
+  "median_r_same_club": 0.2953175912925806,
+  "mean_r_same_coach": 0.1784669079419921,
+  "mean_r_same_club": 0.1975510765583775,
+  "rule_selected": "Julen Lopetegui",
+  "largest_gap": "Andoni Iraola",
+  "n_gap_positive_by_sigma": {
+   "3": 3,
+   "5": 5,
+   "8": 6
+  }
+ },
+ "movers": [
+  {
+   "coach": "Jagoba Arrasate",
+   "old_club": "Osasuna",
+   "new_club": "Mallorca",
+   "old_spell": "Jagoba Arrasate at Osasuna from 2022-08-12",
+   "new_spell": "Arrasate at Mallorca from 2024-08-18",
+   "old_n": 76,
+   "new_n": 38,
+   "old_seasons": "2022/23 to 2023/24",
+   "new_seasons": "2024/25",
+   "new_club_others_meet_15": true,
+   "old_club_others_meet_15": true,
+   "r_same_coach_sigma3": -0.1436316878,
+   "r_same_club_sigma3": 0.5070626864,
+   "gap_sigma3": -0.6506943742,
+   "r_same_coach": -0.217567133,
+   "r_same_club": 0.6501527951,
+   "gap": -0.8677199281,
+   "new_club_others": [
+    {
+     "coach": "Javier Aguirre",
+     "spell": "Javier Aguirre at Mallorca from 2022-08-15",
+     "n": 76,
+     "seasons": "2022/23 to 2023/24",
+     "r": 0.6501527951
+    }
+   ],
+   "old_club_others": [
+    {
+     "coach": "Vicente Moreno",
+     "spell": "Vicente Moreno at Osasuna from 2024-08-17",
+     "n": 38,
+     "seasons": "2024/25",
+     "r": 0.0161144378
+    }
+   ],
+   "drawn_new_other": {
+    "coach": "Javier Aguirre",
+    "spell": "Javier Aguirre at Mallorca from 2022-08-15",
+    "n": 76,
+    "seasons": "2022/23 to 2023/24",
+    "r": 0.6501527951
+   },
+   "drawn_old_other": {
+    "coach": "Vicente Moreno",
+    "spell": "Vicente Moreno at Osasuna from 2024-08-17",
+    "n": 38,
+    "seasons": "2024/25",
+    "r": 0.0161144378
+   },
+   "r_drawn_other_row": 0.4082562924,
+   "r_same_coach_sigma8": -0.3132165312,
+   "r_same_club_sigma8": 0.7512816662,
+   "gap_sigma8": -1.0644981974,
+   "rank_by_gap": 1
+  },
+  {
+   "coach": "Diego Martínez Penas",
+   "old_club": "Espanyol",
+   "new_club": "Las Palmas",
+   "old_spell": "Diego Martínez Penas at Espanyol from 2022-08-13",
+   "new_spell": "Diego Martínez Penas at Las Palmas from 2024-10-21",
+   "old_n": 27,
+   "new_n": 29,
+   "old_seasons": "2022/23",
+   "new_seasons": "2024/25",
+   "new_club_others_meet_15": true,
+   "old_club_others_meet_15": true,
+   "r_same_coach_sigma3": -0.1345724693,
+   "r_same_club_sigma3": 0.1527032482,
+   "gap_sigma3": -0.2872757174,
+   "r_same_coach": -0.1585994025,
+   "r_same_club": 0.1792898212,
+   "gap": -0.3378892237,
+   "new_club_others": [
+    {
+     "coach": "García Pimienta",
+     "spell": "García Pimienta at Las Palmas from 2023-08-12",
+     "n": 38,
+     "seasons": "2023/24",
+     "r": 0.1792898212
+    }
+   ],
+   "old_club_others": [
+    {
+     "coach": "Manolo González",
+     "spell": "Manolo González at Espanyol from 2024-08-19",
+     "n": 38,
+     "seasons": "2024/25",
+     "r": -0.0764330492
+    }
+   ],
+   "drawn_new_other": {
+    "coach": "García Pimienta",
+    "spell": "García Pimienta at Las Palmas from 2023-08-12",
+    "n": 38,
+    "seasons": "2023/24",
+    "r": 0.1792898212
+   },
+   "drawn_old_other": {
+    "coach": "Manolo González",
+    "spell": "Manolo González at Espanyol from 2024-08-19",
+    "n": 38,
+    "seasons": "2024/25",
+    "r": -0.0764330492
+   },
+   "r_drawn_other_row": -0.1693876882,
+   "r_same_coach_sigma8": -0.1202387925,
+   "r_same_club_sigma8": 0.21146763,
+   "gap_sigma8": -0.3317064225,
+   "rank_by_gap": 2
+  },
+  {
+   "coach": "Quique Sánchez Flores",
+   "old_club": "Getafe",
+   "new_club": "Sevilla",
+   "old_spell": "Quique Sánchez Flores at Getafe from 2022-08-15",
+   "new_spell": "Quique Sánchez Flores at Sevilla from 2023-12-19",
+   "old_n": 31,
+   "new_n": 22,
+   "old_seasons": "2022/23",
+   "new_seasons": "2023/24",
+   "new_club_others_meet_15": true,
+   "old_club_others_meet_15": true,
+   "r_same_coach_sigma3": -0.0782831173,
+   "r_same_club_sigma3": -0.0303938916,
+   "gap_sigma3": -0.0478892257,
+   "r_same_coach": -0.1170135911,
+   "r_same_club": -0.0621952547,
+   "gap": -0.0548183364,
+   "new_club_others": [
+    {
+     "coach": "García Pimienta",
+     "spell": "García Pimienta at Sevilla from 2024-08-16",
+     "n": 31,
+     "seasons": "2024/25",
+     "r": -0.1731734538
+    },
+    {
+     "coach": "José Luis Mendilibar",
+     "spell": "José Luis Mendilibar at Sevilla from 2023-04-01",
+     "n": 20,
+     "seasons": "2022/23 to 2023/24",
+     "r": -0.213604061
+    },
+    {
+     "coach": "Jorge Sampaoli",
+     "spell": "Jorge Sampaoli at Sevilla from 2022-10-08",
+     "n": 19,
+     "seasons": "2022/23",
+     "r": 0.2001917506
+    }
+   ],
+   "old_club_others": [
+    {
+     "coach": "Pepe Bordalás",
+     "spell": "Pepe Bordalás at Getafe from 2023-04-30",
+     "n": 83,
+     "seasons": "2022/23 to 2024/25",
+     "r": 0.4918203454
+    }
+   ],
+   "drawn_new_other": {
+    "coach": "García Pimienta",
+    "spell": "García Pimienta at Sevilla from 2024-08-16",
+    "n": 31,
+    "seasons": "2024/25",
+    "r": -0.1731734538
+   },
+   "drawn_old_other": {
+    "coach": "Pepe Bordalás",
+    "spell": "Pepe Bordalás at Getafe from 2023-04-30",
+    "n": 83,
+    "seasons": "2022/23 to 2024/25",
+    "r": 0.4918203454
+   },
+   "r_drawn_other_row": -0.0194481944,
+   "r_same_coach_sigma8": -0.0921990453,
+   "r_same_club_sigma8": -0.1260207548,
+   "gap_sigma8": 0.0338217095,
+   "rank_by_gap": 3
+  },
+  {
+   "coach": "García Pimienta",
+   "old_club": "Las Palmas",
+   "new_club": "Sevilla",
+   "old_spell": "García Pimienta at Las Palmas from 2023-08-12",
+   "new_spell": "García Pimienta at Sevilla from 2024-08-16",
+   "old_n": 38,
+   "new_n": 31,
+   "old_seasons": "2023/24",
+   "new_seasons": "2024/25",
+   "new_club_others_meet_15": true,
+   "old_club_others_meet_15": true,
+   "r_same_coach_sigma3": -0.0631057671,
+   "r_same_club_sigma3": -0.0460151186,
+   "gap_sigma3": -0.0170906485,
+   "r_same_coach": -0.1218937831,
+   "r_same_club": -0.0746156511,
+   "gap": -0.0472781321,
+   "new_club_others": [
+    {
+     "coach": "Quique Sánchez Flores",
+     "spell": "Quique Sánchez Flores at Sevilla from 2023-12-19",
+     "n": 22,
+     "seasons": "2023/24",
+     "r": -0.1731734538
+    },
+    {
+     "coach": "José Luis Mendilibar",
+     "spell": "José Luis Mendilibar at Sevilla from 2023-04-01",
+     "n": 20,
+     "seasons": "2022/23 to 2023/24",
+     "r": 0.1241838295
+    },
+    {
+     "coach": "Jorge Sampaoli",
+     "spell": "Jorge Sampaoli at Sevilla from 2022-10-08",
+     "n": 19,
+     "seasons": "2022/23",
+     "r": -0.1748573289
+    }
+   ],
+   "old_club_others": [
+    {
+     "coach": "Diego Martínez Penas",
+     "spell": "Diego Martínez Penas at Las Palmas from 2024-10-21",
+     "n": 29,
+     "seasons": "2024/25",
+     "r": 0.1792898212
+    }
+   ],
+   "drawn_new_other": {
+    "coach": "Quique Sánchez Flores",
+    "spell": "Quique Sánchez Flores at Sevilla from 2023-12-19",
+    "n": 22,
+    "seasons": "2023/24",
+    "r": -0.1731734538
+   },
+   "drawn_old_other": {
+    "coach": "Diego Martínez Penas",
+    "spell": "Diego Martínez Penas at Las Palmas from 2024-10-21",
+    "n": 29,
+    "seasons": "2024/25",
+    "r": 0.1792898212
+   },
+   "r_drawn_other_row": 0.370230342,
+   "r_same_coach_sigma8": -0.1928400422,
+   "r_same_club_sigma8": -0.077299468,
+   "gap_sigma8": -0.1155405742,
+   "rank_by_gap": 4
+  },
+  {
+   "coach": "Julen Lopetegui",
+   "old_club": "Wolverhampton Wanderers",
+   "new_club": "West Ham United",
+   "old_spell": "Julen Lopetegui at Wolverhampton Wanderers from 2022-12-26",
+   "new_spell": "Lopetegui at West Ham United from 2024-08-17",
+   "old_n": 23,
+   "new_n": 20,
+   "old_seasons": "2022/23",
+   "new_seasons": "2024/25",
+   "new_club_others_meet_15": true,
+   "old_club_others_meet_15": true,
+   "r_same_coach_sigma3": 0.2212376243,
+   "r_same_club_sigma3": 0.2335405628,
+   "gap_sigma3": -0.0123029385,
+   "r_same_coach": 0.324790489,
+   "r_same_club": 0.3055841143,
+   "gap": 0.0192063747,
+   "new_club_others": [
+    {
+     "coach": "David Moyes",
+     "spell": "David Moyes at West Ham United from 2022-08-07",
+     "n": 76,
+     "seasons": "2022/23 to 2023/24",
+     "r": 0.1600511887
+    },
+    {
+     "coach": "Graham Potter",
+     "spell": "Graham Potter at West Ham United from 2025-01-14",
+     "n": 18,
+     "seasons": "2024/25",
+     "r": 0.4511170398
+    }
+   ],
+   "old_club_others": [
+    {
+     "coach": "Gary O'Neil",
+     "spell": "Gary O'Neil at Wolverhampton Wanderers from 2023-08-14",
+     "n": 54,
+     "seasons": "2023/24 to 2024/25",
+     "r": 0.4245956891
+    },
+    {
+     "coach": "Vítor Pereira",
+     "spell": "Vítor Pereira at Wolverhampton Wanderers from 2024-12-22",
+     "n": 22,
+     "seasons": "2024/25",
+     "r": 0.4777949202
+    }
+   ],
+   "drawn_new_other": {
+    "coach": "David Moyes",
+    "spell": "David Moyes at West Ham United from 2022-08-07",
+    "n": 76,
+    "seasons": "2022/23 to 2023/24",
+    "r": 0.1600511887
+   },
+   "drawn_old_other": {
+    "coach": "Gary O'Neil",
+    "spell": "Gary O'Neil at Wolverhampton Wanderers from 2023-08-14",
+    "n": 54,
+    "seasons": "2023/24 to 2024/25",
+    "r": 0.4245956891
+   },
+   "r_drawn_other_row": 0.4342326795,
+   "r_same_coach_sigma8": 0.4457004812,
+   "r_same_club_sigma8": 0.3558509092,
+   "gap_sigma8": 0.089849572,
+   "rank_by_gap": 5
+  },
+  {
+   "coach": "David Moyes",
+   "old_club": "West Ham United",
+   "new_club": "Everton",
+   "old_spell": "David Moyes at West Ham United from 2022-08-07",
+   "new_spell": "David Moyes at Everton from 2025-01-15",
+   "old_n": 76,
+   "new_n": 19,
+   "old_seasons": "2022/23 to 2023/24",
+   "new_seasons": "2024/25",
+   "new_club_others_meet_15": true,
+   "old_club_others_meet_15": true,
+   "r_same_coach_sigma3": 0.2662965716,
+   "r_same_club_sigma3": 0.2981173447,
+   "gap_sigma3": -0.0318207731,
+   "r_same_coach": 0.423090716,
+   "r_same_club": 0.4005523296,
+   "gap": 0.0225383864,
+   "new_club_others": [
+    {
+     "coach": "Sean Dyche",
+     "spell": "Sean Dyche at Everton from 2023-02-04",
+     "n": 75,
+     "seasons": "2022/23 to 2024/25",
+     "r": 0.3180865922
+    },
+    {
+     "coach": "Frank Lampard",
+     "spell": "Frank Lampard at Everton from 2022-08-06",
+     "n": 20,
+     "seasons": "2022/23",
+     "r": 0.4830180671
+    }
+   ],
+   "old_club_others": [
+    {
+     "coach": "Lopetegui",
+     "spell": "Lopetegui at West Ham United from 2024-08-17",
+     "n": 20,
+     "seasons": "2024/25",
+     "r": 0.1600511887
+    },
+    {
+     "coach": "Graham Potter",
+     "spell": "Graham Potter at West Ham United from 2025-01-14",
+     "n": 18,
+     "seasons": "2024/25",
+     "r": 0.1395181427
+    }
+   ],
+   "drawn_new_other": {
+    "coach": "Sean Dyche",
+    "spell": "Sean Dyche at Everton from 2023-02-04",
+    "n": 75,
+    "seasons": "2022/23 to 2024/25",
+    "r": 0.3180865922
+   },
+   "drawn_old_other": {
+    "coach": "Lopetegui",
+    "spell": "Lopetegui at West Ham United from 2024-08-17",
+    "n": 20,
+    "seasons": "2024/25",
+    "r": 0.1600511887
+   },
+   "r_drawn_other_row": -0.0476500249,
+   "r_same_coach_sigma8": 0.5255520646,
+   "r_same_club_sigma8": 0.4579203385,
+   "gap_sigma8": 0.0676317261,
+   "rank_by_gap": 6
+  },
+  {
+   "coach": "Graham Potter",
+   "old_club": "Chelsea",
+   "new_club": "West Ham United",
+   "old_spell": "Graham Potter at Chelsea from 2022-10-01",
+   "new_spell": "Graham Potter at West Ham United from 2025-01-14",
+   "old_n": 22,
+   "new_n": 18,
+   "old_seasons": "2022/23",
+   "new_seasons": "2024/25",
+   "new_club_others_meet_15": true,
+   "old_club_others_meet_15": true,
+   "r_same_coach_sigma3": 0.2453628781,
+   "r_same_club_sigma3": 0.2101736267,
+   "gap_sigma3": 0.0351892513,
+   "r_same_coach": 0.3740264013,
+   "r_same_club": 0.2953175913,
+   "gap": 0.07870881,
+   "new_club_others": [
+    {
+     "coach": "David Moyes",
+     "spell": "David Moyes at West Ham United from 2022-08-07",
+     "n": 76,
+     "seasons": "2022/23 to 2023/24",
+     "r": 0.1395181427
+    },
+    {
+     "coach": "Lopetegui",
+     "spell": "Lopetegui at West Ham United from 2024-08-17",
+     "n": 20,
+     "seasons": "2024/25",
+     "r": 0.4511170398
+    }
+   ],
+   "old_club_others": [
+    {
+     "coach": "Mauricio Pochettino",
+     "spell": "Mauricio Pochettino at Chelsea from 2023-08-13",
+     "n": 38,
+     "seasons": "2023/24",
+     "r": 0.3210035144
+    },
+    {
+     "coach": "Enzo Maresca",
+     "spell": "Enzo Maresca at Chelsea from 2024-08-18",
+     "n": 38,
+     "seasons": "2024/25",
+     "r": -0.3775356037
+    }
+   ],
+   "drawn_new_other": {
+    "coach": "David Moyes",
+    "spell": "David Moyes at West Ham United from 2022-08-07",
+    "n": 76,
+    "seasons": "2022/23 to 2023/24",
+    "r": 0.1395181427
+   },
+   "drawn_old_other": {
+    "coach": "Mauricio Pochettino",
+    "spell": "Mauricio Pochettino at Chelsea from 2023-08-13",
+    "n": 38,
+    "seasons": "2023/24",
+    "r": 0.3210035144
+   },
+   "r_drawn_other_row": -0.2449999004,
+   "r_same_coach_sigma8": 0.5326027808,
+   "r_same_club_sigma8": 0.3947413488,
+   "gap_sigma8": 0.137861432,
+   "rank_by_gap": 7
+  },
+  {
+   "coach": "Gary O'Neil",
+   "old_club": "AFC Bournemouth",
+   "new_club": "Wolverhampton Wanderers",
+   "old_spell": "Gary O'Neil at AFC Bournemouth from 2022-08-31",
+   "new_spell": "Gary O'Neil at Wolverhampton Wanderers from 2023-08-14",
+   "old_n": 34,
+   "new_n": 54,
+   "old_seasons": "2022/23",
+   "new_seasons": "2023/24 to 2024/25",
+   "new_club_others_meet_15": true,
+   "old_club_others_meet_15": true,
+   "r_same_coach_sigma3": 0.3078146916,
+   "r_same_club_sigma3": 0.2878314221,
+   "gap_sigma3": 0.0199832695,
+   "r_same_coach": 0.5072647829,
+   "r_same_club": 0.4122327548,
+   "gap": 0.0950320281,
+   "new_club_others": [
+    {
+     "coach": "Julen Lopetegui",
+     "spell": "Julen Lopetegui at Wolverhampton Wanderers from 2022-12-26",
+     "n": 23,
+     "seasons": "2022/23",
+     "r": 0.4245956891
+    },
+    {
+     "coach": "Vítor Pereira",
+     "spell": "Vítor Pereira at Wolverhampton Wanderers from 2024-12-22",
+     "n": 22,
+     "seasons": "2024/25",
+     "r": 0.3998698206
+    }
+   ],
+   "old_club_others": [
+    {
+     "coach": "Andoni Iraola",
+     "spell": "Andoni Iraola at AFC Bournemouth from 2023-08-12",
+     "n": 76,
+     "seasons": "2023/24 to 2024/25",
+     "r": -0.3283588116
+    }
+   ],
+   "drawn_new_other": {
+    "coach": "Julen Lopetegui",
+    "spell": "Julen Lopetegui at Wolverhampton Wanderers from 2022-12-26",
+    "n": 23,
+    "seasons": "2022/23",
+    "r": 0.4245956891
+   },
+   "drawn_old_other": {
+    "coach": "Andoni Iraola",
+    "spell": "Andoni Iraola at AFC Bournemouth from 2023-08-12",
+    "n": 76,
+    "seasons": "2023/24 to 2024/25",
+    "r": -0.3283588116
+   },
+   "r_drawn_other_row": -0.3731858921,
+   "r_same_coach_sigma8": 0.6708885457,
+   "r_same_club_sigma8": 0.5111393238,
+   "gap_sigma8": 0.1597492219,
+   "rank_by_gap": 8
+  },
+  {
+   "coach": "Andoni Iraola",
+   "old_club": "Rayo Vallecano",
+   "new_club": "AFC Bournemouth",
+   "old_spell": "Andoni Iraola at Rayo Vallecano from 2022-08-13",
+   "new_spell": "Andoni Iraola at AFC Bournemouth from 2023-08-12",
+   "old_n": 38,
+   "new_n": 76,
+   "old_seasons": "2022/23",
+   "new_seasons": "2023/24 to 2024/25",
+   "new_club_others_meet_15": true,
+   "old_club_others_meet_15": true,
+   "r_same_coach_sigma3": 0.418520376,
+   "r_same_club_sigma3": -0.1666613947,
+   "gap_sigma3": 0.5851817707,
+   "r_same_coach": 0.592103692,
+   "r_same_club": -0.3283588116,
+   "gap": 0.9204625036,
+   "new_club_others": [
+    {
+     "coach": "Gary O'Neil",
+     "spell": "Gary O'Neil at AFC Bournemouth from 2022-08-31",
+     "n": 34,
+     "seasons": "2022/23",
+     "r": -0.3283588116
+    }
+   ],
+   "old_club_others": [
+    {
+     "coach": "Iñigo Pérez",
+     "spell": "Iñigo Pérez at Rayo Vallecano from 2024-02-18",
+     "n": 52,
+     "seasons": "2023/24 to 2024/25",
+     "r": 0.2624879923
+    },
+    {
+     "coach": "Francisco",
+     "spell": "Francisco at Rayo Vallecano from 2023-08-11",
+     "n": 24,
+     "seasons": "2023/24",
+     "r": 0.5429653664
+    }
+   ],
+   "drawn_new_other": {
+    "coach": "Gary O'Neil",
+    "spell": "Gary O'Neil at AFC Bournemouth from 2022-08-31",
+    "n": 34,
+    "seasons": "2022/23",
+    "r": -0.3283588116
+   },
+   "drawn_old_other": {
+    "coach": "Iñigo Pérez",
+    "spell": "Iñigo Pérez at Rayo Vallecano from 2024-02-18",
+    "n": 52,
+    "seasons": "2023/24 to 2024/25",
+    "r": 0.2624879923
+   },
+   "r_drawn_other_row": 0.0533606237,
+   "r_same_coach_sigma8": 0.7343483846,
+   "r_same_club_sigma8": -0.4864820007,
+   "gap_sigma8": 1.2208303853,
+   "rank_by_gap": 9
+  }
+ ],
+ "last_modified": "2026-11-27"
+}

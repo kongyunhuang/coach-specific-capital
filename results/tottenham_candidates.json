@@ -1,0 +1,915 @@
+{
+ "note": "Candidate cards for Tottenham's vacancy in the summer of 2025; family values are in standard deviations within a league-season (higher means more restricting the opponent, pressing, build-up or chance creation), single measures are raw values per match; a card is the midpoint of the two spells",
+ "generated_by": "tottenham_candidates.py",
+ "rule": {
+  "text": "all 38 league matches of 2024/25 at another Premier League club placed 6th to 10th",
+  "ranks": [
+   6,
+   10
+  ],
+  "band": 0.15
+ },
+ "standings": [
+  {
+   "pos": 1,
+   "club": "Liverpool",
+   "P": 38,
+   "W": 25,
+   "D": 9,
+   "L": 4,
+   "GF": 86,
+   "GA": 41,
+   "GD": 45,
+   "Pts": 84
+  },
+  {
+   "pos": 2,
+   "club": "Arsenal",
+   "P": 38,
+   "W": 20,
+   "D": 14,
+   "L": 4,
+   "GF": 69,
+   "GA": 34,
+   "GD": 35,
+   "Pts": 74
+  },
+  {
+   "pos": 3,
+   "club": "Manchester City",
+   "P": 38,
+   "W": 21,
+   "D": 8,
+   "L": 9,
+   "GF": 72,
+   "GA": 44,
+   "GD": 28,
+   "Pts": 71
+  },
+  {
+   "pos": 4,
+   "club": "Chelsea",
+   "P": 38,
+   "W": 20,
+   "D": 9,
+   "L": 9,
+   "GF": 64,
+   "GA": 43,
+   "GD": 21,
+   "Pts": 69
+  },
+  {
+   "pos": 5,
+   "club": "Newcastle United",
+   "P": 38,
+   "W": 20,
+   "D": 6,
+   "L": 12,
+   "GF": 68,
+   "GA": 47,
+   "GD": 21,
+   "Pts": 66
+  },
+  {
+   "pos": 6,
+   "club": "Aston Villa",
+   "P": 38,
+   "W": 19,
+   "D": 9,
+   "L": 10,
+   "GF": 58,
+   "GA": 51,
+   "GD": 7,
+   "Pts": 66
+  },
+  {
+   "pos": 7,
+   "club": "Nottingham Forest",
+   "P": 38,
+   "W": 19,
+   "D": 8,
+   "L": 11,
+   "GF": 58,
+   "GA": 46,
+   "GD": 12,
+   "Pts": 65
+  },
+  {
+   "pos": 8,
+   "club": "Brighton & Hove Albion",
+   "P": 38,
+   "W": 16,
+   "D": 13,
+   "L": 9,
+   "GF": 66,
+   "GA": 59,
+   "GD": 7,
+   "Pts": 61
+  },
+  {
+   "pos": 9,
+   "club": "AFC Bournemouth",
+   "P": 38,
+   "W": 15,
+   "D": 11,
+   "L": 12,
+   "GF": 58,
+   "GA": 46,
+   "GD": 12,
+   "Pts": 56
+  },
+  {
+   "pos": 10,
+   "club": "Brentford",
+   "P": 38,
+   "W": 16,
+   "D": 8,
+   "L": 14,
+   "GF": 66,
+   "GA": 57,
+   "GD": 9,
+   "Pts": 56
+  },
+  {
+   "pos": 11,
+   "club": "Fulham",
+   "P": 38,
+   "W": 15,
+   "D": 9,
+   "L": 14,
+   "GF": 54,
+   "GA": 54,
+   "GD": 0,
+   "Pts": 54
+  },
+  {
+   "pos": 12,
+   "club": "Crystal Palace",
+   "P": 38,
+   "W": 13,
+   "D": 14,
+   "L": 11,
+   "GF": 51,
+   "GA": 51,
+   "GD": 0,
+   "Pts": 53
+  },
+  {
+   "pos": 13,
+   "club": "Everton",
+   "P": 38,
+   "W": 11,
+   "D": 15,
+   "L": 12,
+   "GF": 42,
+   "GA": 44,
+   "GD": -2,
+   "Pts": 48
+  },
+  {
+   "pos": 14,
+   "club": "West Ham United",
+   "P": 38,
+   "W": 11,
+   "D": 10,
+   "L": 17,
+   "GF": 46,
+   "GA": 62,
+   "GD": -16,
+   "Pts": 43
+  },
+  {
+   "pos": 15,
+   "club": "Manchester United",
+   "P": 38,
+   "W": 11,
+   "D": 9,
+   "L": 18,
+   "GF": 44,
+   "GA": 54,
+   "GD": -10,
+   "Pts": 42
+  },
+  {
+   "pos": 16,
+   "club": "Wolverhampton Wanderers",
+   "P": 38,
+   "W": 12,
+   "D": 6,
+   "L": 20,
+   "GF": 54,
+   "GA": 69,
+   "GD": -15,
+   "Pts": 42
+  },
+  {
+   "pos": 17,
+   "club": "Tottenham Hotspur",
+   "P": 38,
+   "W": 11,
+   "D": 5,
+   "L": 22,
+   "GF": 64,
+   "GA": 65,
+   "GD": -1,
+   "Pts": 38
+  },
+  {
+   "pos": 18,
+   "club": "Leicester City",
+   "P": 38,
+   "W": 6,
+   "D": 7,
+   "L": 25,
+   "GF": 33,
+   "GA": 80,
+   "GD": -47,
+   "Pts": 25
+  },
+  {
+   "pos": 19,
+   "club": "Ipswich Town",
+   "P": 38,
+   "W": 4,
+   "D": 10,
+   "L": 24,
+   "GF": 36,
+   "GA": 82,
+   "GD": -46,
+   "Pts": 22
+  },
+  {
+   "pos": 20,
+   "club": "Southampton",
+   "P": 38,
+   "W": 2,
+   "D": 6,
+   "L": 30,
+   "GF": 26,
+   "GA": 86,
+   "GD": -60,
+   "Pts": 12
+  }
+ ],
+ "representative": {
+  "CONCEDED": "team_match_op_passes_conceded",
+  "OUT": "team_match_aggression",
+  "POSS": "team_match_passes",
+  "PROG": "team_match_passes_inside_box"
+ },
+ "n_spells_ge10": 102,
+ "club_now": {
+  "coach": "Ange Postecoglou",
+  "club": "Tottenham Hotspur",
+  "n": 76,
+  "family": {
+   "CONCEDED": 0.4512484664447663,
+   "OUT": 0.1337969614856709,
+   "POSS": 0.25425036437146875,
+   "PROG": 0.15574349637427604
+  },
+  "units": {
+   "CONCEDED": 364.89473684210526,
+   "OUT": 0.2538163879896852,
+   "POSS": 568.3684210526316,
+   "PROG": 4.592105263157895
+  }
+ },
+ "candidates": [
+  {
+   "coach": "Arne Slot",
+   "club": "Liverpool",
+   "pos": 1,
+   "pts": 84,
+   "n": 38,
+   "first": "2024-08-17",
+   "last": "2025-05-25",
+   "selected": false,
+   "family_sig": {
+    "CONCEDED": 0.5189539467398834,
+    "OUT": 0.2585824770938402,
+    "POSS": 0.2946295528314896,
+    "PROG": 0.30319955454973735
+   },
+   "family_card": {
+    "CONCEDED": 0.4851012065923248,
+    "OUT": 0.19618971928975554,
+    "POSS": 0.2744399586014792,
+    "PROG": 0.2294715254620067
+   },
+   "family_change": {
+    "CONCEDED": 0.03385274014755854,
+    "OUT": 0.06239275780408464,
+    "POSS": 0.020189594230010433,
+    "PROG": 0.07372802908773066
+   },
+   "within_band": {
+    "CONCEDED": true,
+    "OUT": true,
+    "POSS": true,
+    "PROG": true
+   },
+   "distance": 0.10431829288399525,
+   "units_spell": {
+    "CONCEDED": 373.86842105263156,
+    "OUT": 0.24902181519705885,
+    "POSS": 567.2105263157895,
+    "PROG": 4.921052631578948
+   },
+   "units_card": {
+    "CONCEDED": 369.38157894736844,
+    "OUT": 0.251419101593372,
+    "POSS": 567.7894736842105,
+    "PROG": 4.756578947368421
+   }
+  },
+  {
+   "coach": "Mikel Arteta",
+   "club": "Arsenal",
+   "pos": 2,
+   "pts": 74,
+   "n": 114,
+   "first": "2022-08-05",
+   "last": "2025-05-25",
+   "selected": false,
+   "family_sig": {
+    "CONCEDED": 0.5522788713670908,
+    "OUT": 0.06294665127101082,
+    "POSS": 0.19691562739637977,
+    "PROG": 0.13694535098429889
+   },
+   "family_card": {
+    "CONCEDED": 0.5017636689059285,
+    "OUT": 0.09837180637834086,
+    "POSS": 0.22558299588392428,
+    "PROG": 0.14634442367928746
+   },
+   "family_change": {
+    "CONCEDED": 0.05051520246116223,
+    "OUT": -0.03542515510733005,
+    "POSS": -0.02866736848754449,
+    "PROG": -0.009399072694988575
+   },
+   "within_band": {
+    "CONCEDED": true,
+    "OUT": true,
+    "POSS": true,
+    "PROG": true
+   },
+   "distance": 0.06867960306813764,
+   "units_spell": {
+    "CONCEDED": 360.4298245614035,
+    "OUT": 0.21066184777977756,
+    "POSS": 563.078947368421,
+    "PROG": 5.701754385964913
+   },
+   "units_card": {
+    "CONCEDED": 362.6622807017544,
+    "OUT": 0.2322391178847314,
+    "POSS": 565.7236842105262,
+    "PROG": 5.146929824561404
+   }
+  },
+  {
+   "coach": "Pep Guardiola",
+   "club": "Manchester City",
+   "pos": 3,
+   "pts": 71,
+   "n": 72,
+   "first": "2023-09-16",
+   "last": "2025-05-25",
+   "selected": false,
+   "family_sig": {
+    "CONCEDED": 0.5201827498734352,
+    "OUT": 0.1141592237275547,
+    "POSS": 0.33119377724335475,
+    "PROG": 0.16221814116528063
+   },
+   "family_card": {
+    "CONCEDED": 0.48571560815910075,
+    "OUT": 0.1239780926066128,
+    "POSS": 0.29272207080741175,
+    "PROG": 0.15898081876977832
+   },
+   "family_change": {
+    "CONCEDED": 0.03446714171433443,
+    "OUT": -0.009818868879058106,
+    "POSS": 0.038471706435943,
+    "PROG": 0.0032373223955022984
+   },
+   "within_band": {
+    "CONCEDED": true,
+    "OUT": true,
+    "POSS": true,
+    "PROG": true
+   },
+   "distance": 0.052677760928174874,
+   "units_spell": {
+    "CONCEDED": 357.8333333333333,
+    "OUT": 0.2304514276137214,
+    "POSS": 674.6111111111111,
+    "PROG": 6.0
+   },
+   "units_card": {
+    "CONCEDED": 361.3640350877193,
+    "OUT": 0.2421339078017033,
+    "POSS": 621.4897660818713,
+    "PROG": 5.296052631578947
+   }
+  },
+  {
+   "coach": "Enzo Maresca",
+   "club": "Chelsea",
+   "pos": 4,
+   "pts": 69,
+   "n": 38,
+   "first": "2024-08-18",
+   "last": "2025-05-25",
+   "selected": false,
+   "family_sig": {
+    "CONCEDED": 0.4196611448985717,
+    "OUT": 0.03312859682102778,
+    "POSS": 0.36745184453851265,
+    "PROG": 0.20297790064357293
+   },
+   "family_card": {
+    "CONCEDED": 0.435454805671669,
+    "OUT": 0.08346277915334935,
+    "POSS": 0.3108511044549907,
+    "PROG": 0.1793606985089245
+   },
+   "family_change": {
+    "CONCEDED": -0.015793660773097296,
+    "OUT": -0.050334182332321564,
+    "POSS": 0.05660074008352195,
+    "PROG": 0.02361720213464845
+   },
+   "within_band": {
+    "CONCEDED": true,
+    "OUT": true,
+    "POSS": true,
+    "PROG": true
+   },
+   "distance": 0.08089737725260514,
+   "units_spell": {
+    "CONCEDED": 380.5,
+    "OUT": 0.23395154066047874,
+    "POSS": 555.5263157894736,
+    "PROG": 4.7631578947368425
+   },
+   "units_card": {
+    "CONCEDED": 372.6973684210526,
+    "OUT": 0.24388396432508197,
+    "POSS": 561.9473684210526,
+    "PROG": 4.677631578947368
+   }
+  },
+  {
+   "coach": "Eddie Howe",
+   "club": "Newcastle United",
+   "pos": 5,
+   "pts": 66,
+   "n": 114,
+   "first": "2022-08-06",
+   "last": "2025-05-25",
+   "selected": false,
+   "family_sig": {
+    "CONCEDED": 0.2456146810976915,
+    "OUT": 0.2635341342361596,
+    "POSS": 0.01447301970310896,
+    "PROG": 0.1198518455738206
+   },
+   "family_card": {
+    "CONCEDED": 0.3484315737712289,
+    "OUT": 0.19866554786091528,
+    "POSS": 0.13436169203728884,
+    "PROG": 0.13779767097404833
+   },
+   "family_change": {
+    "CONCEDED": -0.1028168926735374,
+    "OUT": 0.06486858637524436,
+    "POSS": -0.1198886723341799,
+    "PROG": -0.017945825400227718
+   },
+   "within_band": {
+    "CONCEDED": true,
+    "OUT": true,
+    "POSS": true,
+    "PROG": true
+   },
+   "distance": 0.1716816627386631,
+   "units_spell": {
+    "CONCEDED": 409.0877192982456,
+    "OUT": 0.2462348942518421,
+    "POSS": 487.5701754385965,
+    "PROG": 3.7719298245614037
+   },
+   "units_card": {
+    "CONCEDED": 386.99122807017545,
+    "OUT": 0.25002564112076364,
+    "POSS": 527.969298245614,
+    "PROG": 4.182017543859649
+   }
+  },
+  {
+   "coach": "Unai Emery",
+   "club": "Aston Villa",
+   "pos": 6,
+   "pts": 66,
+   "n": 101,
+   "first": "2022-11-06",
+   "last": "2025-05-25",
+   "selected": true,
+   "family_sig": {
+    "CONCEDED": 0.08801885726546675,
+    "OUT": -0.2699709697518717,
+    "POSS": -0.09190310744279992,
+    "PROG": -0.055881736528788827
+   },
+   "family_card": {
+    "CONCEDED": 0.2696336618551165,
+    "OUT": -0.06808700413310038,
+    "POSS": 0.08117362846433442,
+    "PROG": 0.0499308799227436
+   },
+   "family_change": {
+    "CONCEDED": -0.18161480458964976,
+    "OUT": -0.2018839656187713,
+    "POSS": -0.17307673590713435,
+    "PROG": -0.10581261645153243
+   },
+   "within_band": {
+    "CONCEDED": false,
+    "OUT": false,
+    "POSS": false,
+    "PROG": true
+   },
+   "distance": 0.3389586097633234,
+   "units_spell": {
+    "CONCEDED": 413.1782178217822,
+    "OUT": 0.20333461915026532,
+    "POSS": 473.2178217821782,
+    "PROG": 3.504950495049505
+   },
+   "units_card": {
+    "CONCEDED": 389.03647733194373,
+    "OUT": 0.22857550356997525,
+    "POSS": 520.7931214174049,
+    "PROG": 4.0485278791037
+   }
+  },
+  {
+   "coach": "Nuno Espírito Santo",
+   "club": "Nottingham Forest",
+   "pos": 7,
+   "pts": 65,
+   "n": 59,
+   "first": "2023-12-23",
+   "last": "2025-05-25",
+   "selected": true,
+   "family_sig": {
+    "CONCEDED": -0.4573281182661025,
+    "OUT": -0.356922033110404,
+    "POSS": -0.3199743557698661,
+    "PROG": -0.08424714186585677
+   },
+   "family_card": {
+    "CONCEDED": -0.0030398259106680925,
+    "OUT": -0.11156253581236654,
+    "POSS": -0.032861995699198676,
+    "PROG": 0.03574817725420963
+   },
+   "family_change": {
+    "CONCEDED": -0.4542882923554344,
+    "OUT": -0.24535949729803747,
+    "POSS": -0.2871123600706674,
+    "PROG": -0.1199953191200664
+   },
+   "within_band": {
+    "CONCEDED": false,
+    "OUT": false,
+    "POSS": false,
+    "PROG": true
+   },
+   "distance": 0.6028362293373196,
+   "units_spell": {
+    "CONCEDED": 506.03389830508473,
+    "OUT": 0.1912981759502492,
+    "POSS": 386.93220338983053,
+    "PROG": 2.5254237288135593
+   },
+   "units_card": {
+    "CONCEDED": 435.464317573595,
+    "OUT": 0.2225572819699672,
+    "POSS": 477.65031222123105,
+    "PROG": 3.558764495985727
+   }
+  },
+  {
+   "coach": "Fabian Hürzeler",
+   "club": "Brighton & Hove Albion",
+   "pos": 8,
+   "pts": 61,
+   "n": 38,
+   "first": "2024-08-17",
+   "last": "2025-05-25",
+   "selected": true,
+   "family_sig": {
+    "CONCEDED": 0.29492447589427556,
+    "OUT": 0.5757218013520234,
+    "POSS": 0.10239203274704134,
+    "PROG": 0.025356537993527252
+   },
+   "family_card": {
+    "CONCEDED": 0.37308647116952093,
+    "OUT": 0.35475938141884716,
+    "POSS": 0.17832119855925505,
+    "PROG": 0.09055001718390164
+   },
+   "family_change": {
+    "CONCEDED": -0.07816199527524537,
+    "OUT": 0.22096241993317628,
+    "POSS": -0.0759291658122137,
+    "PROG": -0.0651934791903744
+   },
+   "within_band": {
+    "CONCEDED": true,
+    "OUT": false,
+    "POSS": true,
+    "PROG": true
+   },
+   "distance": 0.25485116534561353,
+   "units_spell": {
+    "CONCEDED": 414.5,
+    "OUT": 0.2854594137877234,
+    "POSS": 503.13157894736844,
+    "PROG": 4.2631578947368425
+   },
+   "units_card": {
+    "CONCEDED": 389.6973684210526,
+    "OUT": 0.2696379008887043,
+    "POSS": 535.75,
+    "PROG": 4.427631578947368
+   }
+  },
+  {
+   "coach": "Andoni Iraola",
+   "club": "AFC Bournemouth",
+   "pos": 9,
+   "pts": 56,
+   "n": 76,
+   "first": "2023-08-12",
+   "last": "2025-05-25",
+   "selected": true,
+   "family_sig": {
+    "CONCEDED": 0.18827711276143752,
+    "OUT": 0.39949299219985024,
+    "POSS": -0.06356131382614086,
+    "PROG": 0.08261725442139786
+   },
+   "family_card": {
+    "CONCEDED": 0.3197627896031019,
+    "OUT": 0.26664497684276056,
+    "POSS": 0.09534452527266395,
+    "PROG": 0.11918037539783695
+   },
+   "family_change": {
+    "CONCEDED": -0.1314856768416644,
+    "OUT": 0.13284801535708968,
+    "POSS": -0.1589058390988048,
+    "PROG": -0.03656312097643909
+   },
+   "within_band": {
+    "CONCEDED": true,
+    "OUT": true,
+    "POSS": false,
+    "PROG": true
+   },
+   "distance": 0.24804234701772415,
+   "units_spell": {
+    "CONCEDED": 442.6842105263158,
+    "OUT": 0.25057733675069066,
+    "POSS": 426.8157894736842,
+    "PROG": 3.3815789473684212
+   },
+   "units_card": {
+    "CONCEDED": 403.7894736842105,
+    "OUT": 0.2521968623701879,
+    "POSS": 497.5921052631579,
+    "PROG": 3.986842105263158
+   }
+  },
+  {
+   "coach": "Thomas Frank",
+   "club": "Brentford",
+   "pos": 10,
+   "pts": 56,
+   "n": 114,
+   "first": "2022-08-07",
+   "last": "2025-05-25",
+   "selected": true,
+   "family_sig": {
+    "CONCEDED": -0.24681890048334357,
+    "OUT": -0.15337556545558803,
+    "POSS": -0.2802311809236452,
+    "PROG": 0.10204401470584398
+   },
+   "family_card": {
+    "CONCEDED": 0.10221478298071136,
+    "OUT": -0.00978930198495856,
+    "POSS": -0.012990408276088217,
+    "PROG": 0.12889375554006
+   },
+   "family_change": {
+    "CONCEDED": -0.34903368346405494,
+    "OUT": -0.14358626347062947,
+    "POSS": -0.26724077264755697,
+    "PROG": -0.026849740834216027
+   },
+   "within_band": {
+    "CONCEDED": false,
+    "OUT": true,
+    "POSS": false,
+    "PROG": true
+   },
+   "distance": 0.4632278773973679,
+   "units_spell": {
+    "CONCEDED": 469.2368421052632,
+    "OUT": 0.18933585634075129,
+    "POSS": 426.5701754385965,
+    "PROG": 3.2280701754385963
+   },
+   "units_card": {
+    "CONCEDED": 417.0657894736842,
+    "OUT": 0.22157612216521824,
+    "POSS": 497.469298245614,
+    "PROG": 3.9100877192982457
+   }
+  },
+  {
+   "coach": "Marco Silva",
+   "club": "Fulham",
+   "pos": 11,
+   "pts": 54,
+   "n": 114,
+   "first": "2022-08-06",
+   "last": "2025-05-25",
+   "selected": false,
+   "family_sig": {
+    "CONCEDED": 0.005317001397827631,
+    "OUT": -0.13905932376764055,
+    "POSS": -0.05683085633730571,
+    "PROG": 0.08861501778545305
+   },
+   "family_card": {
+    "CONCEDED": 0.22828273392129697,
+    "OUT": -0.0026311811409848174,
+    "POSS": 0.09870975401708151,
+    "PROG": 0.12217925707986454
+   },
+   "family_change": {
+    "CONCEDED": -0.22296573252346932,
+    "OUT": -0.13642814262665573,
+    "POSS": -0.15554061035438724,
+    "PROG": -0.03356423929441149
+   },
+   "within_band": {
+    "CONCEDED": false,
+    "OUT": true,
+    "POSS": false,
+    "PROG": true
+   },
+   "distance": 0.30601600547865826,
+   "units_spell": {
+    "CONCEDED": 448.859649122807,
+    "OUT": 0.21020455042396896,
+    "POSS": 500.3859649122807,
+    "PROG": 2.8684210526315788
+   },
+   "units_card": {
+    "CONCEDED": 406.8771929824561,
+    "OUT": 0.23201046920682708,
+    "POSS": 534.3771929824561,
+    "PROG": 3.7302631578947367
+   }
+  },
+  {
+   "coach": "Oliver Glasner",
+   "club": "Crystal Palace",
+   "pos": 12,
+   "pts": 53,
+   "n": 51,
+   "first": "2024-02-24",
+   "last": "2025-05-25",
+   "selected": false,
+   "family_sig": {
+    "CONCEDED": -0.32799399444746025,
+    "OUT": 0.19398109133774025,
+    "POSS": -0.14132615169309187,
+    "PROG": 0.013828864014076547
+   },
+   "family_card": {
+    "CONCEDED": 0.061627235998653024,
+    "OUT": 0.16388902641170558,
+    "POSS": 0.05646210633918844,
+    "PROG": 0.08478618019417629
+   },
+   "family_change": {
+    "CONCEDED": -0.3896212304461133,
+    "OUT": 0.030092064926034667,
+    "POSS": -0.1977882580322803,
+    "PROG": -0.07095731618009975
+   },
+   "within_band": {
+    "CONCEDED": false,
+    "OUT": true,
+    "POSS": false,
+    "PROG": true
+   },
+   "distance": 0.44369513330752525,
+   "units_spell": {
+    "CONCEDED": 516.9803921568628,
+    "OUT": 0.24742284950485194,
+    "POSS": 422.3333333333333,
+    "PROG": 2.9215686274509802
+   },
+   "units_card": {
+    "CONCEDED": 440.937564499484,
+    "OUT": 0.25061961874726857,
+    "POSS": 495.35087719298247,
+    "PROG": 3.7568369453044372
+   }
+  },
+  {
+   "coach": "Kieran McKenna",
+   "club": "Ipswich Town",
+   "pos": 19,
+   "pts": 22,
+   "n": 38,
+   "first": "2024-08-17",
+   "last": "2025-05-25",
+   "selected": false,
+   "family_sig": {
+    "CONCEDED": -0.5765536201308236,
+    "OUT": -0.31567509249306785,
+    "POSS": -0.4247994315713534,
+    "PROG": -0.28927350017089776
+   },
+   "family_card": {
+    "CONCEDED": -0.06265257684302863,
+    "OUT": -0.09093906550369847,
+    "POSS": -0.08527453359994233,
+    "PROG": -0.06676500189831086
+   },
+   "family_change": {
+    "CONCEDED": -0.513901043287795,
+    "OUT": -0.2247360269893694,
+    "POSS": -0.33952489797141105,
+    "PROG": -0.2225084982725869
+   },
+   "within_band": {
+    "CONCEDED": false,
+    "OUT": false,
+    "POSS": false,
+    "PROG": false
+   },
+   "distance": 0.6923783302972946,
+   "units_spell": {
+    "CONCEDED": 531.6842105263158,
+    "OUT": 0.20375254612205893,
+    "POSS": 388.55263157894734,
+    "PROG": 1.736842105263158
+   },
+   "units_card": {
+    "CONCEDED": 448.2894736842105,
+    "OUT": 0.22878446705587208,
+    "POSS": 478.4605263157895,
+    "PROG": 3.1644736842105265
+   }
+  }
+ ],
+ "frank_first7": {
+  "n": 7,
+  "first": "2025-08-16",
+  "last": "2025-10-04",
+  "units": {
+   "CONCEDED": 357.42857142857144,
+   "OUT": 0.27020399842632264,
+   "POSS": 504.14285714285717,
+   "PROG": 3.857142857142857
+  },
+  "family": {
+   "CONCEDED": 0.490578084319921,
+   "OUT": 0.19795932534216834,
+   "POSS": 0.06778513961380486,
+   "PROG": 0.34778437210701263
+  },
+  "null_percentile": 0.5698198198198198
+ },
+ "checks": {
+  "heldout_family_maxdiff": 0.0,
+  "heldout_units_maxdiff": 0.0,
+  "site_cells": 56,
+  "site_maxdiff": 0.0
+ }
+}

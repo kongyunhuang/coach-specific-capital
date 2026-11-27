@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/*
+!data/README.md
+*.log
+*.bak
+
+.venv/
+# match-level outputs of the analysis, never shipped
+results/*match_level*
+results/*per_match*
+results/event_indicators_*.parquet
+results/*.parquet
+results/card_surface_similarity.json
+# local outputs of the figure scripts (the paper's PNGs are shipped; PDFs, captions and the reference pressing-surface figures are not)
+figures/surfaces/
+figures/redrawn/
+figures/*.pdf
+figures/*_caption.txt

@@ -1,0 +1,65 @@
+{
+  "description": "Pearson correlations, across spells, of the two goalkeeper measures (raw direction) with possession, passes, pass completion and open-play passes; each measure standardized within league-season over all team-matches, then averaged over the spell's matches",
+  "match_level": {
+    "team_match_gk_pass_distance": {
+      "team_match_possession": -0.668,
+      "team_match_passes": -0.7245,
+      "pass_completion": -0.7652,
+      "team_match_op_passes": -0.7252
+    },
+    "team_match_gk_long_pass_ratio": {
+      "team_match_possession": 0.3229,
+      "team_match_passes": 0.3421,
+      "pass_completion": 0.3395,
+      "team_match_op_passes": 0.3441
+    }
+  },
+  "spell_level": {
+    "spells_ge_1": {
+      "n_spells": 144,
+      "team_match_gk_pass_distance": {
+        "team_match_possession": -0.7204,
+        "team_match_passes": -0.7163,
+        "pass_completion": -0.8172,
+        "team_match_op_passes": -0.7179
+      },
+      "team_match_gk_long_pass_ratio": {
+        "team_match_possession": 0.4242,
+        "team_match_passes": 0.4427,
+        "pass_completion": 0.5136,
+        "team_match_op_passes": 0.4482
+      }
+    },
+    "spells_ge_10": {
+      "n_spells": 102,
+      "team_match_gk_pass_distance": {
+        "team_match_possession": -0.7939,
+        "team_match_passes": -0.7944,
+        "pass_completion": -0.8662,
+        "team_match_op_passes": -0.7908
+      },
+      "team_match_gk_long_pass_ratio": {
+        "team_match_possession": 0.4745,
+        "team_match_passes": 0.4933,
+        "pass_completion": 0.5038,
+        "team_match_op_passes": 0.4971
+      }
+    },
+    "spells_ge_15": {
+      "n_spells": 85,
+      "team_match_gk_pass_distance": {
+        "team_match_possession": -0.8264,
+        "team_match_passes": -0.8437,
+        "pass_completion": -0.8992,
+        "team_match_op_passes": -0.8423
+      },
+      "team_match_gk_long_pass_ratio": {
+        "team_match_possession": 0.491,
+        "team_match_passes": 0.5276,
+        "pass_completion": 0.505,
+        "team_match_op_passes": 0.5322
+      }
+    }
+  },
+  "last_modified": "2026-11-23"
+}

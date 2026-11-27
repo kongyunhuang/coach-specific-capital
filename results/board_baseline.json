@@ -1,0 +1,846 @@
+{
+  "note": "Analysis plan in plans/board_baseline.md; points come from the official scores in the match files.",
+  "skipped": [
+    [
+      "Southampton",
+      "Ivan Juric",
+      "31 matches before the cut and 7 after"
+    ],
+    [
+      "AFC Bournemouth",
+      "Scott Parker",
+      "4 matches before the cut and 34 after"
+    ],
+    [
+      "Tottenham Hotspur",
+      "Cristian Stellini",
+      "32 matches before the cut and 6 after"
+    ],
+    [
+      "Leeds United",
+      "Javi Gracia",
+      "34 matches before the cut and 4 after"
+    ],
+    [
+      "Sevilla",
+      "García Pimienta",
+      "31 matches before the cut and 7 after"
+    ],
+    [
+      "Getafe",
+      "Quique Sánchez Flores",
+      "31 matches before the cut and 7 after"
+    ],
+    [
+      "Villarreal",
+      "Quique Setién",
+      "4 matches before the cut and 34 after"
+    ],
+    [
+      "Real Valladolid",
+      "Paulo Pezzolano",
+      "predecessor's last match is not in the same league-season"
+    ]
+  ],
+  "treated": [
+    {
+      "club": "Leicester City",
+      "league_season": "2_235",
+      "pred_coach": "Brendan Rodgers",
+      "new_coach": "Dean Smith",
+      "cut": 28,
+      "pre5_pts": 1.0,
+      "d10": 0.7,
+      "d5": 0.6000000000000001,
+      "post10_ppg": 0.9
+    },
+    {
+      "club": "Leicester City",
+      "league_season": "2_317",
+      "pred_coach": "Steve Cooper",
+      "new_coach": "Ruud van Nistelrooy",
+      "cut": 12,
+      "pre5_pts": 4.0,
+      "d10": -0.4,
+      "d5": 0.0,
+      "post10_ppg": 0.4
+    },
+    {
+      "club": "Southampton",
+      "league_season": "2_235",
+      "pred_coach": "Ralph Hasenhüttl",
+      "new_coach": "Nathan Jones",
+      "cut": 14,
+      "pre5_pts": 5.0,
+      "d10": -0.4,
+      "d5": -0.4,
+      "post10_ppg": 0.6
+    },
+    {
+      "club": "Southampton",
+      "league_season": "2_235",
+      "pred_coach": "Nathan Jones",
+      "new_coach": "Rubén Sellés",
+      "cut": 22,
+      "pre5_pts": 3.0,
+      "d10": 0.30000000000000004,
+      "d5": 0.7999999999999999,
+      "post10_ppg": 0.9
+    },
+    {
+      "club": "Southampton",
+      "league_season": "2_317",
+      "pred_coach": "Russell Martin",
+      "new_coach": "Ivan Juric",
+      "cut": 16,
+      "pre5_pts": 1.0,
+      "d10": 0.2,
+      "d5": 0.0,
+      "post10_ppg": 0.4
+    },
+    {
+      "club": "Everton",
+      "league_season": "2_235",
+      "pred_coach": "Frank Lampard",
+      "new_coach": "Sean Dyche",
+      "cut": 20,
+      "pre5_pts": 1.0,
+      "d10": 1.0,
+      "d5": 1.0,
+      "post10_ppg": 1.2
+    },
+    {
+      "club": "Everton",
+      "league_season": "2_317",
+      "pred_coach": "Sean Dyche",
+      "new_coach": "David Moyes",
+      "cut": 19,
+      "pre5_pts": 3.0,
+      "d10": 1.1,
+      "d5": 1.4,
+      "post10_ppg": 1.7
+    },
+    {
+      "club": "Crystal Palace",
+      "league_season": "2_235",
+      "pred_coach": "Patrick Vieira",
+      "new_coach": "Roy Hodgson",
+      "cut": 27,
+      "pre5_pts": 2.0,
+      "d10": 1.2999999999999998,
+      "d5": 1.6,
+      "post10_ppg": 1.7
+    },
+    {
+      "club": "Crystal Palace",
+      "league_season": "2_281",
+      "pred_coach": "Roy Hodgson",
+      "new_coach": "Oliver Glasner",
+      "cut": 24,
+      "pre5_pts": 6.0,
+      "d10": 0.30000000000000004,
+      "d5": 0.0,
+      "post10_ppg": 1.5
+    },
+    {
+      "club": "Chelsea",
+      "league_season": "2_235",
+      "pred_coach": "Thomas Tuchel",
+      "new_coach": "Graham Potter",
+      "cut": 6,
+      "pre5_pts": 7.0,
+      "d10": 0.10000000000000009,
+      "d5": 0.8000000000000003,
+      "post10_ppg": 1.5
+    },
+    {
+      "club": "Chelsea",
+      "league_season": "2_235",
+      "pred_coach": "Graham Potter",
+      "new_coach": "Frank Lampard",
+      "cut": 28,
+      "pre5_pts": 7.0,
+      "d10": -0.7999999999999999,
+      "d5": -1.2,
+      "post10_ppg": 0.6
+    },
+    {
+      "club": "Brighton & Hove Albion",
+      "league_season": "2_235",
+      "pred_coach": "Graham Potter",
+      "new_coach": "Roberto De Zerbi",
+      "cut": 6,
+      "pre5_pts": 10.0,
+      "d10": -0.8999999999999999,
+      "d5": -1.6,
+      "post10_ppg": 1.1
+    },
+    {
+      "club": "Tottenham Hotspur",
+      "league_season": "2_235",
+      "pred_coach": "Antonio Conte",
+      "new_coach": "Cristian Stellini",
+      "cut": 21,
+      "pre5_pts": 6.0,
+      "d10": 0.5,
+      "d5": 0.6000000000000001,
+      "post10_ppg": 1.7
+    },
+    {
+      "club": "Manchester United",
+      "league_season": "2_317",
+      "pred_coach": "Erik ten Hag",
+      "new_coach": "Ruben Amorim",
+      "cut": 9,
+      "pre5_pts": 5.0,
+      "d10": 0.10000000000000009,
+      "d5": 0.6000000000000001,
+      "post10_ppg": 1.1
+    },
+    {
+      "club": "West Ham United",
+      "league_season": "2_317",
+      "pred_coach": "Lopetegui",
+      "new_coach": "Graham Potter",
+      "cut": 20,
+      "pre5_pts": 5.0,
+      "d10": 0.10000000000000009,
+      "d5": -0.19999999999999996,
+      "post10_ppg": 1.1
+    },
+    {
+      "club": "Nottingham Forest",
+      "league_season": "2_281",
+      "pred_coach": "Steve Cooper",
+      "new_coach": "Nuno Espírito Santo",
+      "cut": 17,
+      "pre5_pts": 1.0,
+      "d10": 0.8,
+      "d5": 1.0,
+      "post10_ppg": 1.0
+    },
+    {
+      "club": "Wolverhampton Wanderers",
+      "league_season": "2_235",
+      "pred_coach": "Bruno Lage",
+      "new_coach": "Steven Peter Davis",
+      "cut": 8,
+      "pre5_pts": 5.0,
+      "d10": -0.19999999999999996,
+      "d5": -0.19999999999999996,
+      "post10_ppg": 0.8
+    },
+    {
+      "club": "Wolverhampton Wanderers",
+      "league_season": "2_235",
+      "pred_coach": "Steven Peter Davis",
+      "new_coach": "Julen Lopetegui",
+      "cut": 15,
+      "pre5_pts": 1.0,
+      "d10": 1.2,
+      "d5": 1.2,
+      "post10_ppg": 1.4
+    },
+    {
+      "club": "Wolverhampton Wanderers",
+      "league_season": "2_317",
+      "pred_coach": "Gary O'Neil",
+      "new_coach": "Vítor Pereira",
+      "cut": 16,
+      "pre5_pts": 3.0,
+      "d10": 0.7000000000000001,
+      "d5": 0.7999999999999999,
+      "post10_ppg": 1.3
+    },
+    {
+      "club": "Sheffield United",
+      "league_season": "2_281",
+      "pred_coach": "Paul Heckingbottom",
+      "new_coach": "Chris Wilder",
+      "cut": 14,
+      "pre5_pts": 4.0,
+      "d10": 0.0,
+      "d5": 0.0,
+      "post10_ppg": 0.8
+    },
+    {
+      "club": "Aston Villa",
+      "league_season": "2_235",
+      "pred_coach": "Steven Gerrard",
+      "new_coach": "Unai Emery",
+      "cut": 11,
+      "pre5_pts": 5.0,
+      "d10": 0.8999999999999999,
+      "d5": 0.8,
+      "post10_ppg": 1.9
+    },
+    {
+      "club": "Leeds United",
+      "league_season": "2_235",
+      "pred_coach": "Jesse Marsch",
+      "new_coach": "Javi Gracia",
+      "cut": 20,
+      "pre5_pts": 3.0,
+      "d10": 0.5000000000000001,
+      "d5": 0.20000000000000007,
+      "post10_ppg": 1.1
+    },
+    {
+      "club": "Deportivo Alavés",
+      "league_season": "11_317",
+      "pred_coach": "Luis García",
+      "new_coach": "Eduardo Germán Coudet",
+      "cut": 15,
+      "pre5_pts": 4.0,
+      "d10": 0.0,
+      "d5": 0.3999999999999999,
+      "post10_ppg": 0.8
+    },
+    {
+      "club": "Valencia",
+      "league_season": "11_235",
+      "pred_coach": "Gennaro Gattuso",
+      "new_coach": "Rubén Baraja",
+      "cut": 18,
+      "pre5_pts": 4.0,
+      "d10": -0.10000000000000009,
+      "d5": -0.20000000000000007,
+      "post10_ppg": 0.7
+    },
+    {
+      "club": "Valencia",
+      "league_season": "11_317",
+      "pred_coach": "Rubén Baraja",
+      "new_coach": "Carlos Corberan",
+      "cut": 17,
+      "pre5_pts": 2.0,
+      "d10": 1.1,
+      "d5": 0.9999999999999999,
+      "post10_ppg": 1.5
+    },
+    {
+      "club": "Las Palmas",
+      "league_season": "11_317",
+      "pred_coach": "Luis Carrión",
+      "new_coach": "Diego Martínez Penas",
+      "cut": 9,
+      "pre5_pts": 1.0,
+      "d10": 1.7,
+      "d5": 1.6,
+      "post10_ppg": 1.9
+    },
+    {
+      "club": "Celta Vigo",
+      "league_season": "11_235",
+      "pred_coach": "Eduardo Coudet",
+      "new_coach": "Carlos Carvalhal",
+      "cut": 12,
+      "pre5_pts": 1.0,
+      "d10": 1.1,
+      "d5": 1.0,
+      "post10_ppg": 1.3
+    },
+    {
+      "club": "Celta Vigo",
+      "league_season": "11_281",
+      "pred_coach": "Rafael Benítez",
+      "new_coach": "Claudio Giráldez",
+      "cut": 28,
+      "pre5_pts": 4.0,
+      "d10": 0.8999999999999999,
+      "d5": 0.5999999999999999,
+      "post10_ppg": 1.7
+    },
+    {
+      "club": "Sevilla",
+      "league_season": "11_235",
+      "pred_coach": "Julen Lopetegui",
+      "new_coach": "Jorge Sampaoli",
+      "cut": 7,
+      "pre5_pts": 4.0,
+      "d10": 0.19999999999999996,
+      "d5": 0.19999999999999996,
+      "post10_ppg": 1.0
+    },
+    {
+      "club": "Sevilla",
+      "league_season": "11_235",
+      "pred_coach": "Jorge Sampaoli",
+      "new_coach": "José Luis Mendilibar",
+      "cut": 26,
+      "pre5_pts": 4.0,
+      "d10": 1.3,
+      "d5": 1.8,
+      "post10_ppg": 2.1
+    },
+    {
+      "club": "Sevilla",
+      "league_season": "11_281",
+      "pred_coach": "José Luis Mendilibar",
+      "new_coach": "Diego Alonso",
+      "cut": 8,
+      "pre5_pts": 8.0,
+      "d10": -0.8,
+      "d5": -0.8,
+      "post10_ppg": 0.8
+    },
+    {
+      "club": "Sevilla",
+      "league_season": "11_281",
+      "pred_coach": "Diego Alonso",
+      "new_coach": "Quique Sánchez Flores",
+      "cut": 16,
+      "pre5_pts": 2.0,
+      "d10": 0.7000000000000001,
+      "d5": 0.19999999999999996,
+      "post10_ppg": 1.1
+    },
+    {
+      "club": "Espanyol",
+      "league_season": "11_235",
+      "pred_coach": "Diego Martínez Penas",
+      "new_coach": "Luis García",
+      "cut": 27,
+      "pre5_pts": 3.0,
+      "d10": 0.30000000000000004,
+      "d5": 0.20000000000000007,
+      "post10_ppg": 0.9
+    },
+    {
+      "club": "Villarreal",
+      "league_season": "11_235",
+      "pred_coach": "Unai Emery",
+      "new_coach": "Quique Setién",
+      "cut": 11,
+      "pre5_pts": 7.0,
+      "d10": -0.09999999999999987,
+      "d5": 0.40000000000000013,
+      "post10_ppg": 1.3
+    },
+    {
+      "club": "Villarreal",
+      "league_season": "11_281",
+      "pred_coach": "Pacheta",
+      "new_coach": "Marcelino",
+      "cut": 12,
+      "pre5_pts": 5.0,
+      "d10": 0.10000000000000009,
+      "d5": -0.19999999999999996,
+      "post10_ppg": 1.1
+    },
+    {
+      "club": "Rayo Vallecano",
+      "league_season": "11_281",
+      "pred_coach": "Francisco ",
+      "new_coach": "Iñigo Pérez",
+      "cut": 24,
+      "pre5_pts": 1.0,
+      "d10": 0.8,
+      "d5": 0.8,
+      "post10_ppg": 1.0
+    },
+    {
+      "club": "Almería",
+      "league_season": "11_281",
+      "pred_coach": "Vicente Moreno",
+      "new_coach": "Gaizka Garitano",
+      "cut": 7,
+      "pre5_pts": 2.0,
+      "d10": -0.10000000000000003,
+      "d5": -0.2,
+      "post10_ppg": 0.3
+    },
+    {
+      "club": "Almería",
+      "league_season": "11_281",
+      "pred_coach": "Gaizka Garitano",
+      "new_coach": "Pepe Mel",
+      "cut": 28,
+      "pre5_pts": 4.0,
+      "d10": 0.30000000000000004,
+      "d5": 0.0,
+      "post10_ppg": 1.1
+    },
+    {
+      "club": "Cádiz",
+      "league_season": "11_281",
+      "pred_coach": "Sergio",
+      "new_coach": "Mauricio Pellegrino",
+      "cut": 21,
+      "pre5_pts": 2.0,
+      "d10": 0.6,
+      "d5": 0.19999999999999996,
+      "post10_ppg": 1.0
+    },
+    {
+      "club": "Real Valladolid",
+      "league_season": "11_235",
+      "pred_coach": "Pacheta",
+      "new_coach": "Paulo Pezzolano",
+      "cut": 27,
+      "pre5_pts": 4.0,
+      "d10": 0.30000000000000004,
+      "d5": 0.5999999999999999,
+      "post10_ppg": 1.1
+    },
+    {
+      "club": "Real Valladolid",
+      "league_season": "11_317",
+      "pred_coach": "Diego Martín Cocca Pera",
+      "new_coach": "Álvaro Robres",
+      "cut": 24,
+      "pre5_pts": 0.0,
+      "d10": 0.1,
+      "d5": 0.2,
+      "post10_ppg": 0.1
+    },
+    {
+      "club": "Elche",
+      "league_season": "11_235",
+      "pred_coach": "Francisco ",
+      "new_coach": "Jorge Almirón",
+      "cut": 7,
+      "pre5_pts": 0.0,
+      "d10": 0.4,
+      "d5": 0.6,
+      "post10_ppg": 0.4
+    },
+    {
+      "club": "Elche",
+      "league_season": "11_235",
+      "pred_coach": "Jorge Almirón",
+      "new_coach": "Pablo Machín",
+      "cut": 13,
+      "pre5_pts": 2.0,
+      "d10": 0.09999999999999998,
+      "d5": 0.0,
+      "post10_ppg": 0.5
+    },
+    {
+      "club": "Elche",
+      "league_season": "11_235",
+      "pred_coach": "Pablo Machín",
+      "new_coach": "Sebastián Beccacece",
+      "cut": 26,
+      "pre5_pts": 4.0,
+      "d10": 0.0,
+      "d5": -0.8,
+      "post10_ppg": 0.8
+    },
+    {
+      "club": "Granada",
+      "league_season": "11_281",
+      "pred_coach": "Paco López",
+      "new_coach": "Alexander Medina",
+      "cut": 14,
+      "pre5_pts": 1.0,
+      "d10": 0.39999999999999997,
+      "d5": 0.6000000000000001,
+      "post10_ppg": 0.6
+    },
+    {
+      "club": "Granada",
+      "league_season": "11_281",
+      "pred_coach": "Alexander Medina",
+      "new_coach": "José Ramón Sandoval",
+      "cut": 28,
+      "pre5_pts": 2.0,
+      "d10": 0.29999999999999993,
+      "d5": 0.9999999999999999,
+      "post10_ppg": 0.7
+    }
+  ],
+  "itt": {
+    "n_treated": 46,
+    "n_rep": 1000,
+    "caliper_widened": 0,
+    "club_season_reused": 0,
+    "treated_pre5_pts": 3.4565217391304346,
+    "control_changed_within10_share": 0.23504347826086958,
+    "d10": {
+      "treated": 0.3630434782608695,
+      "control_mean": 0.48731086956521746,
+      "control_ci95": [
+        0.3739130434782609,
+        0.6109239130434782
+      ],
+      "diff": -0.12426739130434794,
+      "p_treated_greater": 0.987012987012987,
+      "max_extra_ppg": -0.010869565217391353
+    },
+    "d5": {
+      "treated": 0.36956521739130427,
+      "control_mean": 0.4840043478260869,
+      "control_ci95": [
+        0.33043478260869563,
+        0.6392391304347826
+      ],
+      "diff": -0.11443913043478265,
+      "p_treated_greater": 0.9230769230769231,
+      "max_extra_ppg": 0.039130434782608636
+    }
+  },
+  "baseline_table": [
+    {
+      "pre5_points": "0-2",
+      "n_cuts": 189,
+      "next10_ppg_mean": 1.0306878306878307,
+      "next10_ppg_p10": 0.5,
+      "next10_ppg_p90": 1.6200000000000017,
+      "pre5_ppg_mean": 0.2740740740740741,
+      "n_treated": 18,
+      "treated_next10_ppg": 0.9444444444444444
+    },
+    {
+      "pre5_points": "3-4",
+      "n_cuts": 470,
+      "next10_ppg_mean": 1.1470212765957444,
+      "next10_ppg_p10": 0.5,
+      "next10_ppg_p90": 1.8,
+      "pre5_ppg_mean": 0.7174468085106384,
+      "n_treated": 15,
+      "treated_next10_ppg": 1.0933333333333333
+    },
+    {
+      "pre5_points": "5-6",
+      "n_cuts": 515,
+      "next10_ppg_mean": 1.3526213592233007,
+      "next10_ppg_p10": 0.7,
+      "next10_ppg_p90": 2.0,
+      "pre5_ppg_mean": 1.1064077669902912,
+      "n_treated": 8,
+      "treated_next10_ppg": 1.225
+    },
+    {
+      "pre5_points": "7-9",
+      "n_cuts": 783,
+      "next10_ppg_mean": 1.4011494252873564,
+      "next10_ppg_p10": 0.7,
+      "next10_ppg_p90": 2.1,
+      "pre5_ppg_mean": 1.5555555555555556,
+      "n_treated": 4,
+      "treated_next10_ppg": 1.05
+    },
+    {
+      "pre5_points": "10-15",
+      "n_cuts": 682,
+      "next10_ppg_mean": 1.76158357771261,
+      "next10_ppg_p10": 1.0,
+      "next10_ppg_p90": 2.5,
+      "pre5_ppg_mean": 2.2985337243401758,
+      "n_treated": 1,
+      "treated_next10_ppg": null
+    }
+  ],
+  "max_extra": {
+    "study2_treated": 0.580952380952381,
+    "study2_control_p2_5": 0.4333333333333334,
+    "study2_max_extra_ppg": 0.1476190476190476,
+    "study2_max_extra_points_10": 1.4761904761904758,
+    "itt_max_extra_ppg": -0.010869565217391353,
+    "itt_max_extra_points_10": -0.10869565217391353
+  },
+  "early_vs_later": {
+    "events": [
+      {
+        "club": "Leicester City",
+        "new_coach": "Ruud van Nistelrooy",
+        "new_n": 25,
+        "early5": 0.3602709418412771,
+        "pre5_ppg": 0.8,
+        "ppg_1_10": 0.7,
+        "ppg_11_20": 0.1
+      },
+      {
+        "club": "Everton",
+        "new_coach": "Sean Dyche",
+        "new_n": 75,
+        "early5": 0.9957927726016195,
+        "pre5_ppg": 0.2,
+        "ppg_1_10": 1.2,
+        "ppg_11_20": 0.9
+      },
+      {
+        "club": "Everton",
+        "new_coach": "David Moyes",
+        "new_n": 19,
+        "early5": 0.18148813382615064,
+        "pre5_ppg": 0.6,
+        "ppg_1_10": 1.7,
+        "ppg_11_20": null
+      },
+      {
+        "club": "Crystal Palace",
+        "new_coach": "Oliver Glasner",
+        "new_n": 51,
+        "early5": 0.4407794899409283,
+        "pre5_ppg": 1.2,
+        "ppg_1_10": 1.5,
+        "ppg_11_20": 1.2
+      },
+      {
+        "club": "Manchester United",
+        "new_coach": "Ruben Amorim",
+        "new_n": 27,
+        "early5": 0.3392216850929118,
+        "pre5_ppg": 1.0,
+        "ppg_1_10": 1.1,
+        "ppg_11_20": 1.2
+      },
+      {
+        "club": "West Ham United",
+        "new_coach": "Graham Potter",
+        "new_n": 18,
+        "early5": 0.7399814247792583,
+        "pre5_ppg": 1.0,
+        "ppg_1_10": 1.1,
+        "ppg_11_20": null
+      },
+      {
+        "club": "Nottingham Forest",
+        "new_coach": "Nuno Espírito Santo",
+        "new_n": 59,
+        "early5": 0.19122532101038212,
+        "pre5_ppg": 0.2,
+        "ppg_1_10": 1.0,
+        "ppg_11_20": 0.9
+      },
+      {
+        "club": "Wolverhampton Wanderers",
+        "new_coach": "Vítor Pereira",
+        "new_n": 22,
+        "early5": 0.18720641437050672,
+        "pre5_ppg": 0.6,
+        "ppg_1_10": 1.3,
+        "ppg_11_20": 1.9
+      },
+      {
+        "club": "Sheffield United",
+        "new_coach": "Chris Wilder",
+        "new_n": 24,
+        "early5": 0.3474943442852444,
+        "pre5_ppg": 0.8,
+        "ppg_1_10": 0.8,
+        "ppg_11_20": 0.3
+      },
+      {
+        "club": "Aston Villa",
+        "new_coach": "Unai Emery",
+        "new_n": 101,
+        "early5": 0.3976043137389034,
+        "pre5_ppg": 1.0,
+        "ppg_1_10": 1.6,
+        "ppg_11_20": 2.6
+      },
+      {
+        "club": "Deportivo Alavés",
+        "new_coach": "Eduardo Germán Coudet",
+        "new_n": 23,
+        "early5": 1.095026940099244,
+        "pre5_ppg": 0.8,
+        "ppg_1_10": 0.8,
+        "ppg_11_20": 1.3
+      },
+      {
+        "club": "Valencia",
+        "new_coach": "Rubén Baraja",
+        "new_n": 72,
+        "early5": 1.0590134856584446,
+        "pre5_ppg": 0.8,
+        "ppg_1_10": 1.3,
+        "ppg_11_20": 1.5
+      },
+      {
+        "club": "Valencia",
+        "new_coach": "Carlos Corberan",
+        "new_n": 21,
+        "early5": 0.4946794397850171,
+        "pre5_ppg": 0.4,
+        "ppg_1_10": 1.5,
+        "ppg_11_20": 1.8
+      },
+      {
+        "club": "Celta Vigo",
+        "new_coach": "Carlos Carvalhal",
+        "new_n": 26,
+        "early5": 0.8649691939036861,
+        "pre5_ppg": 0.2,
+        "ppg_1_10": 1.3,
+        "ppg_11_20": 1.5
+      },
+      {
+        "club": "Celta Vigo",
+        "new_coach": "Claudio Giráldez",
+        "new_n": 48,
+        "early5": 0.9765176794422716,
+        "pre5_ppg": 0.8,
+        "ppg_1_10": 1.7,
+        "ppg_11_20": 1.3
+      },
+      {
+        "club": "Sevilla",
+        "new_coach": "José Luis Mendilibar",
+        "new_n": 20,
+        "early5": 1.0360008596496466,
+        "pre5_ppg": 0.8,
+        "ppg_1_10": 2.1,
+        "ppg_11_20": 0.8
+      },
+      {
+        "club": "Getafe",
+        "new_coach": "Pepe Bordalás",
+        "new_n": 83,
+        "early5": 0.7094300615294482,
+        "pre5_ppg": 0.4,
+        "ppg_1_10": 1.5,
+        "ppg_11_20": 1.2
+      },
+      {
+        "club": "Villarreal",
+        "new_coach": "Quique Setién",
+        "new_n": 31,
+        "early5": 0.321569208389441,
+        "pre5_ppg": 1.4,
+        "ppg_1_10": 1.3,
+        "ppg_11_20": 1.9
+      },
+      {
+        "club": "Rayo Vallecano",
+        "new_coach": "Iñigo Pérez",
+        "new_n": 52,
+        "early5": 0.6450983126158205,
+        "pre5_ppg": 0.2,
+        "ppg_1_10": 1.0,
+        "ppg_11_20": 1.2
+      },
+      {
+        "club": "Cádiz",
+        "new_coach": "Mauricio Pellegrino",
+        "new_n": 17,
+        "early5": 0.5662125082866367,
+        "pre5_ppg": 0.4,
+        "ppg_1_10": 1.0,
+        "ppg_11_20": null
+      },
+      {
+        "club": "Real Valladolid",
+        "new_coach": "Paulo Pezzolano",
+        "new_n": 26,
+        "early5": -0.16016165421975198,
+        "pre5_ppg": 0.8,
+        "ppg_1_10": 1.1,
+        "ppg_11_20": 0.6
+      }
+    ],
+    "early5_vs_ppg11_20_minus_pre5": {
+      "n": 18,
+      "rho": 0.15552268806044986,
+      "p_two_sided": 0.5395460453954605
+    },
+    "early5_vs_ppg1_10_minus_pre5": {
+      "n": 21,
+      "rho": 0.22831288248861153,
+      "p_two_sided": 0.32256774322567744
+    }
+  }
+}

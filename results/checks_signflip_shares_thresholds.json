@@ -1,0 +1,141 @@
+{
+  "note": "Analysis plan in plans/checks_signflip_shares_thresholds.md",
+  "generated_by": "round17_checks.py",
+  "generated_on": "2026-11-18 18:01",
+  "1_pairwise": {
+    "card_vs_keep": {
+      "wins": 4,
+      "mean_gain": 0.07199445061690513,
+      "p_one_sided": 0.09375
+    },
+    "card_vs_copy": {
+      "wins": 5,
+      "mean_gain": 0.08020179493894283,
+      "p_one_sided": 0.03125
+    },
+    "card_vs_shrink": {
+      "wins": 4,
+      "mean_gain": 0.03622150976967126,
+      "p_one_sided": 0.09375
+    }
+  },
+  "2_firstmatch_by_family": {
+    "OUT": {
+      "axis_share": 0.3922185357816146,
+      "step_share": 0.14116924859876578,
+      "ratio": 0.3599249798774634
+    },
+    "CONCEDED": {
+      "axis_share": 0.06770558181069902,
+      "step_share": 0.01952504278740968,
+      "ratio": 0.2883815819203887
+    },
+    "POSS": {
+      "axis_share": 0.310020500061736,
+      "step_share": 0.5379317057504804,
+      "ratio": 1.735148822879001
+    },
+    "PROG": {
+      "axis_share": 0.2300553823459504,
+      "step_share": 0.301374002863344,
+      "ratio": 1.3100063114808884
+    }
+  },
+  "3_mismatched_direction": {
+    "3": {
+      "own_share_above_90": 0.2857142857142857,
+      "mismatched_share_above_90": 0.20512820512820512,
+      "n_mismatched": 39
+    },
+    "5": {
+      "own_share_above_90": 0.2857142857142857,
+      "mismatched_share_above_90": 0.1794871794871795,
+      "n_mismatched": 39
+    },
+    "10": {
+      "own_share_above_90": 0.2857142857142857,
+      "mismatched_share_above_90": 0.20512820512820512,
+      "n_mismatched": 39
+    }
+  },
+  "4_stricter_threshold": {
+    "12": {
+      "n": 7,
+      "appointments": [
+        "David Moyes to Everton (predecessor Sean Dyche, 75 matches)",
+        "Graham Potter to West Ham United (predecessor Lopetegui, 20 matches)",
+        "Andoni Iraola to AFC Bournemouth (predecessor Gary O'Neil, 34 matches)",
+        "Julen Lopetegui to West Ham United (predecessor David Moyes, 76 matches)",
+        "Jagoba Arrasate to Mallorca (predecessor Javier Aguirre, 76 matches)",
+        "García Pimienta to Sevilla (predecessor Quique Sánchez Flores, 22 matches)",
+        "Gary O'Neil to Wolverhampton Wanderers (predecessor Julen Lopetegui, 23 matches)"
+      ],
+      "lam": {
+        "3": {
+          "own": 0.5288318807038281,
+          "null_mean": 0.30091338932627315,
+          "null_max": 0.6016055898709154,
+          "share_at_or_above_own": 0.011326860841423949,
+          "n_derangements": 1854
+        },
+        "10": {
+          "own": 0.4699634683708882,
+          "null_mean": 0.2947529366978574,
+          "null_max": 0.43404194033725835,
+          "share_at_or_above_own": 0.0,
+          "n_derangements": 1854
+        }
+      },
+      "card": {
+        "card": 0.12115698206310095,
+        "keep": 0.1931514326800061,
+        "copy": 0.20135877700204377,
+        "shrink": 0.15737849183277222,
+        "wins_vs_shrink": 4,
+        "sign_flip_p_one_sided": 0.09375,
+        "mismatched_mean": 0.19357198552639157,
+        "mismatched_min": 0.12808657242999014,
+        "mismatched_at_or_below_card": 0
+      }
+    },
+    "15": {
+      "n": 7,
+      "appointments": [
+        "David Moyes to Everton (predecessor Sean Dyche, 75 matches)",
+        "Graham Potter to West Ham United (predecessor Lopetegui, 20 matches)",
+        "Andoni Iraola to AFC Bournemouth (predecessor Gary O'Neil, 34 matches)",
+        "Julen Lopetegui to West Ham United (predecessor David Moyes, 76 matches)",
+        "Jagoba Arrasate to Mallorca (predecessor Javier Aguirre, 76 matches)",
+        "García Pimienta to Sevilla (predecessor Quique Sánchez Flores, 22 matches)",
+        "Gary O'Neil to Wolverhampton Wanderers (predecessor Julen Lopetegui, 23 matches)"
+      ],
+      "lam": {
+        "3": {
+          "own": 0.5288318807038281,
+          "null_mean": 0.30091338932627315,
+          "null_max": 0.6016055898709154,
+          "share_at_or_above_own": 0.011326860841423949,
+          "n_derangements": 1854
+        },
+        "10": {
+          "own": 0.4699634683708882,
+          "null_mean": 0.2947529366978574,
+          "null_max": 0.43404194033725835,
+          "share_at_or_above_own": 0.0,
+          "n_derangements": 1854
+        }
+      },
+      "card": {
+        "card": 0.12115698206310095,
+        "keep": 0.1931514326800061,
+        "copy": 0.20135877700204377,
+        "shrink": 0.15737849183277222,
+        "wins_vs_shrink": 4,
+        "sign_flip_p_one_sided": 0.09375,
+        "mismatched_mean": 0.19357198552639157,
+        "mismatched_min": 0.12808657242999014,
+        "mismatched_at_or_below_card": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,523 @@
+{
+ "note": "Analysis plan in plans/squad_value_strength.md, parts two, three and four",
+ "generated_by": "code/squad_value_strength_public.py",
+ "seed": 20261127,
+ "n_draws": 10000,
+ "variance_explained_by_S": {
+  "seasons_2014_2018": {
+   "press": 0.053476546869723585,
+   "conceded": 0.054549889261423457,
+   "retention": 0.1395964338468123,
+   "progression": 0.18201039075147707
+  },
+  "seasons_2019_on": {
+   "press": 0.03426611386637868,
+   "conceded": 0.05196918195175304,
+   "retention": 0.124754961342467,
+   "progression": 0.17437335365923745
+  }
+ },
+ "median_slope_per_sd_of_S": {
+  "press": 0.2060786151843505,
+  "conceded": 0.23234109666133518,
+  "retention": 0.37055606831134297,
+  "progression": 0.42431546116589336
+ },
+ "reproduction": {
+  "n_earlier": 121,
+  "n_later": 196,
+  "passed": true
+ },
+ "appointments_dropped_for_missing_S": 0,
+ "n_after_dropping": {
+  "earlier": 121,
+  "later": 196
+ },
+ "share_and_coach_term": {
+  "earlier_121": {
+   "raw": {
+    "lambda_10": {
+     "real": 0.3155235753694479,
+     "ci95": [
+      0.22392156493624601,
+      0.40805388310532065
+     ],
+     "swap_mean": 0.180505241383882,
+     "swap_p97_5": 0.22316413831153242,
+     "share_ge_real": 0.0,
+     "replicates": true
+    },
+    "lambda_3": {
+     "real": 0.2736399043907006,
+     "ci95": [
+      0.15590291049313773,
+      0.39117034371292614
+     ],
+     "swap_mean": 0.14932270639033332,
+     "swap_p97_5": 0.20621514300341687,
+     "share_ge_real": 0.0,
+     "replicates": true
+    },
+    "coach_term_10": {
+     "beta_coach": 0.21583106799674076,
+     "beta_mean": 0.1678608128550327,
+     "ci95": [
+      0.12047154343702374,
+      0.3123797467110254
+     ],
+     "swap_mean": -0.0029751771777723176,
+     "share_ge_real": 0.0,
+     "replicates": true
+    }
+   },
+   "resid": {
+    "lambda_10": {
+     "real": 0.44075210491430195,
+     "ci95": [
+      0.34609503754071097,
+      0.5390375256451696
+     ],
+     "swap_mean": 0.35720566425691197,
+     "swap_p97_5": 0.4096986411794007,
+     "share_ge_real": 0.001,
+     "replicates": false
+    },
+    "lambda_3": {
+     "real": 0.3822149849009165,
+     "ci95": [
+      0.2505718470430655,
+      0.5159677454503373
+     ],
+     "swap_mean": 0.3017128694686381,
+     "swap_p97_5": 0.37846239634955364,
+     "share_ge_real": 0.0203,
+     "replicates": false
+    },
+    "coach_term_10": {
+     "beta_coach": 0.19689472702391095,
+     "beta_mean": 0.4169891636720342,
+     "ci95": [
+      0.0820184761575172,
+      0.3192699249276289
+     ],
+     "swap_mean": -0.005152656730606988,
+     "share_ge_real": 0.0006,
+     "replicates": true
+    }
+   },
+   "S_gap_prior_vs_new_club": {
+    "mean_abs_gap": 0.8241944965474507,
+    "swap_mean": 1.0170846693256954,
+    "share_swap_le_real": 0.0002,
+    "corr_S_prior_S_new": 0.3466343328699533
+   }
+  },
+  "later_196": {
+   "raw": {
+    "lambda_10": {
+     "real": 0.3395753944487524,
+     "ci95": [
+      0.26113206716583176,
+      0.4201710142839029
+     ],
+     "swap_mean": 0.1502887563563792,
+     "swap_p97_5": 0.188056312363243,
+     "share_ge_real": 0.0,
+     "replicates": true
+    },
+    "lambda_3": {
+     "real": 0.337221259603922,
+     "ci95": [
+      0.229440025251991,
+      0.44248646449076173
+     ],
+     "swap_mean": 0.11345090971011267,
+     "swap_p97_5": 0.1689637591947748,
+     "share_ge_real": 0.0,
+     "replicates": true
+    },
+    "coach_term_10": {
+     "beta_coach": 0.2826729747405319,
+     "beta_mean": 0.10804607495601397,
+     "ci95": [
+      0.1983255348536385,
+      0.3691576702065171
+     ],
+     "swap_mean": 0.002374598042479624,
+     "share_ge_real": 0.0,
+     "replicates": true
+    }
+   },
+   "resid": {
+    "lambda_10": {
+     "real": 0.4322885593391016,
+     "ci95": [
+      0.3598367679403215,
+      0.5031938203469184
+     ],
+     "swap_mean": 0.3270108341509933,
+     "swap_p97_5": 0.37529199744280084,
+     "share_ge_real": 0.0,
+     "replicates": true
+    },
+    "lambda_3": {
+     "real": 0.45048057428030386,
+     "ci95": [
+      0.3585327995634539,
+      0.5416625782400891
+     ],
+     "swap_mean": 0.27535564694778975,
+     "swap_p97_5": 0.3483203283965774,
+     "share_ge_real": 0.0,
+     "replicates": true
+    },
+    "coach_term_10": {
+     "beta_coach": 0.2242110171530687,
+     "beta_mean": 0.4022941999621964,
+     "ci95": [
+      0.12833129742536167,
+      0.31837756872473755
+     ],
+     "swap_mean": 0.0030644614593281104,
+     "share_ge_real": 0.0,
+     "replicates": true
+    }
+   },
+   "S_gap_prior_vs_new_club": {
+    "mean_abs_gap": 0.7752235291235515,
+    "swap_mean": 1.1041078741428778,
+    "share_swap_le_real": 0.0,
+    "corr_S_prior_S_new": 0.5168940056529443
+   }
+  }
+ },
+ "validity_of_S": {
+  "n_spells_ge15": 856,
+  "corr_points_per_match": 0.807664256027094,
+  "corr_xg_difference": 0.8160369532430315,
+  "corr_spell_style_with_S": {
+   "press": 0.4996705458667452,
+   "conceded": 0.6514869406821812,
+   "retention": 0.7328981345051366,
+   "progression": 0.7815476973744296
+  },
+  "corr_spell_style_with_points": {
+   "press": 0.49639991346120427,
+   "conceded": 0.6720344005336666,
+   "retention": 0.7062553266913277,
+   "progression": 0.7742924278527329
+  }
+ },
+ "forecast": {
+  "coefficients_refit_on_residualized_earlier": {
+   "b_c": 0.19689472702391095,
+   "b_m": 0.4169891636720342,
+   "g": 0.6142128209258979
+  },
+  "coefficients_original": {
+   "b_c": 0.21583106799674118,
+   "b_m": 0.16786081285503232,
+   "g": 0.32203861665305605
+  },
+  "later_raw_original_coefficients": {
+   "mae": {
+    "two_term": 0.28667801051617875,
+    "regression_only": 0.3017975259524411,
+    "midpoint": 0.29083444419455057,
+    "shrink_half": 0.3122758327362364,
+    "keep": 0.31429472771209793,
+    "copy": 0.3682361073969048
+   },
+   "tests": {
+    "two_term_vs_regression_only": {
+     "n": 196,
+     "mean_diff": 0.015119515436262353,
+     "share_better": 0.6224489795918368,
+     "p_one_sided": 9.999000099990002e-05,
+     "ci95": [
+      0.008211318119797681,
+      0.02200918318500213
+     ],
+     "holds": true
+    },
+    "two_term_vs_shrink_half": {
+     "n": 196,
+     "mean_diff": 0.025597822220057583,
+     "share_better": 0.6530612244897959,
+     "p_one_sided": 9.999000099990002e-05,
+     "ci95": [
+      0.016045564033343042,
+      0.03546805991326611
+     ],
+     "holds": true
+    },
+    "midpoint_vs_copy": {
+     "n": 196,
+     "mean_diff": 0.07740166320235431,
+     "share_better": 0.7346938775510204,
+     "p_one_sided": 9.999000099990002e-05,
+     "ci95": [
+      0.059328651907316864,
+      0.096280747321119
+     ],
+     "holds": true
+    },
+    "midpoint_vs_shrink_half": {
+     "n": 196,
+     "mean_diff": 0.021441388541685757,
+     "share_better": 0.576530612244898,
+     "p_one_sided": 0.0038996100389961006,
+     "ci95": [
+      0.005813100599522396,
+      0.036773554931203246
+     ],
+     "holds": true
+    }
+   }
+  },
+  "later_resid_refit_coefficients": {
+   "mae": {
+    "two_term": 0.2795802321865578,
+    "regression_only": 0.2870008875574225,
+    "midpoint": 0.2867026747243377,
+    "shrink_half": 0.28817037734295037,
+    "keep": 0.3188487048396436,
+    "copy": 0.34270597937929165
+   },
+   "tests": {
+    "two_term_vs_regression_only": {
+     "n": 196,
+     "mean_diff": 0.007420655370864666,
+     "share_better": 0.576530612244898,
+     "p_one_sided": 0.00039996000399960006,
+     "ci95": [
+      0.0028755085238023584,
+      0.012129416526537052
+     ],
+     "holds": true
+    },
+    "two_term_vs_shrink_half": {
+     "n": 196,
+     "mean_diff": 0.008590145156392564,
+     "share_better": 0.5918367346938775,
+     "p_one_sided": 0.0004999500049995,
+     "ci95": [
+      0.003684419343841129,
+      0.013639058682368033
+     ],
+     "holds": true
+    },
+    "midpoint_vs_copy": {
+     "n": 196,
+     "mean_diff": 0.05600330465495394,
+     "share_better": 0.7040816326530612,
+     "p_one_sided": 9.999000099990002e-05,
+     "ci95": [
+      0.042534303968361914,
+      0.06920685760413273
+     ],
+     "holds": true
+    },
+    "midpoint_vs_shrink_half": {
+     "n": 196,
+     "mean_diff": 0.0014677026186127018,
+     "share_better": 0.5,
+     "p_one_sided": 0.38536146385361464,
+     "ci95": [
+      -0.008606679931499663,
+      0.01160138292159577
+     ],
+     "holds": false
+    }
+   }
+  },
+  "later_resid_original_coefficients": {
+   "mae": {
+    "two_term": 0.28553609619771003,
+    "regression_only": 0.29467553406657393,
+    "midpoint": 0.2867026747243377,
+    "shrink_half": 0.28817037734295037,
+    "keep": 0.3188487048396436,
+    "copy": 0.34270597937929165
+   },
+   "tests": {
+    "two_term_vs_regression_only": {
+     "n": 196,
+     "mean_diff": 0.009139437868863851,
+     "share_better": 0.6275510204081632,
+     "p_one_sided": 0.00019998000199980003,
+     "ci95": [
+      0.004116012049334368,
+      0.01431011054457138
+     ],
+     "holds": true
+    },
+    "two_term_vs_shrink_half": {
+     "n": 196,
+     "mean_diff": 0.002634281145240338,
+     "share_better": 0.4897959183673469,
+     "p_one_sided": 0.1603839616038396,
+     "ci95": [
+      -0.002921241816458068,
+      0.008143319438203782
+     ],
+     "holds": false
+    },
+    "midpoint_vs_copy": {
+     "n": 196,
+     "mean_diff": 0.05600330465495394,
+     "share_better": 0.7040816326530612,
+     "p_one_sided": 9.999000099990002e-05,
+     "ci95": [
+      0.042534303968361914,
+      0.06920685760413273
+     ],
+     "holds": true
+    },
+    "midpoint_vs_shrink_half": {
+     "n": 196,
+     "mean_diff": 0.0014677026186127018,
+     "share_better": 0.5,
+     "p_one_sided": 0.3835616438356164,
+     "ci95": [
+      -0.008606679931499663,
+      0.01160138292159577
+     ],
+     "holds": false
+    }
+   }
+  },
+  "earlier_raw": {
+   "mae": {
+    "two_term": 0.28848732237608116,
+    "regression_only": 0.29419017350226445,
+    "midpoint": 0.29939244981536267,
+    "shrink_half": 0.3006974153426691,
+    "keep": 0.3115820759684117,
+    "copy": 0.3885169181157163
+   },
+   "tests": {
+    "two_term_vs_regression_only": {
+     "n": 121,
+     "mean_diff": 0.005702851126183298,
+     "share_better": 0.5867768595041323,
+     "p_one_sided": 0.09269073092690731,
+     "ci95": [
+      -0.002621829779657415,
+      0.013839996813684195
+     ],
+     "holds": false
+    },
+    "two_term_vs_shrink_half": {
+     "n": 121,
+     "mean_diff": 0.01221009296658788,
+     "share_better": 0.5206611570247934,
+     "p_one_sided": 0.0187981201879812,
+     "ci95": [
+      0.0018454316632358489,
+      0.022876669578668143
+     ],
+     "holds": true
+    },
+    "midpoint_vs_copy": {
+     "n": 121,
+     "mean_diff": 0.08912446830035368,
+     "share_better": 0.7107438016528925,
+     "p_one_sided": 9.999000099990002e-05,
+     "ci95": [
+      0.06319904131777379,
+      0.11651334989569423
+     ],
+     "holds": true
+    },
+    "midpoint_vs_shrink_half": {
+     "n": 121,
+     "mean_diff": 0.0013049655273063537,
+     "share_better": 0.512396694214876,
+     "p_one_sided": 0.4540545945405459,
+     "ci95": [
+      -0.015464174382934258,
+      0.01852169585497078
+     ],
+     "holds": false
+    }
+   }
+  },
+  "earlier_resid": {
+   "mae": {
+    "two_term": 0.2704592690970076,
+    "regression_only": 0.2720122968420802,
+    "midpoint": 0.28059947685655173,
+    "shrink_half": 0.2739056854223423,
+    "keep": 0.31149604092905164,
+    "copy": 0.3345847772799773
+   },
+   "tests": {
+    "two_term_vs_regression_only": {
+     "n": 121,
+     "mean_diff": 0.0015530277450725315,
+     "share_better": 0.5702479338842975,
+     "p_one_sided": 0.23257674232576742,
+     "ci95": [
+      -0.0025650460793326868,
+      0.005769721900343957
+     ],
+     "holds": false
+    },
+    "two_term_vs_shrink_half": {
+     "n": 121,
+     "mean_diff": 0.0034464163253346337,
+     "share_better": 0.5537190082644629,
+     "p_one_sided": 0.11178882111788821,
+     "ci95": [
+      -0.0024261184727550323,
+      0.009383522538179789
+     ],
+     "holds": false
+    },
+    "midpoint_vs_copy": {
+     "n": 121,
+     "mean_diff": 0.05398530042342561,
+     "share_better": 0.7272727272727273,
+     "p_one_sided": 9.999000099990002e-05,
+     "ci95": [
+      0.034872352540307176,
+      0.07300647546146069
+     ],
+     "holds": true
+    },
+    "midpoint_vs_shrink_half": {
+     "n": 121,
+     "mean_diff": -0.0066937914342094385,
+     "share_better": 0.47107438016528924,
+     "p_one_sided": 0.8864113588641136,
+     "ci95": [
+      -0.018617612512788363,
+      0.004810875092233139
+     ],
+     "holds": false
+    }
+   }
+  }
+ },
+ "survival_condition": {},
+ "reading": {
+  "earlier_121": {
+   "lambda_10_after_removing_S": "same direction, but the interval does not exclude the reassignment mean",
+   "lambda_3_after_removing_S": "same direction, but the interval does not exclude the reassignment mean",
+   "coach_term_10_after_removing_S": "replicates"
+  },
+  "later_196": {
+   "lambda_10_after_removing_S": "replicates",
+   "lambda_3_after_removing_S": "replicates",
+   "coach_term_10_after_removing_S": "replicates"
+  },
+  "two_term_vs_regression_only_later_primary": true,
+  "note": "With squad value taken out the measures regress more toward the league average, and the share of the way toward other coaches' last teams rises too, so the share of the way on the residuals cannot be compared in size with the share on the raw measures; the coach term is the quantity to read."
+ },
+ "deviations": [
+  "In the appearances table 4 club-seasons (Atlético de Madrid and Villarreal CF in ES1_2014, Burnley FC in GB1_2014, RFK Akhmat Grozny in RU1_2014) have appearance records for less than half of their league minutes. The coverage of the plan has the recorded minutes as its denominator and does not catch them, so the main version, following the plan to the letter, still uses their S. After the results had been seen a check was added that sets the S of these 4 club-seasons to missing and computes everything again (MIN_MINUTE_SHARE=0.5, results in squad_value_strength_public_minutes_check.json); no conclusion changes.",
+  "In the squad value gap between the coach's last team and the new club, the last team takes the mean S over all matches of the previous spell and the new club the mean S of the club-seasons of the new spell's first ten matches. The plan did not state which matches to use.",
+  "The earlier appointments are rebuilt from the panel of 2014/15 to 2018/19, which ends with the 2018/19 season, so some of the new spells admitted under a shorter minimum began late in a season and are cut off by the end of the data; not all of them are short spells ended by a dismissal."
+ ]
+}

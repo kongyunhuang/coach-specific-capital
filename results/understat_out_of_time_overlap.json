@@ -1,0 +1,236 @@
+{
+ "note": "Analysis plan in plans/understat_later_appointments_overlap.md",
+ "generated_by": "code/understat_out_of_time_overlap.py",
+ "seed": 20261125,
+ "reproduction": {
+  "n": 196,
+  "lambda_10": 0.33957539444875245,
+  "midpoint_mae": 0.29083444419455057,
+  "passed": true
+ },
+ "overlap": {
+  "n_in_main_leagues_and_seasons": 44,
+  "seven_main_appointments": [
+   {
+    "coach": "Iraola",
+    "club": "Bournemouth",
+    "in_196": true
+   },
+   {
+    "coach": "O'Neil",
+    "club": "Wolverhampton",
+    "in_196": true
+   },
+   {
+    "coach": "Lopetegui",
+    "club": "West Ham",
+    "in_196": true
+   },
+   {
+    "coach": "Potter",
+    "club": "West Ham",
+    "in_196": true
+   },
+   {
+    "coach": "Moyes",
+    "club": "Everton",
+    "in_196": true
+   },
+   {
+    "coach": "García Pimienta",
+    "club": "Sevilla",
+    "in_196": true
+   },
+   {
+    "coach": "Arrasate",
+    "club": "Mallorca",
+    "in_196": true
+   }
+  ],
+  "n_seven_in_196": 7,
+  "three_heldout": [
+   {
+    "coach": "Postecoglou",
+    "club": "Nottingham",
+    "in_196": false
+   },
+   {
+    "coach": "Nuno",
+    "club": "West Ham",
+    "in_196": true
+   },
+   {
+    "coach": "Frank",
+    "club": "Tottenham",
+    "in_196": true
+   }
+  ],
+  "n_three_in_196": 2,
+  "n_name_variant": 0
+ },
+ "sample_a_without_main_leagues_and_seasons": {
+  "n": 152,
+  "n_coaches": 112,
+  "lambda_10": {
+   "real": 0.34590685603369475,
+   "ci95": [
+    0.25758471250876114,
+    0.43813134089821587
+   ],
+   "swap_mean": 0.15143537962796697,
+   "swap_p97_5": 0.1940470374966813,
+   "share_ge_real": 0.0,
+   "holds": true
+  },
+  "lambda_3": {
+   "real": 0.3634629757646455,
+   "ci95": [
+    0.23762323423794832,
+    0.4836539821752774
+   ],
+   "swap_mean": 0.11651945242648554,
+   "swap_p97_5": 0.1814073197073892,
+   "share_ge_real": 0.0,
+   "holds": true
+  },
+  "coach_term_10": {
+   "beta_coach": 0.2998306314723661,
+   "ci95": [
+    0.19837066917055904,
+    0.4019287890054356
+   ],
+   "swap_mean": -0.0003675707741539153,
+   "share_ge_real": 0.0,
+   "holds": true
+  },
+  "mae": {
+   "two_term": 0.2932021375328513,
+   "regression_only": 0.30985713270930443,
+   "midpoint": 0.2954585000313978,
+   "shrink_half": 0.32044227059611324,
+   "keep": 0.32083395435850026,
+   "copy": 0.3726742537666432
+  },
+  "tests": {
+   "midpoint_vs_copy": {
+    "mean_diff": 0.07721575373524545,
+    "p_one_sided": 9.999000099990002e-05,
+    "ci95": [
+     0.05595908080700626,
+     0.09938423971825401
+    ],
+    "holds": true
+   },
+   "midpoint_vs_shrink_half": {
+    "mean_diff": 0.024983770564715502,
+    "p_one_sided": 0.004399560043995601,
+    "ci95": [
+     0.00696118478046891,
+     0.042971225156283654
+    ],
+    "holds": true
+   },
+   "two_term_vs_regression_only": {
+    "mean_diff": 0.016654995176453167,
+    "p_one_sided": 9.999000099990002e-05,
+    "ci95": [
+     0.008776965730126329,
+     0.02459031337023635
+    ],
+    "holds": true
+   },
+   "two_term_vs_shrink_half": {
+    "mean_diff": 0.02724013306326203,
+    "p_one_sided": 9.999000099990002e-05,
+    "ci95": [
+     0.015955110252255544,
+     0.038848376119132326
+    ],
+    "holds": true
+   }
+  }
+ },
+ "sample_b_also_without_name_variant": {
+  "n": 152,
+  "n_coaches": 112,
+  "lambda_10": {
+   "real": 0.34590685603369475,
+   "ci95": [
+    0.259104376188702,
+    0.43879082600036695
+   ],
+   "swap_mean": 0.15134756433192037,
+   "swap_p97_5": 0.1934119978472305,
+   "share_ge_real": 0.0,
+   "holds": true
+  },
+  "lambda_3": {
+   "real": 0.3634629757646455,
+   "ci95": [
+    0.24126140036925078,
+    0.478292061976523
+   ],
+   "swap_mean": 0.11615431288107639,
+   "swap_p97_5": 0.17694800861772533,
+   "share_ge_real": 0.0,
+   "holds": true
+  },
+  "coach_term_10": {
+   "beta_coach": 0.2998306314723661,
+   "ci95": [
+    0.19746211825637083,
+    0.4016247867162985
+   ],
+   "swap_mean": -0.0005262695672847537,
+   "share_ge_real": 0.0,
+   "holds": true
+  },
+  "mae": {
+   "two_term": 0.2932021375328513,
+   "regression_only": 0.30985713270930443,
+   "midpoint": 0.2954585000313978,
+   "shrink_half": 0.32044227059611324,
+   "keep": 0.32083395435850026,
+   "copy": 0.3726742537666432
+  },
+  "tests": {
+   "midpoint_vs_copy": {
+    "mean_diff": 0.07721575373524545,
+    "p_one_sided": 9.999000099990002e-05,
+    "ci95": [
+     0.055516840006011675,
+     0.09899439943197463
+    ],
+    "holds": true
+   },
+   "midpoint_vs_shrink_half": {
+    "mean_diff": 0.024983770564715502,
+    "p_one_sided": 0.0030996900309969004,
+    "ci95": [
+     0.006850843361707859,
+     0.04326713377847911
+    ],
+    "holds": true
+   },
+   "two_term_vs_regression_only": {
+    "mean_diff": 0.016654995176453167,
+    "p_one_sided": 9.999000099990002e-05,
+    "ci95": [
+     0.008749324457001433,
+     0.024891498085890616
+    ],
+    "holds": true
+   },
+   "two_term_vs_shrink_half": {
+    "mean_diff": 0.02724013306326203,
+    "p_one_sided": 9.999000099990002e-05,
+    "ci95": [
+     0.01617680722474266,
+     0.038983340730809675
+    ],
+    "holds": true
+   }
+  }
+ },
+ "deviations": []
+}

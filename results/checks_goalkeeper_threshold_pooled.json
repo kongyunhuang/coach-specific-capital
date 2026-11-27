@@ -1,0 +1,236 @@
+{
+  "note": "Analysis plan in plans/checks_goalkeeper_threshold_pooled.md",
+  "generated_by": "round16_checks.py",
+  "generated_on": "2026-11-18 17:55",
+  "1_firstmatch_without_gk": {
+    "full33": {
+      "jump": 0.48974196617663035,
+      "ceiling": 0.48688686106540235
+    },
+    "without_gk31": {
+      "n_events": 21,
+      "n_dims": 31,
+      "jump": 0.42110145201678867,
+      "ceiling": 0.46247307460370657,
+      "jump_over_ceiling": 0.9105426351093644,
+      "n_event_jump_positive": 13,
+      "placebo": {
+        "n": 1000,
+        "mean": 0.06242623645642837,
+        "sd": 0.14126307389137246,
+        "ci95": [
+          -0.19923421215295886,
+          0.3419216855830618
+        ],
+        "max": 0.6470250289620549,
+        "p_greater": 0.007992007992007992
+      },
+      "matched_pre5_points": {
+        "n": 1000,
+        "mean": 0.08030576389998421,
+        "sd": 0.1638986895340738,
+        "ci95": [
+          -0.23034555116775493,
+          0.42931227380269654
+        ],
+        "max": 0.5695658080898973,
+        "p_greater": 0.028971028971028972
+      }
+    },
+    "reading": "it remains without the two goalkeeper measures"
+  },
+  "2_card_min_pred_8": {
+    "min_pred_10": {
+      "n": 7,
+      "appointments": [
+        "David Moyes to Everton (predecessor Sean Dyche, 75 matches)",
+        "Graham Potter to West Ham United (predecessor Lopetegui, 20 matches)",
+        "Andoni Iraola to AFC Bournemouth (predecessor Gary O'Neil, 34 matches)",
+        "Julen Lopetegui to West Ham United (predecessor David Moyes, 76 matches)",
+        "Jagoba Arrasate to Mallorca (predecessor Javier Aguirre, 76 matches)",
+        "García Pimienta to Sevilla (predecessor Quique Sánchez Flores, 22 matches)",
+        "Gary O'Neil to Wolverhampton Wanderers (predecessor Julen Lopetegui, 23 matches)"
+      ],
+      "lam": {
+        "3": {
+          "own": 0.5288318807038281,
+          "null_mean": 0.30091338932627315,
+          "null_max": 0.6016055898709154,
+          "share_at_or_above_own": 0.011326860841423949,
+          "n_derangements": 1854
+        },
+        "10": {
+          "own": 0.4699634683708882,
+          "null_mean": 0.2947529366978574,
+          "null_max": 0.43404194033725835,
+          "share_at_or_above_own": 0.0,
+          "n_derangements": 1854
+        }
+      },
+      "card": {
+        "card": 0.12115698206310095,
+        "keep": 0.1931514326800061,
+        "copy": 0.20135877700204377,
+        "shrink": 0.15737849183277222,
+        "wins_vs_shrink": 4,
+        "sign_flip_p_one_sided": 0.09375,
+        "mismatched_mean": 0.19357198552639157,
+        "mismatched_min": 0.12808657242999014,
+        "mismatched_at_or_below_card": 0
+      }
+    },
+    "min_pred_8": {
+      "n": 9,
+      "appointments": [
+        "David Moyes to Everton (predecessor Sean Dyche, 75 matches)",
+        "Quique Sánchez Flores to Sevilla (predecessor Diego Alonso, 8 matches)",
+        "Graham Potter to West Ham United (predecessor Lopetegui, 20 matches)",
+        "Andoni Iraola to AFC Bournemouth (predecessor Gary O'Neil, 34 matches)",
+        "Julen Lopetegui to West Ham United (predecessor David Moyes, 76 matches)",
+        "Jagoba Arrasate to Mallorca (predecessor Javier Aguirre, 76 matches)",
+        "Diego Martínez Penas to Las Palmas (predecessor Luis Carrión, 9 matches)",
+        "García Pimienta to Sevilla (predecessor Quique Sánchez Flores, 22 matches)",
+        "Gary O'Neil to Wolverhampton Wanderers (predecessor Julen Lopetegui, 23 matches)"
+      ],
+      "lam": {
+        "3": {
+          "own": 0.5262454320013986,
+          "null_mean": 0.3601375386737997,
+          "null_max": 0.6707033276890876,
+          "share_at_or_above_own": 0.02929675795529454,
+          "n_derangements": 133496
+        },
+        "10": {
+          "own": 0.5545561519301183,
+          "null_mean": 0.4418245603986835,
+          "null_max": 0.6112517945874948,
+          "share_at_or_above_own": 0.007490861149397734,
+          "n_derangements": 133496
+        }
+      },
+      "card": {
+        "card": 0.12871303087280764,
+        "keep": 0.22348811727132908,
+        "copy": 0.20873537560136884,
+        "shrink": 0.17566881737946183,
+        "wins_vs_shrink": 6,
+        "sign_flip_p_one_sided": 0.0234375,
+        "mismatched_mean": 0.20375697630071485,
+        "mismatched_min": 0.12150033570521296,
+        "mismatched_at_or_below_card": 9
+      }
+    },
+    "reading": "with the threshold lowered to eight matches the conclusion changes, reported as found"
+  },
+  "3_exclude_same_club": {
+    "n_kept": 685,
+    "lam10_max": 0.405344796470686,
+    "lam10_mean": 0.29280387757872217,
+    "lam10_own": 0.4699634683708882,
+    "lam10_own_first": true,
+    "card_min": 0.13963369360090208,
+    "card_own": 0.12115698206310095,
+    "card_own_first": true,
+    "same_club_pairs": [
+      "West Ham United gets David Moyes"
+    ]
+  },
+  "4_points_pooled": {
+    "samples": {
+      "main": {
+        "diff": -0.055961904761904546,
+        "ci95": [
+          -0.3333333333333333,
+          0.2142857142857144
+        ]
+      },
+      "public": {
+        "diff": 0.07356201923076927,
+        "ci95": [
+          -0.014423076923076983,
+          0.15673076923076917
+        ]
+      },
+      "open": {
+        "diff": 0.17854117647058831,
+        "ci95": [
+          -0.11779411764705884,
+          0.4823529411764705
+        ]
+      }
+    },
+    "pooled": 0.07007256958948119,
+    "ci95": [
+      -0.008740317435176684,
+      0.14888545661413904
+    ],
+    "weights_share": {
+      "main": 0.0828509272460405,
+      "public": 0.8481665456271004,
+      "open": 0.06898252712685904
+    }
+  },
+  "5_mean_percentile_t95": {
+    "3": {
+      "mean": 0.7079150579150578,
+      "lo": 0.48736460339084087,
+      "hi": 0.9284655124392748,
+      "n": 7
+    },
+    "5": {
+      "mean": 0.7527027027027027,
+      "lo": 0.6057643226079577,
+      "hi": 0.8996410827974477,
+      "n": 7
+    },
+    "10": {
+      "mean": 0.8211711711711711,
+      "lo": 0.6996437435116047,
+      "hi": 0.9426985988307375,
+      "n": 7
+    }
+  },
+  "6_lambda_by_start": {
+    "1": {
+      "season_start": {
+        "lam": 0.7597548952705885,
+        "n": 5
+      },
+      "mid_season": {
+        "lam": 0.39568181176725903,
+        "n": 2
+      }
+    },
+    "3": {
+      "season_start": {
+        "lam": 0.586321578226449,
+        "n": 5
+      },
+      "mid_season": {
+        "lam": 0.3744297883772967,
+        "n": 2
+      }
+    },
+    "5": {
+      "season_start": {
+        "lam": 0.5175531998926632,
+        "n": 5
+      },
+      "mid_season": {
+        "lam": 0.27874257631206956,
+        "n": 2
+      }
+    },
+    "10": {
+      "season_start": {
+        "lam": 0.5119599937178145,
+        "n": 5
+      },
+      "mid_season": {
+        "lam": 0.3571719306965392,
+        "n": 2
+      }
+    }
+  },
+  "5_note": "Outside the plan, a t interval over the seven appointments for the mean percentile (equal to the area under the curve) is given as a description only."
+}
